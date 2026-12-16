@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-12-16T17:11:53+00:00\n"
+"POT-Creation-Date: 2026-12-16T17:17:55+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -1413,10 +1413,6 @@ msgstr "Configurações"
 #: includes/LknWCCieloPayment.php:999
 msgid "Be pro"
 msgstr "Seja Pro"
-
-#: includes/LknWCCieloPayment.php:1025
-msgid "Changelog"
-msgstr "Registro de alterações"
 
 #: includes/LknWCCieloPayment.php:1073
 msgid "Order ID"
@@ -4783,6 +4779,9 @@ msgstr "Tente novamente ou entre em contato com a loja."
 #: resources/js/frontend/lkn-dc-script-sdb.js:424
 msgid "3DS authentication error. Check your credentials."
 msgstr "Erro de autenticação 3DS. Verifique suas credenciais."
+
+#~ msgid "Changelog"
+#~ msgstr "Registro de alterações"
 
 #~ msgid "Security check failed"
 #~ msgstr "Falha na verificação de segurança"

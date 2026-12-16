@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-16T17:11:53+00:00\n"
+"POT-Creation-Date: 2026-12-16T17:17:55+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lkn-wc-gateway-cielo\n"
@@ -1415,10 +1415,6 @@ msgstr ""
 
 #: includes/LknWCCieloPayment.php:999
 msgid "Be pro"
-msgstr ""
-
-#: includes/LknWCCieloPayment.php:1025
-msgid "Changelog"
 msgstr ""
 
 #: includes/LknWCCieloPayment.php:1073
