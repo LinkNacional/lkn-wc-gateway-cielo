@@ -475,8 +475,8 @@ final class LknWcCieloPix extends WC_Payment_Gateway
 
         if (
             (
-                is_array($wcbcf_settings) &&
-                "0" === $wcbcf_settings['person_type'] ||
+                (is_array($wcbcf_settings) && isset($wcbcf_settings['person_type']) &&
+                "0" === $wcbcf_settings['person_type']) ||
                 ! is_plugin_active('woocommerce-extra-checkout-fields-for-brazil/woocommerce-extra-checkout-fields-for-brazil.php')
             ) &&
             (
