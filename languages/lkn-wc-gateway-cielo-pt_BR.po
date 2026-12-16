@@ -4,7 +4,7 @@ msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-11-25T13:21:30+00:00\n"
+"POT-Creation-Date: 2026-12-16T17:11:53+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -1183,13 +1183,13 @@ msgid "other card"
 msgstr "outro cartão"
 
 #: includes/LknWcCieloCreditBlocks.php:160
-#: includes/LknWcCieloDebitBlocks.php:323 includes/LknWCCieloPayment.php:705
+#: includes/LknWcCieloDebitBlocks.php:323 includes/LknWCCieloPayment.php:710
 msgid "Payment"
 msgstr "Pagamento"
 
 #: includes/LknWcCieloCreditBlocks.php:161
-#: includes/LknWcCieloDebitBlocks.php:324 includes/LknWCCieloPayment.php:708
-#: includes/LknWCCieloPayment.php:1076
+#: includes/LknWcCieloDebitBlocks.php:324 includes/LknWCCieloPayment.php:713
+#: includes/LknWCCieloPayment.php:1079
 msgid "Installment"
 msgstr "Parcelamento"
 
@@ -1280,7 +1280,7 @@ msgstr "Nome impresso no cartão"
 
 #. translators: %1$d is the number of installments, %2$s is the installment amount
 #: includes/LknWcCieloCreditBlocks.php:224
-#: includes/LknWcCieloDebitBlocks.php:445 includes/LknWCCieloPayment.php:715
+#: includes/LknWcCieloDebitBlocks.php:445 includes/LknWCCieloPayment.php:720
 #, php-format
 msgid "%1$dx of %2$s"
 msgstr "%1$dx de %2$s"
@@ -1317,6 +1317,16 @@ msgstr "Cartão de débito"
 msgid "Save card for safe and fast purchase."
 msgstr "Salve o cartão para uma compra segura e rápida."
 
+#: includes/LknWCCieloFraudNotice.php:110
+#: includes/LknWCGatewayCieloCredit.php:2078
+#: includes/LknWCGatewayCieloDebit.php:3559
+msgid "Insufficient permissions"
+msgstr "Permissões insuficientes"
+
+#: includes/LknWCCieloFraudNotice.php:121
+msgid "Notice dismissed successfully"
+msgstr "Aviso dispensado com sucesso"
+
 #: includes/LknWcCieloHelper.php:236
 msgid "Card Expiring Date"
 msgstr "Data de validade do cartão"
@@ -1352,33 +1362,33 @@ msgstr "American Express"
 msgid "Diners Club"
 msgstr "Diners Club"
 
-#: includes/LknWCCieloPayment.php:582 includes/LknWCGatewayCieloCredit.php:1536
+#: includes/LknWCCieloPayment.php:587 includes/LknWCGatewayCieloCredit.php:1536
 #: includes/LknWCGatewayCieloCredit.php:1553
 #: includes/LknWCGatewayCieloDebit.php:1584
 #: includes/LknWCGatewayCieloDebit.php:1601
 msgid "Card Discount"
 msgstr "Desconto no cartão"
 
-#: includes/LknWCCieloPayment.php:622 includes/LknWCGatewayCieloCredit.php:1535
+#: includes/LknWCCieloPayment.php:627 includes/LknWCGatewayCieloCredit.php:1535
 #: includes/LknWCGatewayCieloCredit.php:1552
 #: includes/LknWCGatewayCieloDebit.php:1583
 #: includes/LknWCGatewayCieloDebit.php:1600
 msgid "Card Interest"
 msgstr "Juros no cartão"
 
-#: includes/LknWCCieloPayment.php:698
+#: includes/LknWCCieloPayment.php:703
 msgid "Credit Card"
 msgstr "Cartão de crédito"
 
-#: includes/LknWCCieloPayment.php:700
+#: includes/LknWCCieloPayment.php:705
 msgid "Debit Card"
 msgstr "Cartão de débito"
 
-#: includes/LknWCCieloPayment.php:706
+#: includes/LknWCCieloPayment.php:711
 msgid "Cash Payment"
 msgstr "Pagamento à vista"
 
-#: includes/LknWCCieloPayment.php:827
+#: includes/LknWCCieloPayment.php:832
 msgid ""
 "The features marked with the PRO badge are a preview in the free plan. You "
 "can adjust them freely to explore them, but they only take effect with an "
@@ -1388,7 +1398,7 @@ msgstr ""
 "pode ajustá-los livremente para explorá-los, mas eles só entram em vigor com "
 "uma licença PRO ativa."
 
-#: includes/LknWCCieloPayment.php:981
+#: includes/LknWCCieloPayment.php:965
 msgid ""
 "CIELO API PIX, credit card, debit payment for WooCommerce requires "
 "WooCommerce to be installed and active."
@@ -1396,64 +1406,50 @@ msgstr ""
 "O CIELO API PIX, cartão de crédito, pagamento por débito para WooCommerce "
 "requer que o WooCommerce esteja instalado e ativo."
 
-#: includes/LknWCCieloPayment.php:1000
+#: includes/LknWCCieloPayment.php:984
 msgid "Settings"
 msgstr "Configurações"
 
-#: includes/LknWCCieloPayment.php:1015
+#: includes/LknWCCieloPayment.php:999
 msgid "Be pro"
 msgstr "Seja Pro"
 
-#: includes/LknWCCieloPayment.php:1070
+#: includes/LknWCCieloPayment.php:1025
+msgid "Changelog"
+msgstr "Registro de alterações"
+
+#: includes/LknWCCieloPayment.php:1073
 msgid "Order ID"
 msgstr "ID do pedido"
 
-#: includes/LknWCCieloPayment.php:1081
+#: includes/LknWCCieloPayment.php:1084
 msgid "Payment ID"
 msgstr "ID do pagamento"
 
-#: includes/LknWCCieloPayment.php:1085
+#: includes/LknWCCieloPayment.php:1088
 msgid "Authorization"
 msgstr "Autorização"
 
-#: includes/LknWCCieloPayment.php:1164
+#: includes/LknWCCieloPayment.php:1167
 #: resources/js/analytics/lknCieloAnalyticsCompiled.js:2
 msgid "Cielo Transactions"
 msgstr "Transações Cielo"
 
-#: includes/LknWCCieloPayment.php:1505
-msgid "Security check failed"
-msgstr "Falha na verificação de segurança"
-
 #: includes/LknWCCieloPayment.php:1511
-#: includes/LknWCGatewayCieloCredit.php:2078
-#: includes/LknWCGatewayCieloDebit.php:3559
-msgid "Insufficient permissions"
-msgstr "Permissões insuficientes"
-
-#: includes/LknWCCieloPayment.php:1520
-msgid "Notice dismissed successfully"
-msgstr "Aviso dispensado com sucesso"
-
-#: includes/LknWCCieloPayment.php:1522
-msgid "Failed to dismiss notice"
-msgstr "Falha ao dispensar o aviso"
-
-#: includes/LknWCCieloPayment.php:1536
 msgid "Order ID is required"
 msgstr "O ID do pedido é obrigatório"
 
-#: includes/LknWCCieloPayment.php:1543
+#: includes/LknWCCieloPayment.php:1518
 #: includes/LknWCGatewayCieloCredit.php:2091
 #: includes/LknWCGatewayCieloDebit.php:3572
 msgid "Order not found"
 msgstr "Pedido não encontrado"
 
-#: includes/LknWCCieloPayment.php:1551
+#: includes/LknWCCieloPayment.php:1526
 msgid "Invalid payment gateway"
 msgstr "Gateway de pagamento inválido"
 
-#: includes/LknWCCieloPayment.php:1567
+#: includes/LknWCCieloPayment.php:1542
 msgid "Gateway method not found"
 msgstr "Método do gateway não encontrado"
 
@@ -2140,6 +2136,7 @@ msgstr ""
 "ou superior). Atualize-o para evitar falhas na configuração e na finalização."
 
 #: includes/LknWCCieloProUpdateNotice.php:364
+#: includes/views/notices/LknWcCieloDownloadNotice.php:24
 msgid "Dismiss this notice."
 msgstr "Dispensar este aviso."
 
@@ -2979,14 +2976,18 @@ msgstr "Habilitar o reembolso automático quando o pedido for cancelado"
 msgid ""
 "If enabled, WooCommerce automatically refunds the full amount through this "
 "gateway when an order is cancelled."
-msgstr "Se habilitado, o WooCommerce reembolsa automaticamente o valor total por este meio de pagamento quando o pedido for cancelado."
+msgstr ""
+"Se habilitado, o WooCommerce reembolsa automaticamente o valor total por "
+"este meio de pagamento quando o pedido for cancelado."
 
 #: includes/LknWCGatewayCieloCredit.php:747
 #: includes/LknWCGatewayCieloDebit.php:1319
 msgid ""
 "Refunds the customer automatically when an order is moved to the cancelled "
 "status."
-msgstr "Reembolsa o cliente automaticamente quando o pedido passa para o status cancelado."
+msgstr ""
+"Reembolsa o cliente automaticamente quando o pedido passa para o status "
+"cancelado."
 
 #: includes/LknWCGatewayCieloCredit.php:750
 #: includes/LknWCGatewayCieloDebit.php:1322
@@ -4543,11 +4544,11 @@ msgstr "Compartilhar"
 msgid "Copy"
 msgstr "Copiar"
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:19
 msgid "Recommendation:"
 msgstr "Recomendação:"
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:20
 msgid ""
 "Install the free fraud prevention plugin for WooCommerce and increase the "
 "security of your orders."
@@ -4555,7 +4556,7 @@ msgstr ""
 "Instale o plugin gratuito de prevenção a fraudes para o WooCommerce e "
 "aumente a segurança dos seus pedidos."
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:21
 msgid "Download"
 msgstr "Baixar"
 
@@ -4782,6 +4783,12 @@ msgstr "Tente novamente ou entre em contato com a loja."
 #: resources/js/frontend/lkn-dc-script-sdb.js:424
 msgid "3DS authentication error. Check your credentials."
 msgstr "Erro de autenticação 3DS. Verifique suas credenciais."
+
+#~ msgid "Security check failed"
+#~ msgstr "Falha na verificação de segurança"
+
+#~ msgid "Failed to dismiss notice"
+#~ msgstr "Falha ao dispensar o aviso"
 
 #~ msgid ""
 #~ "To use the 3DS functionality it is necessary to register for 3DS 2.2 "

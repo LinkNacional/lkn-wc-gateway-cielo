@@ -178,6 +178,7 @@ final class LknWCCieloPayment
         $this->loader->add_action('wp_ajax_' . LknWCCieloFraudNotice::AJAX_DISMISS, $fraud_notice, 'dismiss_notice');
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta', 10, 2);
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta_pro', 10, 2);
+        $this->loader->add_filter('plugin_row_meta', $this, 'lkn_wc_cielo_changelog_link', 10, 2);
         $this->loader->add_action('lkn_schedule_check_free_pix_payment_hook', LknWcCieloRequest::class, 'check_payment', 10, 2);
         $this->loader->add_action('lkn_remove_custom_cron_job_hook', LknWcCieloRequest::class, 'lkn_remove_custom_cron_job', 10, 2);
         
@@ -1004,6 +1005,25 @@ final class LknWCCieloPayment
 
         // Adicione o novo link ao array de metadados do plugin
         $plugin_meta[] = $new_meta_link;
+
+        return $plugin_meta;
+    }
+
+    /**
+     * Link para o changelog do plugin na lista de plugins (após "Ver detalhes").
+     */
+    public function lkn_wc_cielo_changelog_link($plugin_meta, $plugin_file)
+    {
+        if ($plugin_file !== LKN_WC_CIELO_FILE_BASENAME) {
+            return $plugin_meta;
+        }
+
+        $plugin_meta[] = sprintf(
+            // translators: %1$s is the changelog URL, %2$s is the changelog text
+            '<a href="%1$s" target="_blank" rel="noopener noreferrer">%2$s</a>',
+            esc_url('https://br.wordpress.org/plugins/lkn-wc-gateway-cielo/#developers'),
+            esc_html__('Changelog', 'lkn-wc-gateway-cielo')
+        );
 
         return $plugin_meta;
     }

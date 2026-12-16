@@ -1,4 +1,5 @@
 # 1.39.0 - 25/11/2026
+* Novo: link "Changelog" na lista de plugins, logo após "Ver detalhes", apontando para o changelog do plugin no WordPress.org.
 * Novo: opção "Reembolso automático no cancelamento" nos gateways de crédito e débito (PRO). Com ela habilitada, cancelar um pedido pago dispara o reembolso total pela Cielo. No plano gratuito a opção aparece como demonstração com o selo PRO, sem efeito.
 * Ajuste: a verificação de permissão do estorno passa pelo filtro `lkn_wc_cielo_user_can_refund`, permitindo que o PRO estorne pedidos fora de uma sessão de admin (cancelamento feito pelo cliente ou por cron).
 

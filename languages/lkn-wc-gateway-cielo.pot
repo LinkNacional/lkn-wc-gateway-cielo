@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T17:05:47+00:00\n"
+"POT-Creation-Date: 2026-12-16T17:11:53+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lkn-wc-gateway-cielo\n"
@@ -1187,14 +1187,14 @@ msgstr ""
 
 #: includes/LknWcCieloCreditBlocks.php:160
 #: includes/LknWcCieloDebitBlocks.php:323
-#: includes/LknWCCieloPayment.php:705
+#: includes/LknWCCieloPayment.php:710
 msgid "Payment"
 msgstr ""
 
 #: includes/LknWcCieloCreditBlocks.php:161
 #: includes/LknWcCieloDebitBlocks.php:324
-#: includes/LknWCCieloPayment.php:708
-#: includes/LknWCCieloPayment.php:1076
+#: includes/LknWCCieloPayment.php:713
+#: includes/LknWCCieloPayment.php:1079
 msgid "Installment"
 msgstr ""
 
@@ -1290,7 +1290,7 @@ msgstr ""
 #. translators: %1$d is the number of installments, %2$s is the installment amount
 #: includes/LknWcCieloCreditBlocks.php:224
 #: includes/LknWcCieloDebitBlocks.php:445
-#: includes/LknWCCieloPayment.php:715
+#: includes/LknWCCieloPayment.php:720
 #, php-format
 msgid "%1$dx of %2$s"
 msgstr ""
@@ -1325,6 +1325,16 @@ msgstr ""
 
 #: includes/LknWcCieloDebitBlocks.php:443
 msgid "Save card for safe and fast purchase."
+msgstr ""
+
+#: includes/LknWCCieloFraudNotice.php:110
+#: includes/LknWCGatewayCieloCredit.php:2078
+#: includes/LknWCGatewayCieloDebit.php:3559
+msgid "Insufficient permissions"
+msgstr ""
+
+#: includes/LknWCCieloFraudNotice.php:121
+msgid "Notice dismissed successfully"
 msgstr ""
 
 #: includes/LknWcCieloHelper.php:236
@@ -1363,7 +1373,7 @@ msgstr ""
 msgid "Diners Club"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:582
+#: includes/LknWCCieloPayment.php:587
 #: includes/LknWCGatewayCieloCredit.php:1536
 #: includes/LknWCGatewayCieloCredit.php:1553
 #: includes/LknWCGatewayCieloDebit.php:1584
@@ -1371,7 +1381,7 @@ msgstr ""
 msgid "Card Discount"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:622
+#: includes/LknWCCieloPayment.php:627
 #: includes/LknWCGatewayCieloCredit.php:1535
 #: includes/LknWCGatewayCieloCredit.php:1552
 #: includes/LknWCGatewayCieloDebit.php:1583
@@ -1379,84 +1389,70 @@ msgstr ""
 msgid "Card Interest"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:698
+#: includes/LknWCCieloPayment.php:703
 msgid "Credit Card"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:700
+#: includes/LknWCCieloPayment.php:705
 msgid "Debit Card"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:706
+#: includes/LknWCCieloPayment.php:711
 msgid "Cash Payment"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:827
+#: includes/LknWCCieloPayment.php:832
 msgid "The features marked with the PRO badge are a preview in the free plan. You can adjust them freely to explore them, but they only take effect with an active PRO license."
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:981
+#: includes/LknWCCieloPayment.php:965
 msgid "CIELO API PIX, credit card, debit payment for WooCommerce requires WooCommerce to be installed and active."
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1000
+#: includes/LknWCCieloPayment.php:984
 msgid "Settings"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1015
+#: includes/LknWCCieloPayment.php:999
 msgid "Be pro"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1070
+#: includes/LknWCCieloPayment.php:1025
+msgid "Changelog"
+msgstr ""
+
+#: includes/LknWCCieloPayment.php:1073
 msgid "Order ID"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1081
+#: includes/LknWCCieloPayment.php:1084
 msgid "Payment ID"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1085
+#: includes/LknWCCieloPayment.php:1088
 msgid "Authorization"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1164
+#: includes/LknWCCieloPayment.php:1167
 #: resources/js/analytics/lknCieloAnalyticsCompiled.js:2
 msgid "Cielo Transactions"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1505
-msgid "Security check failed"
-msgstr ""
-
 #: includes/LknWCCieloPayment.php:1511
-#: includes/LknWCGatewayCieloCredit.php:2078
-#: includes/LknWCGatewayCieloDebit.php:3559
-msgid "Insufficient permissions"
-msgstr ""
-
-#: includes/LknWCCieloPayment.php:1520
-msgid "Notice dismissed successfully"
-msgstr ""
-
-#: includes/LknWCCieloPayment.php:1522
-msgid "Failed to dismiss notice"
-msgstr ""
-
-#: includes/LknWCCieloPayment.php:1536
 msgid "Order ID is required"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1543
+#: includes/LknWCCieloPayment.php:1518
 #: includes/LknWCGatewayCieloCredit.php:2091
 #: includes/LknWCGatewayCieloDebit.php:3572
 msgid "Order not found"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1551
+#: includes/LknWCCieloPayment.php:1526
 msgid "Invalid payment gateway"
 msgstr ""
 
-#: includes/LknWCCieloPayment.php:1567
+#: includes/LknWCCieloPayment.php:1542
 msgid "Gateway method not found"
 msgstr ""
 
@@ -2122,6 +2118,7 @@ msgid "An important update for the %1$s plugin is available (version %2$s or hig
 msgstr ""
 
 #: includes/LknWCCieloProUpdateNotice.php:364
+#: includes/views/notices/LknWcCieloDownloadNotice.php:24
 msgid "Dismiss this notice."
 msgstr ""
 
@@ -4083,15 +4080,15 @@ msgstr ""
 msgid "Copy"
 msgstr ""
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:19
 msgid "Recommendation:"
 msgstr ""
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:20
 msgid "Install the free fraud prevention plugin for WooCommerce and increase the security of your orders."
 msgstr ""
 
-#: includes/views/notices/LknWcCieloDownloadNotice.php:7
+#: includes/views/notices/LknWcCieloDownloadNotice.php:21
 msgid "Download"
 msgstr ""
 
