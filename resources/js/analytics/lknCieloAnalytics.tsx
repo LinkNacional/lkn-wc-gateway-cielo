@@ -7,6 +7,8 @@ import { __ } from '@wordpress/i18n';
 import { addFilter } from '@wordpress/hooks';
 import { Grid, html } from 'gridjs';
 import { decode } from '@toon-format/toon';
+// Mensagem de suporte do botão da tabela (módulo puro e testável).
+import cieloSupportMessage from './lkn-cielo-analytics-support-message';
 import 'gridjs/dist/theme/mermaid.css';
 
 // Definição das colunas padrão
@@ -391,90 +393,10 @@ const CieloAnalyticsPage = () => {
                 </div>`;
     };
 
-    /**
-     * Aplica a lógica de censura baseada no tamanho da string.
-     * @param {string|number} value - O valor a ser mascarado.
-     * @returns {string} - O valor mascarado.
-     */
-    function maskValue(value) {
-        if (value === null || value === undefined || value === 'null') {
-            return value;
-        }
-
-        const strValue = String(value);
-        const len = strValue.length;
-
-        // Mostra no máximo 4, mas nunca mais que 1/3 da string
-        const keep = Math.min(4, Math.floor(len / 3)); 
-        
-        const start = strValue.slice(0, keep);
-        
-        // Tratamento do slice(-0)
-        const safeEnd = keep > 0 ? strValue.slice(-keep) : '';
-        
-        // Preenchimento do meio
-        const middle = '*'.repeat(Math.max(1, len - (keep * 2)));
-
-        return `${start}${middle}${safeEnd}`;
-    }
-
-    // Função para gerar mensagem completa para debug
+    // Mensagem de suporte da transação (lógica em ./lkn-cielo-analytics-support-message,
+    // coberta por tests/js/lkn-cielo-transactions-support-message.test.js).
     const generateWhatsAppMessage = (transactionData: any) => {
-        const pluginSlugs = {
-            'lkn_wc_cielo_pix': 'lkn-wc-gateway-cielo',
-            'lkn_cielo_credit': 'lkn-wc-gateway-cielo',
-            'lkn_cielo_debit': 'lkn-wc-gateway-cielo',
-            'lkn_cielo_google_pay': 'lkn-wc-gateway-cielo',
-            'lkn_cielo_boleto': 'lkn-wc-gateway-cielo-pro',
-            'lkn_cielo_pix': 'lkn-wc-gateway-cielo-pro'
-        }
-
-        const analyticsData = (window as any).lknCieloAnalytics || {};
-
-        const fields = [
-            // Sistema
-            `Pedido: ${transactionData.system?.order_id || 'N/A'}`,
-            `Data/Hora: ${transactionData.system?.request_datetime || 'N/A'}`,
-            `Ambiente: ${transactionData.system?.environment || 'N/A'}`,
-            `Plugin: lkn-wc-gateway-cielo v${transactionData.system?.version_free || 'N/A'} (Lançamento v${analyticsData.version_free || 'N/A'})`,
-            `Plugin dependente: ${transactionData.system?.version_pro && transactionData.system?.version_pro !== 'N/A' ? `lkn-wc-gateway-cielo-pro v${transactionData.system?.version_pro || 'N/A'} (Lançamento v${analyticsData.version_pro || 'N/A'})` : 'N/A'}`,
-            `Site: ${analyticsData.site_domain || 'N/A'}`,
-            `Gateway: ${transactionData.system?.gateway || 'N/A'}`,
-            `Reference: ${transactionData.system?.reference || 'N/A'}`,
-            
-            // Dados do cartão
-            `Cartão/PIX: ${transactionData.gateway?.masked || 'N/A'}`,
-            `CVV Enviado: ${transactionData.transaction?.cvv_sent || 'N/A'}`,
-            `Tipo do Cartão: ${transactionData.gateway?.type || 'N/A'}`,
-            `Bandeira: ${transactionData.gateway?.brand || 'N/A'}`,
-            `Vencimento: ${transactionData.gateway?.expiry || 'N/A'}`,
-            `Portador: ${transactionData.gateway?.holder_name || 'N/A'}`,
-            
-            // Dados da transação
-            `Parcelas: ${transactionData.transaction?.installments || 'N/A'}`,
-            `Valor Parcela: ${transactionData.transaction?.installment_amount || 'N/A'}`,
-            `Captura: ${transactionData.transaction?.capture || 'N/A'}`,
-            `Recorrente: ${transactionData.transaction?.recurrent || 'N/A'}`,
-            `3DS Auth: ${transactionData.transaction?.['3ds_auth'] || 'N/A'}`,
-            `TID/PaymentId: ${maskValue(transactionData.transaction?.tid) || 'N/A'}`,
-            
-            // Valores
-            `Total: ${transactionData.amounts?.total || 'N/A'}`,
-            `Subtotal: ${transactionData.amounts?.subtotal || 'N/A'}`,
-            `Frete: ${transactionData.amounts?.shipping || 'N/A'}`,
-            `Juros/Desc: ${transactionData.amounts?.interest_discount || 'N/A'}`,
-            `Moeda: ${transactionData.amounts?.currency || 'N/A'}`,
-            
-            // Merchant
-            `Merchant ID: ${transactionData.merchant?.id_masked || 'N/A'}`,
-            `Merchant Key: ${transactionData.merchant?.key_masked || 'N/A'}`,
-            
-            // Resposta da API (essencial para debug)
-            `Return Code: ${transactionData.response?.return_code || 'N/A'}`,
-            `HTTP Status: ${transactionData.response?.http_status || 'N/A'}`
-        ];
-        
-        return `#suporte Olá! Preciso de suporte com meu gateway de pagamento Cielo. Estou com problemas na transação e segue os dados para verificação: ${fields.join(' | ')}. Aguardo retorno, obrigado!`;
+        return cieloSupportMessage.buildMessage(transactionData, (window as any).lknCieloAnalytics || {});
     };
 
     // Função para gerar link do WhatsApp

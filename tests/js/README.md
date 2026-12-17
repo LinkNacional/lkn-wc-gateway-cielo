@@ -19,16 +19,23 @@ bundler: usam só `vm` + `assert` do Node — **zero dependências**.
   campo vazio, ausente, string curta ou valor estruturado — e que a
   configuração não sensível continue visível. jQuery/document falsos: os
   callbacks de `load`/`ready` não rodam.
+- `lkn-cielo-transactions-support-message.test.js` — testa a mensagem do botão
+  de suporte da tabela de transações
+  (`resources/js/analytics/lkn-cielo-analytics-support-message.js`, carregado
+  por `require`, sem DOM): versão do plugin gratuito/PRO (regressão do `vN/A`,
+  com a versão da época dos metadados antigos), `0` que não pode virar `N/A`,
+  TID completo e credenciais/PAN fora da mensagem, além de dados ausentes.
 
 ## Como rodar
 
 ```bash
 node tests/js/lkn-card-fields.autocomplete.test.js
 node tests/js/lkn-cielo-support-message.test.js
+node tests/js/lkn-cielo-transactions-support-message.test.js
 ```
 
-Encerra com código `0` quando tudo passa (`passed: 18   failed: 0` e
-`passed: 83   failed: 0`).
+Encerra com código `0` quando tudo passa (`passed: 18`, `passed: 83` e
+`passed: 61`, sempre com `failed: 0`).
 
 ## Convenções
 
