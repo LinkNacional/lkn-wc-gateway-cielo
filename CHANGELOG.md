@@ -1,3 +1,8 @@
+# 1.39.2 - 17/12/2026
+* Novo: link "Changelog" no final da linha do plugin, na lista de plugins (rótulo fixo "Changelog", sem tradução), apontando para o changelog do plugin no WordPress.org.
+* Correção: o aviso de recomendação do antifraude passou a usar uma ação AJAX própria do Cielo (a anterior era compartilhada com o woo-rede), evitando que o dismiss de um plugin interfira no outro.
+* Correção: evita o warning `Undefined array key "person_type"` nos campos de CPF/CNPJ do PIX quando a configuração do Brazilian Market está vazia.
+
 # 1.39.1 - 17/12/2026
 * Correção: o botão de suporte do WhatsApp enviava as credenciais do gateway sem máscara na mensagem — `client_id` e `client_secret` (débito), `establishment_code` e, nos gateways PIX/Boleto do PRO, `webhook_key` e `webhook_value`. Agora toda credencial sai censurada com asteriscos, mostrando apenas os primeiros e os últimos caracteres; campos vazios ou incompletos não vazam o valor.
 * Correção: a mensagem do botão de suporte da tela de transações agora informa a versão do plugin gratuito e do PRO. Antes saía `vN/A` e `Plugin dependente: N/A`, porque a versão deixou de ser gravada nos metadados da transação — passa a usar a versão instalada no site, mantendo a versão da época entre parênteses quando o metadado antigo a tiver.
@@ -5,7 +10,6 @@
 * Ajuste: o TID/PaymentId vai completo na mensagem de suporte da tela de transações (é o identificador usado pelo suporte para localizar a transação na Cielo, não uma credencial).
 
 # 1.39.0 - 25/11/2026
-* Novo: link "Changelog" no final da linha do plugin, na lista de plugins (rótulo fixo "Changelog", sem tradução), apontando para o changelog do plugin no WordPress.org.
 * Novo: opção "Reembolso automático no cancelamento" nos gateways de crédito e débito (PRO). Com ela habilitada, cancelar um pedido pago dispara o reembolso total pela Cielo. No plano gratuito a opção aparece como demonstração com o selo PRO, sem efeito.
 * Ajuste: a verificação de permissão do estorno passa pelo filtro `lkn_wc_cielo_user_can_refund`, permitindo que o PRO estorne pedidos fora de uma sessão de admin (cancelamento feito pelo cliente ou por cron).
 
