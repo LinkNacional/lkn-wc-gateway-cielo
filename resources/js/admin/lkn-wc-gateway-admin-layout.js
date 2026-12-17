@@ -894,9 +894,12 @@
           const selects = document.querySelectorAll('.select2.select2-container')
           if (selects.length > 0) {
             selects.forEach(select => {
+              // !important para vencer regras globais de outros plugins no admin
+              // (ex.: Invoice força 350px/250px em .select2-container e o campo
+              // encolhia ao receber foco). Mantém a mesma largura dos inputs.
               select.style.setProperty('min-width', '200px', 'important')
-              select.style.width = '100%'
-              select.style.maxWidth = '400px'
+              select.style.setProperty('width', '100%', 'important')
+              select.style.setProperty('max-width', '400px', 'important')
             })
 
             // Aqui você pode executar qualquer lógica necessária com o elemento encontrado
