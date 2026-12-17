@@ -1,4 +1,114 @@
 (function ($) {
+  // ---------------------------------------------------------------------------
+  // Mensagem de suporte do WhatsApp (botão "Suporte" da tela de configurações).
+  // Funções puras, sem DOM, para que a censura das credenciais seja coberta por
+  // testes: tests/js/lkn-cielo-support-message.test.js
+  // ---------------------------------------------------------------------------
+
+  // Chaves cujo valor é credencial/segredo: nunca podem sair em texto puro na
+  // mensagem de suporte. Inclui as credenciais dos gateways do PRO (PIX/Boleto),
+  // que usam este mesmo script: license, webhook_key e webhook_value.
+  var SUPPORT_SENSITIVE_KEYS = [
+    'merchant_id',
+    'merchant_key',
+    'client_id',
+    'client_secret',
+    'establishment_code',
+    'license',
+    'card_token',
+    'webhook_key',
+    'webhook_value'
+  ]
+
+  // Chaves de controle do layout, que não são configuração do gateway.
+  var SUPPORT_IGNORED_KEYS = [
+    'general',
+    'validate_license',
+    'pro',
+    'fake_license_field',
+    'fake_cardholder_field',
+    'fake_layout',
+    'fake_and_more_field',
+    'transactions'
+  ]
+
+  // Qualquer chave terminada em "_secret" também é credencial.
+  function isSupportSensitiveKey (key) {
+    return SUPPORT_SENSITIVE_KEYS.indexOf(key) !== -1 || /_secret$/.test(key)
+  }
+
+  // Censura dinâmica: mostra no máximo 4 caracteres de cada ponta, nunca mais que
+  // 1/3 da string, e cobre o meio com asteriscos. Ex.: 32 chars -> 4 + **** + 4;
+  // 4 chars -> 1 + ** + 1; 2 chars -> ** (nada visível).
+  function maskSupportCredential (value) {
+    if (value === undefined || value === null || value === '') return 'null'
+    // Valor estruturado (array/objeto) sob uma chave sensível não é serializado:
+    // a mensagem mostraria o conteúdo inteiro.
+    if (typeof value === 'object') return '***'
+
+    var strValue = String(value)
+    if (strValue === '') return 'null'
+
+    var len = strValue.length
+    var keep = Math.min(4, Math.floor(len / 3))
+    var start = strValue.slice(0, keep)
+    // slice(-0) devolve a string inteira, então tratamos keep = 0 separadamente.
+    var safeEnd = keep > 0 ? strValue.slice(-keep) : ''
+    var middle = '*'.repeat(Math.max(1, len - (keep * 2)))
+
+    return `${start}${middle}${safeEnd}`
+  }
+
+  // Monta a mensagem enviada ao suporte. `context` traz os dados que não vêm das
+  // configurações do gateway: gatewayId, siteDomain, versionFree e versionPro.
+  function buildSupportMessage (settings, context) {
+    var ctx = context || {}
+    var gatewayId = ctx.gatewayId || 'unknown_gateway'
+    var siteDomain = ctx.siteDomain || 'N/A'
+    var versionFree = ctx.versionFree || 'N/A'
+    var versionPro = (ctx.versionPro && ctx.versionPro !== 'N/A')
+      ? 'lkn-wc-gateway-cielo-pro v' + ctx.versionPro
+      : 'N/A'
+
+    let message = '#suporte-info Olá! Preciso de suporte com meu gateway de pagamento Cielo. Estou com problemas na transação e segue os dados para verificação:'
+    message += ` Gateway: ${gatewayId} | Site: ${siteDomain} | Plugin: lkn-wc-gateway-cielo v${versionFree} | Plugin dependente: ${versionPro} | `
+
+    var source = (settings && typeof settings === 'object') ? settings : {}
+
+    Object.keys(source).forEach(function (key) {
+      if (SUPPORT_IGNORED_KEYS.indexOf(key) !== -1) return
+
+      var value = source[key]
+
+      // 1. Normalização de valores vazios/nulos
+      if (value === undefined || value === null || value === '') {
+        value = 'null'
+      }
+
+      // 2. Lógica de Censura Dinâmica
+      if (isSupportSensitiveKey(key) && value !== 'null') {
+        value = maskSupportCredential(value)
+      }
+
+      message += ` ${key}: ${value} |`
+    })
+
+    message += ' Aguardo retorno, obrigado!'
+
+    return message
+  }
+
+  // Exposto para os testes (Node/vm carrega este mesmo arquivo).
+  if (typeof window !== 'undefined') {
+    window.LknCieloSupportMessage = {
+      SENSITIVE_KEYS: SUPPORT_SENSITIVE_KEYS,
+      IGNORED_KEYS: SUPPORT_IGNORED_KEYS,
+      isSensitiveKey: isSupportSensitiveKey,
+      maskCredential: maskSupportCredential,
+      buildMessage: buildSupportMessage
+    }
+  }
+
   $(window).load(function () {
     // Selecionar os elementos
     let lknWcCieloCreditBlocksSettingsLayoutMenuVar = 1
@@ -989,69 +1099,13 @@
         e.stopPropagation();
         // Remove classes de animação imediatamente após o clique
         this.classList.remove('is-busy', 'components-button__busy-animation', 'animation');
-        const settings = lknWcCieloTranslationsInput.gateway_settings || {};
-        let message = '#suporte-info Olá! Preciso de suporte com meu gateway de pagamento Cielo. Estou com problemas na transação e segue os dados para verificação:';
-        message += ` Gateway: ${gatewayId} | Site: ${siteDomain} | Plugin: lkn-wc-gateway-cielo v${lknWcCieloTranslationsInput.version_free} | Plugin dependente: ${lknWcCieloTranslationsInput.version_pro && lknWcCieloTranslationsInput.version_pro !== 'N/A' ? 'lkn-wc-gateway-cielo-pro v' + lknWcCieloTranslationsInput.version_pro : 'N/A'} | `;
-
-        // Chaves cujo valor é credencial/segredo: nunca podem sair em texto puro na
-        // mensagem de suporte. Inclui as credenciais dos gateways do PRO (PIX/Boleto),
-        // que usam este mesmo script: license, webhook_key e webhook_value.
-        const sensitiveKeys = [
-          'merchant_id',
-          'merchant_key',
-          'client_id',
-          'client_secret',
-          'license',
-          'card_token',
-          'webhook_key',
-          'webhook_value'
-        ];
-
-        // Qualquer chave terminada em "_secret" também é credencial.
-        const isSensitiveKey = function(key) {
-          return sensitiveKeys.includes(key) || /_secret$/.test(key);
-        };
-
-        Object.keys(settings).forEach(function(key) {
-          if (key === 'general') return; // Ignora 'general'
-          if (key === 'validate_license') return; // Ignora 'validate_license'
-          if (key === 'pro') return; // Ignora 'pro'
-          if (key === 'fake_license_field') return; // Ignora 'fake_license_field'
-          if (key === 'fake_cardholder_field') return; // Ignora 'fake_cardholder_field'
-          if (key === 'fake_layout') return; // Ignora 'fake_layout'
-          if (key === 'fake_and_more_field') return; // Ignora 'fake_and_more_field',
-          if (key === 'transactions') return; // Ignora 'transactions'
-
-          let value = settings[key];
-
-          // 1. Normalização de valores vazios/nulos
-          if (value === undefined || value === null || value === '') {
-            value = 'null';
-          }
-
-          // 2. Lógica de Censura Dinâmica
-          if (isSensitiveKey(key) && value !== 'null') {
-            const strValue = String(value);
-            const len = strValue.length;
-
-            // Regra: Mostra no máximo 4, mas nunca mais que 1/3 da string para garantir segurança em strings curtas
-            // Ex: Se tem 32 chars, mostra 4. Se tem 4 chars, mostra 1. Se tem 2, mostra 0.
-            const keep = Math.min(4, Math.floor(len / 3)); 
-            
-            const start = strValue.slice(0, keep);
-            const end = strValue.slice(-keep);
-            // Se keep for 0, o slice(-0) pega tudo, então tratamos isso:
-            const safeEnd = keep > 0 ? strValue.slice(-keep) : '';
-            
-            // O meio é preenchido com asteriscos fixos (***) ou baseados no tamanho real
-            const middle = '*'.repeat(Math.max(1, len - (keep * 2)));
-
-            value = `${start}${middle}${safeEnd}`;
-          }
-
-          message += ` ${key}: ${value} |`;
+        const translations = lknWcCieloTranslationsInput || {};
+        const message = buildSupportMessage(translations.gateway_settings, {
+          gatewayId: gatewayId,
+          siteDomain: siteDomain,
+          versionFree: translations.version_free,
+          versionPro: translations.version_pro
         });
-        message += ' Aguardo retorno, obrigado!';
         window.open(`https://api.whatsapp.com/send/?phone=${whatsappNumber}&text=${encodeURIComponent(message)}`,'_blank');
       };
       }

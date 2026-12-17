@@ -119,7 +119,7 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 
 = 1.39.1 =
 ** 17/12/2026 **
-* Fix: the WhatsApp support button sent the gateway credentials (`client_id`, `client_secret` and, on the Pix/Boleto PRO gateways, `webhook_key`/`webhook_value`) unmasked in the message. Every credential is now censored with asterisks, keeping only the first and last characters.
+* Fix: the WhatsApp support button sent the gateway credentials (`client_id`, `client_secret`, `establishment_code` and, on the Pix/Boleto PRO gateways, `webhook_key`/`webhook_value`) unmasked in the message. Every credential is now censored with asterisks, keeping only the first and last characters; empty or incomplete fields no longer leak the value.
 
 = 1.39.0 =
 ** 25/11/2026 **
