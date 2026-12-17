@@ -4,7 +4,7 @@ Donate link: https://www.linknacional.com.br/wordpress/woocommerce/cielo/
 Tags: pagamento, cielo, pix, woocommerce, creditcard
 Requires at least: 6.0
 Tested up to: 7.1
-Stable tag: 1.39.0
+Stable tag: 1.39.1
 Requires PHP: 8.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
@@ -116,6 +116,13 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 7. Debit card front page with payment fields.
 
 == Changelog ==
+
+= 1.39.1 =
+** 17/12/2026 **
+* Fix: the WhatsApp support button sent the gateway credentials (`client_id`, `client_secret`, `establishment_code` and, on the Pix/Boleto PRO gateways, `webhook_key`/`webhook_value`) unmasked in the message. Every credential is now censored with asterisks, keeping only the first and last characters; empty or incomplete fields no longer leak the value.
+* Fix: the support message on the transactions screen now reports the free and PRO plugin versions. It used to show `vN/A` and `Plugin dependente: N/A` because the version is no longer stored in the transaction metadata; it now uses the version installed on the site, keeping the version of the time in parentheses when the legacy metadata has it.
+* Fix: zeroed shipping and interest/discount values were shown as `N/A` in the transactions support message; zero now prints as zero.
+* Tweak: the TID/PaymentId is now sent in full in the transactions support message (it is the transaction identifier support uses to find the transaction at Cielo, not a credential).
 
 = 1.39.0 =
 ** 25/11/2026 **
@@ -579,6 +586,9 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 * Plugin launch.
 
 == Upgrade Notice ==
+
+= 1.39.1 =
+* Fix: credentials are no longer sent unmasked in the WhatsApp support message.
 
 = 1.39.0 =
 * New: automatic refund when an order is cancelled (PRO), plus the refund permission filter used by the PRO plugin.
