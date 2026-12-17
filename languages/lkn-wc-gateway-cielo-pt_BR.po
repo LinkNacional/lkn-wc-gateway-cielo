@@ -1,7 +1,7 @@
 # Invoice Payment for WooCommerce tradução pt_BR
 msgid ""
 msgstr ""
-"Project-Id-Version: \n"
+"Project-Id-Version: CIELO API PIX, credit card, debit payment for WooCommerce 1.39.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
 "POT-Creation-Date: 2026-12-17T17:35:23+00:00\n"
@@ -1962,7 +1962,7 @@ msgstr "Taxa ou Desconto"
 msgid ""
 "Configure a fee or discount applied when the customer chooses this payment "
 "method."
-msgstr ""
+msgstr "Configure uma taxa ou desconto aplicado quando o cliente escolher este método de pagamento."
 
 #: includes/LknWcCieloPix.php:491
 msgid "Type"
@@ -1973,13 +1973,13 @@ msgstr "Tipo"
 msgid ""
 "Select fee or discount to be applied when the customer uses this payment "
 "method."
-msgstr ""
+msgstr "Selecione taxa ou desconto para ser aplicado quando o cliente usar este método de pagamento."
 
 #: includes/LknWcCieloPix.php:495 includes/LknWCGatewayCieloCredit.php:837
 #: includes/LknWCGatewayCieloDebit.php:1379
 msgid ""
 "Choose whether an extra amount or a discount is applied to the cart total."
-msgstr ""
+msgstr "Escolha se um valor extra ou um desconto é aplicado ao total do carrinho."
 
 #: includes/LknWcCieloPix.php:497 includes/LknWCGatewayCieloCredit.php:762
 #: includes/LknWCGatewayCieloCredit.php:839
@@ -2015,7 +2015,7 @@ msgstr "Cálculo"
 msgid ""
 "Choose whether the amount is a percentage of the cart subtotal or a fixed "
 "value."
-msgstr ""
+msgstr "Escolha se o valor é uma porcentagem do subtotal do carrinho ou um valor fixo."
 
 #: includes/LknWcCieloPix.php:513 includes/LknWCGatewayCieloCredit.php:855
 #: includes/LknWCGatewayCieloDebit.php:1397
@@ -2047,7 +2047,7 @@ msgstr "Valor"
 msgid ""
 "Enter the percentage (e.g. 5 for 5%) or the fixed amount in the store "
 "currency."
-msgstr ""
+msgstr "Informe a porcentagem (ex.: 5 para 5%) ou o valor fixo na moeda da loja."
 
 #: includes/LknWcCieloPix.php:529 includes/LknWCGatewayCieloCredit.php:871
 #: includes/LknWCGatewayCieloDebit.php:1413

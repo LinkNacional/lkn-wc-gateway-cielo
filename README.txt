@@ -119,6 +119,8 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 
 = 1.39.2 =
 ** 17/12/2026 **
+* New: fee or discount fields on each gateway settings page (credit, debit and PIX). On the free plan they appear as a preview with the PRO badge, without effect; the calculation is exclusive to the PRO plugin with an active license and adds up with the one configured in the Invoice plugin.
+* Tweak: the fee or discount select keeps its width when opened/closed (no longer shrinks because of the Invoice plugin CSS).
 * New: "Changelog" link at the end of the plugin row on the Plugins screen (fixed label "Changelog", not translated), pointing to the plugin changelog on WordPress.org.
 * Fix: the fraud-detection recommendation notice now uses its own Cielo AJAX action (the previous one was shared with woo-rede), so dismissing one plugin no longer affects the other.
 * Fix: prevents the `Undefined array key "person_type"` warning on the PIX CPF/CNPJ fields when the Brazilian Market settings are empty.
@@ -594,7 +596,7 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 == Upgrade Notice ==
 
 = 1.39.2 =
-* New "Changelog" link on the Plugins screen; fix to the fraud notice AJAX action and to the PIX `person_type` warning.
+* New fee/discount preview fields with PRO badge on the gateways; new "Changelog" link on the Plugins screen; fix to the fraud notice AJAX action and to the PIX `person_type` warning.
 
 = 1.39.1 =
 * Fix: credentials are no longer sent unmasked in the WhatsApp support message.

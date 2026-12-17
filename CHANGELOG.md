@@ -1,4 +1,6 @@
 # 1.39.2 - 17/12/2026
+* Novo: campos de taxa ou desconto na página de configuração de cada gateway (crédito, débito e PIX). No plano gratuito aparecem como demonstração com o selo PRO, sem efeito; o cálculo é exclusivo do plugin PRO com licença ativa e soma com o configurado no plugin Invoice.
+* Ajuste: o select dos campos de taxa ou desconto mantém a largura ao abrir/fechar (não encolhe mais pelo CSS do plugin Invoice).
 * Novo: link "Changelog" no final da linha do plugin, na lista de plugins (rótulo fixo "Changelog", sem tradução), apontando para o changelog do plugin no WordPress.org.
 * Correção: o aviso de recomendação do antifraude passou a usar uma ação AJAX própria do Cielo (a anterior era compartilhada com o woo-rede), evitando que o dismiss de um plugin interfira no outro.
 * Correção: evita o warning `Undefined array key "person_type"` nos campos de CPF/CNPJ do PIX quando a configuração do Brazilian Market está vazia.
