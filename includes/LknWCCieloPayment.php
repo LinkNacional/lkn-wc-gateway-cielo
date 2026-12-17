@@ -287,6 +287,10 @@ final class LknWCCieloPayment
         $settings['retry_payments'] = 'no';
         $settings['retry_interval'] = 6;
         $settings['save_card_token'] = 'disabled';
+        // Taxa/desconto por gateway e PRO: sem licenca volta ao padrao.
+        $settings['fee_or_discount_type'] = 'none';
+        $settings['fee_or_discount_mode'] = 'percent';
+        $settings['fee_or_discount_value'] = '0';
 
         for ($c = 1; $c <= 18; ++$c) {
             $settings[$c . 'x'] = '0';
