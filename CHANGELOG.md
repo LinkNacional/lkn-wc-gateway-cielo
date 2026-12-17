@@ -1,3 +1,6 @@
+# 1.39.1 - 17/12/2026
+* Correção: o botão de suporte do WhatsApp enviava as credenciais do gateway sem máscara na mensagem — `client_id` e `client_secret` (débito) e, nos gateways PIX/Boleto do PRO, `webhook_key` e `webhook_value`. Agora toda credencial sai censurada com asteriscos, mostrando apenas os primeiros e os últimos caracteres.
+
 # 1.39.0 - 25/11/2026
 * Novo: opção "Reembolso automático no cancelamento" nos gateways de crédito e débito (PRO). Com ela habilitada, cancelar um pedido pago dispara o reembolso total pela Cielo. No plano gratuito a opção aparece como demonstração com o selo PRO, sem efeito.
 * Ajuste: a verificação de permissão do estorno passa pelo filtro `lkn_wc_cielo_user_can_refund`, permitindo que o PRO estorne pedidos fora de uma sessão de admin (cancelamento feito pelo cliente ou por cron).
