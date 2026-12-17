@@ -1,3 +1,10 @@
+# 1.39.2 - 17/12/2026
+* Novo: campos de taxa ou desconto na página de configuração de cada gateway (crédito, débito e PIX). No plano gratuito aparecem como demonstração com o selo PRO, sem efeito; o cálculo é exclusivo do plugin PRO com licença ativa e soma com o configurado no plugin Invoice.
+* Ajuste: o select dos campos de taxa ou desconto mantém a largura ao abrir/fechar (não encolhe mais pelo CSS do plugin Invoice).
+* Novo: link "Changelog" no final da linha do plugin, na lista de plugins (rótulo fixo "Changelog", sem tradução), apontando para o changelog do plugin no WordPress.org.
+* Correção: o aviso de recomendação do antifraude passou a usar uma ação AJAX própria do Cielo (a anterior era compartilhada com o woo-rede), evitando que o dismiss de um plugin interfira no outro.
+* Correção: evita o warning `Undefined array key "person_type"` nos campos de CPF/CNPJ do PIX quando a configuração do Brazilian Market está vazia.
+
 # 1.39.1 - 17/12/2026
 * Correção: o botão de suporte do WhatsApp enviava as credenciais do gateway sem máscara na mensagem — `client_id` e `client_secret` (débito), `establishment_code` e, nos gateways PIX/Boleto do PRO, `webhook_key` e `webhook_value`. Agora toda credencial sai censurada com asteriscos, mostrando apenas os primeiros e os últimos caracteres; campos vazios ou incompletos não vazam o valor.
 * Correção: a mensagem do botão de suporte da tela de transações agora informa a versão do plugin gratuito e do PRO. Antes saía `vN/A` e `Plugin dependente: N/A`, porque a versão deixou de ser gravada nos metadados da transação — passa a usar a versão instalada no site, mantendo a versão da época entre parênteses quando o metadado antigo a tiver.

@@ -23,3 +23,6 @@ delete_option('woocommerce_lkn_cielo_debit_settings');
 delete_option('lkn_cielo_pro_update_screen_shown');
 delete_option('lkn_cielo_pro_update_notice_dismissed');
 delete_option('lkn_cielo_pro_update_email_sent');
+
+// Dispensa do aviso de recomendação do antifraude (compartilhada com o woo-rede).
+delete_option('lkn_cielo_fraud_notice_dismissed');
