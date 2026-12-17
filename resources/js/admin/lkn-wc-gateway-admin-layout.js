@@ -993,7 +993,24 @@
         let message = '#suporte-info Olá! Preciso de suporte com meu gateway de pagamento Cielo. Estou com problemas na transação e segue os dados para verificação:';
         message += ` Gateway: ${gatewayId} | Site: ${siteDomain} | Plugin: lkn-wc-gateway-cielo v${lknWcCieloTranslationsInput.version_free} | Plugin dependente: ${lknWcCieloTranslationsInput.version_pro && lknWcCieloTranslationsInput.version_pro !== 'N/A' ? 'lkn-wc-gateway-cielo-pro v' + lknWcCieloTranslationsInput.version_pro : 'N/A'} | `;
 
-        const sensitiveKeys = ['merchant_id', 'merchant_key', 'license', 'card_token'];
+        // Chaves cujo valor é credencial/segredo: nunca podem sair em texto puro na
+        // mensagem de suporte. Inclui as credenciais dos gateways do PRO (PIX/Boleto),
+        // que usam este mesmo script: license, webhook_key e webhook_value.
+        const sensitiveKeys = [
+          'merchant_id',
+          'merchant_key',
+          'client_id',
+          'client_secret',
+          'license',
+          'card_token',
+          'webhook_key',
+          'webhook_value'
+        ];
+
+        // Qualquer chave terminada em "_secret" também é credencial.
+        const isSensitiveKey = function(key) {
+          return sensitiveKeys.includes(key) || /_secret$/.test(key);
+        };
 
         Object.keys(settings).forEach(function(key) {
           if (key === 'general') return; // Ignora 'general'
@@ -1013,7 +1030,7 @@
           }
 
           // 2. Lógica de Censura Dinâmica
-          if (sensitiveKeys.includes(key) && value !== 'null') {
+          if (isSensitiveKey(key) && value !== 'null') {
             const strValue = String(value);
             const len = strValue.length;
 
