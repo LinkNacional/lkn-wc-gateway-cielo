@@ -10,14 +10,25 @@ bundler: usam só `vm` + `assert` do Node — **zero dependências**.
   Simula o autocomplete/autofill do navegador injetando a validade em `MM/AAAA`
   (ex.: `06/2025`) e verifica a normalização para `MM/AA` (ex.: `06/25`), além
   de número e CVC.
+- `lkn-cielo-support-message.test.js` — testa a censura da mensagem do botão de
+  suporte (WhatsApp) em `resources/js/admin/lkn-wc-gateway-admin-layout.js`
+  (`window.LknCieloSupportMessage`): garante que nenhuma credencial
+  (`client_id`, `client_secret`, `merchant_id`, `merchant_key`,
+  `establishment_code`, `license`, `card_token`, `webhook_key`,
+  `webhook_value`, qualquer `*_secret`) saia em texto puro — inclusive com
+  campo vazio, ausente, string curta ou valor estruturado — e que a
+  configuração não sensível continue visível. jQuery/document falsos: os
+  callbacks de `load`/`ready` não rodam.
 
 ## Como rodar
 
 ```bash
 node tests/js/lkn-card-fields.autocomplete.test.js
+node tests/js/lkn-cielo-support-message.test.js
 ```
 
-Encerra com código `0` quando tudo passa (`passed: 18   failed: 0`).
+Encerra com código `0` quando tudo passa (`passed: 18   failed: 0` e
+`passed: 83   failed: 0`).
 
 ## Convenções
 

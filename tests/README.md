@@ -94,6 +94,7 @@ Além da suíte PHP (PHPUnit), os scripts de front-end têm testes em `tests/js/
 
 ```bash
 node tests/js/lkn-card-fields.autocomplete.test.js
+node tests/js/lkn-cielo-support-message.test.js
 ```
 
 > A pasta `tests/` **não** é empacotada no `.zip` de release — os workflows do
