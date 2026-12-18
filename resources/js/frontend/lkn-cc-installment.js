@@ -62,6 +62,15 @@
     })
   }
 
+  function lknWCCieloParseInstallmentInterest(value) {
+    try {
+      const parsed = JSON.parse(value)
+      return Array.isArray(parsed) ? parsed : []
+    } catch (e) {
+      return []
+    }
+  }
+
   function lknWCCieloLoadInstallments() {
     const lknInstallmentSelect = document.getElementById('lkn_cc_installments')
     const lknTotal = document.getElementById('lkn_cc_installment_total') // produto + frete
@@ -77,7 +86,7 @@
     }
 
     if (lknInstallmentInterest) {
-      lknInstallmentInterest = JSON.parse(lknInstallmentInterest.value)
+      lknInstallmentInterest = lknWCCieloParseInstallmentInterest(lknInstallmentInterest.value)
     }
 
     if (lknInstallmentMin) {

@@ -128,6 +128,15 @@
     }
   }
 
+  function lknWCCieloParseInstallmentInterest(value) {
+    try {
+      const parsed = JSON.parse(value)
+      return Array.isArray(parsed) ? parsed : []
+    } catch (e) {
+      return []
+    }
+  }
+
   function lknWCCieloLoadInstallments() {
     const typeCard = $('#lkn_cc_type')
     const lknInstallmentSelect = document.getElementById('lkn_cc_dc_installments')
@@ -165,7 +174,7 @@
     }
 
     if (lknInstallmentInterest) {
-      lknInstallmentInterest = JSON.parse(lknInstallmentInterest.value)
+      lknInstallmentInterest = lknWCCieloParseInstallmentInterest(lknInstallmentInterest.value)
     }
 
     if (lknInstallmentMin) {

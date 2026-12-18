@@ -79,7 +79,7 @@ function buildHarness (options) {
         lkn_cc_discounts_total: makeElement(0),
         lkn_cc_installment_limit: makeElement(options.limit != null ? options.limit : 4),
         lkn_cc_installment_min: makeElement(5),
-        lkn_cc_installment_interest: makeElement(JSON.stringify(options.interest || [])),
+        lkn_cc_installment_interest: makeElement(options.interestRaw != null ? options.interestRaw : JSON.stringify(options.interest || [])),
         'lkn-cc-installment-row': { style: {} },
         lkn_cc_dc_installment_total: makeElement(options.total != null ? options.total : 300),
         lkn_cc_dc_fees_total: makeElement(options.fees != null ? options.fees : 10),
@@ -87,7 +87,7 @@ function buildHarness (options) {
         lkn_cc_dc_discounts_total: makeElement(0),
         lkn_cc_dc_installment_limit: makeElement(options.limit != null ? options.limit : 4),
         lkn_cc_dc_installment_min: makeElement(5),
-        lkn_cc_dc_installment_interest: makeElement(JSON.stringify(options.interest || [])),
+        lkn_cc_dc_installment_interest: makeElement(options.interestRaw != null ? options.interestRaw : JSON.stringify(options.interest || [])),
         'lkn-cc-dc-installment-row': { style: {} }
     }
     const document = {
@@ -172,6 +172,29 @@ console.log('\n=== lkn-cc-installment.js (crédito) ===\n')
     check('2x com desconto 10% e taxa 10', optionFor(h.select, 2), '2x de ' + money(140) + ' (10% de desconto)')
 }
 
+// 3b) Guard: hidden de juros vazio, malformado ou nulo não pode derrubar o select.
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, interestRaw: '' })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('interest vazio nao lanca excecao', !threw)
+    check('interest vazio ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
+}
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, interestRaw: '{quebrado' })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('JSON invalido nao lanca excecao', !threw)
+    check('JSON invalido ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
+}
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, interestRaw: 'null' })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('JSON null nao lanca excecao', !threw)
+    check('JSON null ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
+}
+
 console.log('\n=== lkn-cc-dc-installment.js (débito/crédito 3DS) ===\n')
 
 // 4) Crédito/débito com taxa fixa: mesma divisão do total.
@@ -187,6 +210,15 @@ console.log('\n=== lkn-cc-dc-installment.js (débito/crédito 3DS) ===\n')
     const h = buildHarness({ total: 300, fees: 10, limit: 4, interest: [{ id: 2, interest: 10 }] })
     vm.runInContext(fs.readFileSync(DC_FILE, 'utf8'), h.sandbox)
     check('2x com juros 10% e taxa 10', optionFor(h.select, 2), '2x de ' + money(170) + ' (10% de juros)')
+}
+
+// 6) Guard no crédito/débito 3DS: hidden inválido não derruba o select.
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, interestRaw: '{quebrado' })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(DC_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('DC JSON invalido nao lanca excecao', !threw)
+    check('DC JSON invalido ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
 }
 
 console.log('\n----------------------------------------')
