@@ -1,4 +1,5 @@
 # 1.39.2 - 17/12/2026
+* Correção: o select de parcelas do cartão de crédito no checkout por shortcode deixou de depender da moeda localizada chegar preenchida — se `currency` faltar (ex.: enfileiramento pelo PRO no Elementor), usa BRL em vez de lançar erro e esconder o select.
 * Correção: o select de parcelas do checkout por shortcode (crédito e débito/crédito) não quebra mais quando o campo de juros/desconto vem vazio ou malformado — o parse da configuração é protegido e o select mantém as opções sem juros.
 * Correção: no checkout por shortcode, o select de parcelas do cartão de crédito e do débito/crédito somava a taxa do carrinho inteira em cada parcela (2x de 310 mostrava 160 em vez de 155); agora taxa, juros e desconto entram no total e são divididos por parcela.
 * Novo: campos de taxa ou desconto na página de configuração de cada gateway (crédito, débito e PIX). No plano gratuito aparecem como demonstração com o selo PRO, sem efeito; o cálculo é exclusivo do plugin PRO com licença ativa e soma com o configurado no plugin Invoice.

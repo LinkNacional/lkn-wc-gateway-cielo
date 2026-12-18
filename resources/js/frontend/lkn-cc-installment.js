@@ -62,6 +62,13 @@
     })
   }
 
+  function lknWCCieloCreditCurrency() {
+    if (typeof lknWCCieloCredit !== 'undefined' && lknWCCieloCredit && lknWCCieloCredit.currency) {
+      return lknWCCieloCredit.currency
+    }
+    return 'BRL'
+  }
+
   function lknWCCieloParseInstallmentInterest(value) {
     try {
       const parsed = JSON.parse(value)
@@ -136,13 +143,13 @@
               } else if (installmentObj.interest) {
                 const interestAmount = (subtotalShipping - discountsTotal) + ((subtotalShipping) * (installmentObj.interest / 100))
                 const interestInstallment = (interestAmount + feesTotal + taxesTotal) / i
-                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(interestInstallment)
+                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(interestInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.interest + '% de juros)')
                 hasCustomConfig = true
               } else if (installmentObj.discount) {
                 const discountAmount = (subtotalShipping - discountsTotal) - ((subtotalShipping) * (installmentObj.discount / 100))
                 const discountInstallment = (discountAmount + feesTotal + taxesTotal) / i
-                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(discountInstallment)
+                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(discountInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.discount + '% de desconto)')
                 hasCustomConfig = true
               }
@@ -150,7 +157,7 @@
             }
           }
           if (!hasCustomConfig) {
-            formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(finalInstallment)
+            formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(finalInstallment)
             let defaultText = ' sem juros'
             if (typeof lknWCCieloCreditConfig !== 'undefined' && lknWCCieloCreditConfig.interest_or_discount === 'discount') {
               defaultText = ''
@@ -159,7 +166,7 @@
           }
         } else {
           finalInstallment = (subtotalShipping - discountsTotal + feesTotal + taxesTotal) / i
-          formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(finalInstallment)
+          formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(finalInstallment)
           text = document.createTextNode(i + 'x de ' + formatedInstallment)
         }
 

@@ -101,6 +101,14 @@ function buildHarness (options) {
         '#lkn-cc-dc-installment-row': { length: 1 },
         '#lkn-save-debit-credit-card-row': { length: 1 }
     }
+    const creditVars = { licenseResult: true }
+    if (options.currency !== null) {
+        creditVars.currency = options.currency || 'BRL'
+    }
+    const dcbVars = { licenseResult: true }
+    if (options.currency !== null) {
+        dcbVars.currency = options.currency || 'BRL'
+    }
     const sandbox = {
         window: {},
         document: document,
@@ -108,9 +116,9 @@ function buildHarness (options) {
         console: console,
         setTimeout: setTimeout,
         clearTimeout: clearTimeout,
-        lknWCCieloCredit: { currency: 'BRL', licenseResult: true },
+        lknWCCieloCredit: creditVars,
         lknWCCieloCreditConfig: { interest_or_discount: options.interest_or_discount || 'interest' },
-        lknWCCielo3ds: { currency: 'BRL', licenseResult: true },
+        lknWCCielo3ds: dcbVars,
         lknWCCielo3dsConfig: { interest_or_discount: options.interest_or_discount || 'interest' }
     }
     vm.createContext(sandbox)
@@ -193,6 +201,22 @@ console.log('\n=== lkn-cc-installment.js (crédito) ===\n')
     try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
     checkTrue('JSON null nao lanca excecao', !threw)
     check('JSON null ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
+}
+
+// 3c) Guard: sem currency nos args localizados não pode lançar (PRO enfileira via Elementor sem currency).
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, currency: null })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('sem currency nao lanca excecao', !threw)
+    check('sem currency ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
+}
+{
+    const h = buildHarness({ total: 300, fees: 10, limit: 4, currency: '' })
+    let threw = false
+    try { vm.runInContext(fs.readFileSync(CREDIT_FILE, 'utf8'), h.sandbox) } catch (e) { threw = true }
+    checkTrue('currency vazia nao lanca excecao', !threw)
+    check('currency vazia ainda popula 2x', optionFor(h.select, 2), '2x de ' + money(155) + ' sem juros')
 }
 
 console.log('\n=== lkn-cc-dc-installment.js (débito/crédito 3DS) ===\n')
