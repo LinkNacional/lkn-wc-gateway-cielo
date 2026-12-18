@@ -1,4 +1,5 @@
 # 1.39.2 - 17/12/2026
+* Correção: no checkout por shortcode, o select de parcelas do cartão de crédito e do débito/crédito somava a taxa do carrinho inteira em cada parcela (2x de 310 mostrava 160 em vez de 155); agora taxa, juros e desconto entram no total e são divididos por parcela.
 * Novo: campos de taxa ou desconto na página de configuração de cada gateway (crédito, débito e PIX). No plano gratuito aparecem como demonstração com o selo PRO, sem efeito; o cálculo é exclusivo do plugin PRO com licença ativa e soma com o configurado no plugin Invoice.
 * Ajuste: o select dos campos de taxa ou desconto mantém a largura ao abrir/fechar (não encolhe mais pelo CSS do plugin Invoice).
 * Novo: link "Changelog" no final da linha do plugin, na lista de plugins (rótulo fixo "Changelog", sem tradução), apontando para o changelog do plugin no WordPress.org.

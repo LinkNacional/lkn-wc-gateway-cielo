@@ -115,8 +115,8 @@
 
         // Se a versão PRO está ativa, usar cálculo complexo
         if (typeof lknWCCieloCredit !== 'undefined' && lknWCCieloCredit.licenseResult) {
-          let installmentBase = (subtotalShipping - discountsTotal) / i
-          finalInstallment = installmentBase + feesTotal + taxesTotal
+          let installmentBase = (subtotalShipping - discountsTotal + feesTotal + taxesTotal) / i
+          finalInstallment = installmentBase
           let hasCustomConfig = false
           for (let t = 0; t < lknInstallmentInterest.length; t++) {
             const installmentObj = lknInstallmentInterest[t]
@@ -126,13 +126,13 @@
                 hasCustomConfig = true
               } else if (installmentObj.interest) {
                 const interestAmount = (subtotalShipping - discountsTotal) + ((subtotalShipping) * (installmentObj.interest / 100))
-                const interestInstallment = (interestAmount / i) + feesTotal + taxesTotal
+                const interestInstallment = (interestAmount + feesTotal + taxesTotal) / i
                 formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(interestInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.interest + '% de juros)')
                 hasCustomConfig = true
               } else if (installmentObj.discount) {
                 const discountAmount = (subtotalShipping - discountsTotal) - ((subtotalShipping) * (installmentObj.discount / 100))
-                const discountInstallment = (discountAmount / i) + feesTotal + taxesTotal
+                const discountInstallment = (discountAmount + feesTotal + taxesTotal) / i
                 formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(discountInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.discount + '% de desconto)')
                 hasCustomConfig = true
