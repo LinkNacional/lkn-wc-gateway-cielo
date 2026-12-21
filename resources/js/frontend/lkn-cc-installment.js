@@ -62,6 +62,22 @@
     })
   }
 
+  function lknWCCieloCreditCurrency() {
+    if (typeof lknWCCieloCredit !== 'undefined' && lknWCCieloCredit && lknWCCieloCredit.currency) {
+      return lknWCCieloCredit.currency
+    }
+    return 'BRL'
+  }
+
+  function lknWCCieloParseInstallmentInterest(value) {
+    try {
+      const parsed = JSON.parse(value)
+      return Array.isArray(parsed) ? parsed : []
+    } catch (e) {
+      return []
+    }
+  }
+
   function lknWCCieloLoadInstallments() {
     const lknInstallmentSelect = document.getElementById('lkn_cc_installments')
     const lknTotal = document.getElementById('lkn_cc_installment_total') // produto + frete
@@ -77,7 +93,7 @@
     }
 
     if (lknInstallmentInterest) {
-      lknInstallmentInterest = JSON.parse(lknInstallmentInterest.value)
+      lknInstallmentInterest = lknWCCieloParseInstallmentInterest(lknInstallmentInterest.value)
     }
 
     if (lknInstallmentMin) {
@@ -115,8 +131,8 @@
 
         // Se a versão PRO está ativa, usar cálculo complexo
         if (typeof lknWCCieloCredit !== 'undefined' && lknWCCieloCredit.licenseResult) {
-          let installmentBase = (subtotalShipping - discountsTotal) / i
-          finalInstallment = installmentBase + feesTotal + taxesTotal
+          let installmentBase = (subtotalShipping - discountsTotal + feesTotal + taxesTotal) / i
+          finalInstallment = installmentBase
           let hasCustomConfig = false
           for (let t = 0; t < lknInstallmentInterest.length; t++) {
             const installmentObj = lknInstallmentInterest[t]
@@ -126,14 +142,14 @@
                 hasCustomConfig = true
               } else if (installmentObj.interest) {
                 const interestAmount = (subtotalShipping - discountsTotal) + ((subtotalShipping) * (installmentObj.interest / 100))
-                const interestInstallment = (interestAmount / i) + feesTotal + taxesTotal
-                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(interestInstallment)
+                const interestInstallment = (interestAmount + feesTotal + taxesTotal) / i
+                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(interestInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.interest + '% de juros)')
                 hasCustomConfig = true
               } else if (installmentObj.discount) {
                 const discountAmount = (subtotalShipping - discountsTotal) - ((subtotalShipping) * (installmentObj.discount / 100))
-                const discountInstallment = (discountAmount / i) + feesTotal + taxesTotal
-                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(discountInstallment)
+                const discountInstallment = (discountAmount + feesTotal + taxesTotal) / i
+                formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(discountInstallment)
                 text = document.createTextNode(i + 'x de ' + formatedInstallment + ' (' + installmentObj.discount + '% de desconto)')
                 hasCustomConfig = true
               }
@@ -141,7 +157,7 @@
             }
           }
           if (!hasCustomConfig) {
-            formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(finalInstallment)
+            formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(finalInstallment)
             let defaultText = ' sem juros'
             if (typeof lknWCCieloCreditConfig !== 'undefined' && lknWCCieloCreditConfig.interest_or_discount === 'discount') {
               defaultText = ''
@@ -150,7 +166,7 @@
           }
         } else {
           finalInstallment = (subtotalShipping - discountsTotal + feesTotal + taxesTotal) / i
-          formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCredit.currency }).format(finalInstallment)
+          formatedInstallment = new Intl.NumberFormat('pt-br', { style: 'currency', currency: lknWCCieloCreditCurrency() }).format(finalInstallment)
           text = document.createTextNode(i + 'x de ' + formatedInstallment)
         }
 

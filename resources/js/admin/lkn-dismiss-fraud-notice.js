@@ -1,46 +1,48 @@
 /**
- * Lida com o dismiss da notificação do plugin de detecção de fraude
+ * Dispensa do aviso de recomendação do plugin de antifraude (Cielo).
+ *
+ * Lê data-action/data-nonce do próprio aviso — sem wp_localize_script e sem
+ * script inline. A ação é exclusiva do Cielo (lkn_cielo_dismiss_fraud_notice),
+ * então não colide com o aviso do woo-rede nem com o dismiss nativo do core.
  */
-jQuery(document).ready(function($) {
-    // Interceptar o clique no botão dismiss da notificação específica do Cielo
-    $(document).on('click', '.lkn-cielo-fraud-notice .notice-dismiss', function(e) {
-        e.preventDefault();
-        
-        var $notice = $(this).closest('.notice');
-        
-        // Fazer requisição AJAX para salvar o dismiss permanentemente
-        $.ajax({
-            url: lknCieloDismissNotice.ajax_url,
-            type: 'POST',
-            data: {
-                action: lknCieloDismissNotice.action,
-                nonce: lknCieloDismissNotice.nonce
-            },
-            beforeSend: function() {
-                // Opcional: adicionar loading indicator
-                $notice.find('.notice-dismiss').addClass('loading');
-            },
-            success: function(response) {
-                if (response.success) {
-                    // Remover a notificação visualmente (WordPress já faz isso, mas garantindo)
-                    $notice.fadeOut(300, function() {
-                        $(this).remove();
-                    });
-                } else {
-                    console.error('Erro ao dispensar notificação:', response.data.message);
-                    // Se falhou, manter a notificação visível
-                }
-            },
-            error: function(xhr, status, error) {
-                console.error('Erro AJAX ao dispensar notificação:', error);
-                // Se falhou, manter a notificação visível
-            },
-            complete: function() {
-                $notice.find('.notice-dismiss').removeClass('loading');
-            }
-        });
-        
-        // Prevenir o comportamento padrão do WordPress
-        return false;
-    });
-});
+(function () {
+	'use strict';
+
+	document.addEventListener('click', function (event) {
+		var target = event.target;
+
+		if (!target || typeof target.closest !== 'function') {
+			return;
+		}
+
+		var dismiss = target.closest('.lkn-cielo-fraud-notice .notice-dismiss');
+
+		if (!dismiss) {
+			return;
+		}
+
+		var notice = dismiss.closest('[data-action]');
+
+		if (!notice) {
+			return;
+		}
+
+		event.preventDefault();
+		event.stopPropagation();
+
+		var body = new URLSearchParams();
+		body.append('action', notice.getAttribute('data-action') || '');
+		body.append('nonce', notice.getAttribute('data-nonce') || '');
+
+		fetch(window.ajaxurl || '/wp-admin/admin-ajax.php', {
+			method: 'POST',
+			credentials: 'same-origin',
+			headers: { 'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8' },
+			body: body.toString()
+		}).then(function () {
+			notice.remove();
+		}).catch(function () {
+			notice.remove();
+		});
+	}, true);
+})();

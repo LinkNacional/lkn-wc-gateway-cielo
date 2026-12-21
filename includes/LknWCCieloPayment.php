@@ -169,9 +169,16 @@ final class LknWCCieloPayment
      */
     private function define_admin_hooks(): void
     {
-        $this->loader->add_action('admin_notices', $this, 'lkn_admin_notice');
+        // Aviso de recomendação do antifraude: classe própria com ação AJAX
+        // exclusiva do Cielo (a antiga era compartilhada com o woo-rede). A option
+        // de dispensa é compartilhada: fechar em um silencia os dois para sempre.
+        $fraud_notice = new LknWCCieloFraudNotice();
+        $this->loader->add_action('admin_enqueue_scripts', $fraud_notice, 'enqueue_assets');
+        $this->loader->add_action('admin_notices', $fraud_notice, 'maybe_render_notice');
+        $this->loader->add_action('wp_ajax_' . LknWCCieloFraudNotice::AJAX_DISMISS, $fraud_notice, 'dismiss_notice');
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta', 10, 2);
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta_pro', 10, 2);
+        $this->loader->add_filter('plugin_row_meta', $this, 'lkn_wc_cielo_changelog_link', 99, 2);
         $this->loader->add_action('lkn_schedule_check_free_pix_payment_hook', LknWcCieloRequest::class, 'check_payment', 10, 2);
         $this->loader->add_action('lkn_remove_custom_cron_job_hook', LknWcCieloRequest::class, 'lkn_remove_custom_cron_job', 10, 2);
         
@@ -280,6 +287,10 @@ final class LknWCCieloPayment
         $settings['retry_payments'] = 'no';
         $settings['retry_interval'] = 6;
         $settings['save_card_token'] = 'disabled';
+        // Taxa/desconto por gateway e PRO: sem licenca volta ao padrao.
+        $settings['fee_or_discount_type'] = 'none';
+        $settings['fee_or_discount_mode'] = 'percent';
+        $settings['fee_or_discount_value'] = '0';
 
         for ($c = 1; $c <= 18; ++$c) {
             $settings[$c . 'x'] = '0';
@@ -391,8 +402,6 @@ final class LknWCCieloPayment
 
         $this->loader->add_action('wp_ajax_lkn_get_recent_cielo_orders', $this, 'ajax_get_recent_cielo_orders');
         $this->loader->add_action('wp_ajax_nopriv_lkn_get_recent_cielo_orders', $this, 'ajax_get_recent_cielo_orders');
-
-        $this->loader->add_action('wp_ajax_lkn_dismiss_fraud_notice', $this, 'ajax_dismiss_fraud_notice');
 
         $this->loader->add_action('woocommerce_review_order_after_order_total', $this, 'display_payment_installment_info');
     }
@@ -923,27 +932,6 @@ final class LknWCCieloPayment
     }
 
     /**
-     * Show admin notice for fraud detection plugin
-     */
-    public function lkn_admin_notice(): void
-    {
-        // Verificar se usuario já dispensou a notificação
-        $notice_dismissed = get_option('lkn_cielo_fraud_notice_dismissed', 'no');
-
-        if ($notice_dismissed === 'no' && (!file_exists(WP_PLUGIN_DIR . '/fraud-scam-detection-woocommerce/fraud-scam-detection-woocommerce.php') && !file_exists(WP_PLUGIN_DIR . '/fraud-and-scam-detection-for-woocommerce/fraud-scam-detection-woocommerce.php')) && (!is_plugin_active('integration-rede-for-woocommerce/integration-rede-for-woocommerce.php') && !is_plugin_active('woo-rede/integration-rede-for-woocommerce.php'))) {
-            // Enfileirar script para dismiss da notificação
-            wp_enqueue_script('lkn-cielo-dismiss-notice', LKN_WC_GATEWAY_CIELO_DIR_URL . 'resources/js/admin/lkn-dismiss-fraud-notice.js', array('jquery'), LKN_WC_CIELO_VERSION, true);
-            wp_localize_script('lkn-cielo-dismiss-notice', 'lknCieloDismissNotice', array(
-                'ajax_url' => admin_url('admin-ajax.php'),
-                'nonce' => wp_create_nonce('lkn_dismiss_fraud_notice_nonce'),
-                'action' => 'lkn_dismiss_fraud_notice'
-            ));
-            
-            require LKN_WC_GATEWAY_CIELO_DIR . 'includes/views/notices/LknWcCieloDownloadNotice.php';
-        }
-    }
-
-    /**
      * Declare WooCommerce Blocks compatibility
      */
     public function wcEditorBlocksActive(): void
@@ -1021,6 +1009,25 @@ final class LknWCCieloPayment
 
         // Adicione o novo link ao array de metadados do plugin
         $plugin_meta[] = $new_meta_link;
+
+        return $plugin_meta;
+    }
+
+    /**
+     * Link para o changelog do plugin na lista de plugins (após "Ver detalhes").
+     */
+    public function lkn_wc_cielo_changelog_link($plugin_meta, $plugin_file)
+    {
+        if ($plugin_file !== LKN_WC_CIELO_FILE_BASENAME) {
+            return $plugin_meta;
+        }
+
+        $plugin_meta[] = sprintf(
+            // translators: %1$s is the changelog URL, %2$s is the changelog text
+            '<a href="%1$s" target="_blank" rel="noopener noreferrer">%2$s</a>',
+            esc_url('https://br.wordpress.org/plugins/lkn-wc-gateway-cielo/#developers'),
+            'Changelog'
+        );
 
         return $plugin_meta;
     }
@@ -1492,34 +1499,6 @@ final class LknWCCieloPayment
         
         if ($gateway && method_exists($gateway, 'add_partial_capture_button')) {
             $gateway->add_partial_capture_button($order_id);
-        }
-    }
-
-    /**
-     * AJAX handler to dismiss fraud detection notice
-     */
-    public function ajax_dismiss_fraud_notice()
-    {
-        // Verificar nonce de segurança
-        if (!isset($_POST['nonce']) || !wp_verify_nonce(sanitize_text_field(wp_unslash($_POST['nonce'])), 'lkn_dismiss_fraud_notice_nonce')) {
-            wp_send_json_error(array('message' => __('Security check failed', 'lkn-wc-gateway-cielo')));
-            return;
-        }
-
-        // Verificar permissões de usuário
-        if (!current_user_can('manage_options')) {
-            wp_send_json_error(array('message' => __('Insufficient permissions', 'lkn-wc-gateway-cielo')));
-            return;
-        }
-
-        // Atualizar opção para dispensar a notificação
-        update_option('lkn_cielo_fraud_notice_dismissed', 'yes');
-        $updated = get_option('lkn_cielo_fraud_notice_dismissed') === 'yes';
-
-        if ($updated) {
-            wp_send_json_success(array('message' => __('Notice dismissed successfully', 'lkn-wc-gateway-cielo')));
-        } else {
-            wp_send_json_error(array('message' => __('Failed to dismiss notice', 'lkn-wc-gateway-cielo')));
         }
     }
 
