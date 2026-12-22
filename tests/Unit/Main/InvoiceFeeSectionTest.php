@@ -90,11 +90,11 @@ class InvoiceFeeSectionTest extends TestCase
         }
 
         $this->assertMatchesRegularExpression(
-            "/'invoiceDesc'[\s\S]{0,1200}invoice_fee_discount[\s\S]{0,200}'credit_card'/",
+            "/'credit_card'[\s\S]{0,200}invoice_fee_discount[\s\S]{0,200}'installment_payment'/",
             $sources['credit']
         );
         $this->assertMatchesRegularExpression(
-            "/'invoiceDesc'[\s\S]{0,1200}invoice_fee_discount[\s\S]{0,200}'card'/",
+            "/'card'[\s\S]{0,200}invoice_fee_discount[\s\S]{0,200}'installment_payment'/",
             $sources['debit']
         );
     }

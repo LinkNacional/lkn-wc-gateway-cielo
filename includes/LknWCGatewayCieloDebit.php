@@ -455,11 +455,11 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                     'data-title-description' => __('Text shown on invoice, must not contain special characters or numbers.', 'lkn-wc-gateway-cielo'),
                 )
             ),
-            'invoice_fee_discount' => LknWCCieloInvoiceSection::field(),
             'card' => array(
                 'title' => esc_attr__('Card', 'lkn-wc-gateway-cielo'),
                 'type'  => 'title',
             ),
+            'invoice_fee_discount' => LknWCCieloInvoiceSection::field(),
             'installment_payment' => array(
                 'title'       => __('Installment payments', 'lkn-wc-gateway-cielo'),
                 'type'        => 'checkbox',
