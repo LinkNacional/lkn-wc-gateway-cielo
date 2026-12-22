@@ -353,6 +353,7 @@ final class LknWCCieloInvoiceSection
             'fallbackUrl'  => function_exists('wp_login_url') ? wp_login_url() : admin_url('plugins.php'),
             'successText'  => __('Success!', 'lkn-wc-gateway-cielo'),
             'loadingText'  => __('Installing…', 'lkn-wc-gateway-cielo'),
+            'activateText' => __('Activating…', 'lkn-wc-gateway-cielo'),
             'errorText'    => __('Could not complete the operation.', 'lkn-wc-gateway-cielo'),
         ));
     }

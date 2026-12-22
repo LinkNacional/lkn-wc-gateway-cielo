@@ -28,14 +28,17 @@
             bar.style.transition = 'width 6s linear';
             bar.style.width = '90%';
         }
+        var installAction = btn.getAttribute('data-install-action') || 'install';
         if (text) {
-            text.textContent = cfg.loadingText || 'Installing…';
+            text.textContent = installAction === 'activate'
+                ? (cfg.activateText || 'Activating…')
+                : (cfg.loadingText || 'Installing…');
         }
 
         var body = new URLSearchParams();
         body.append('action', cfg.action || '');
         body.append('nonce', cfg.nonce || '');
-        body.append('install_action', btn.getAttribute('data-install-action') || 'install');
+        body.append('install_action', installAction);
 
         fetch(cfg.ajaxurl || '/wp-admin/admin-ajax.php', {
             method: 'POST',

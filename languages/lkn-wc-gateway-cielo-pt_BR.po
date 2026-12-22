@@ -5,7 +5,7 @@ msgstr ""
 "WooCommerce 1.39.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-12-22T14:31:38+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:51:35+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -1428,7 +1428,8 @@ msgstr "O instalador de plugins não está disponível."
 
 #: includes/LknWCCieloInvoiceSection.php:192
 msgid "Could not install the plugin. Try again from the Plugins screen."
-msgstr "Não foi possível instalar o plugin. Tente novamente na tela de Plugins."
+msgstr ""
+"Não foi possível instalar o plugin. Tente novamente na tela de Plugins."
 
 #: includes/LknWCCieloInvoiceSection.php:197
 msgid "Plugin is not installed."
@@ -1446,9 +1447,11 @@ msgstr "Não foi possível ativar o plugin."
 msgid ""
 "The Link Invoice Payment for WooCommerce plugin is active. Set up fee or "
 "discount in the plugin settings tab."
-msgstr "O plugin Link Invoice Payment for WooCommerce está ativo. Configure taxa ou desconto na aba de configurações do plugin."
-"O plugin Link Invoice Payment for WooCommerce está instalado, mas inativo. "
-"Ative-o para configurar taxa ou desconto."
+msgstr ""
+"O plugin Link Invoice Payment for WooCommerce está ativo. Configure taxa ou "
+"desconto na aba de configurações do plugin.O plugin Link Invoice Payment for "
+"WooCommerce está instalado, mas inativo. Ative-o para configurar taxa ou "
+"desconto."
 
 #: includes/LknWCCieloInvoiceSection.php:354
 msgid "Success!"
@@ -1459,6 +1462,10 @@ msgid "Installing…"
 msgstr "Instalando…"
 
 #: includes/LknWCCieloInvoiceSection.php:356
+msgid "Activating…"
+msgstr "Ativando…"
+
+#: includes/LknWCCieloInvoiceSection.php:357
 msgid "Could not complete the operation."
 msgstr "Não foi possível concluir a operação."
 
