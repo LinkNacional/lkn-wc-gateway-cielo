@@ -792,6 +792,8 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
         // o select "Checkout", e o antigo select "Template" (que só servia ao
         // preview) é removido — evita duplicar a escolha de layout.
         $this->move_layout_field_to_fields_section();
+
+        $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
     }
 
     /**

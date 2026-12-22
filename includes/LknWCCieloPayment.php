@@ -176,10 +176,6 @@ final class LknWCCieloPayment
         $this->loader->add_action('admin_enqueue_scripts', $fraud_notice, 'enqueue_assets');
         $this->loader->add_action('admin_notices', $fraud_notice, 'maybe_render_notice');
         $this->loader->add_action('wp_ajax_' . LknWCCieloFraudNotice::AJAX_DISMISS, $fraud_notice, 'dismiss_notice');
-        // Taxa ou desconto agora vive no plugin Invoice: aponta a instalacao dele
-        // nas configuracoes dos gateways Cielo.
-        $invoice_notice = new LknWCCieloInvoiceNotice();
-        $this->loader->add_action('admin_notices', $invoice_notice, 'maybe_render_notice');
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta', 10, 2);
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta_pro', 10, 2);
         $this->loader->add_filter('plugin_row_meta', $this, 'lkn_wc_cielo_changelog_link', 99, 2);

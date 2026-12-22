@@ -436,6 +436,8 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
             // a validação da chave.
             $this->form_fields = array_merge($this->form_fields, $this->get_fake_pro_fields($customConfigs));
         }
+
+        $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
     }
 
     /**

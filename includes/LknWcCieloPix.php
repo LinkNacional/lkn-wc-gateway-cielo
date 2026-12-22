@@ -460,6 +460,8 @@ final class LknWcCieloPix extends WC_Payment_Gateway
         } else {
             $this->form_fields = array_merge($this->form_fields, $this->get_fake_pro_fields($customConfigs));
         }
+
+        $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
     }
 
     /**

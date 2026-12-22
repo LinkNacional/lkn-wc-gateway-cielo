@@ -119,6 +119,7 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 
 = 1.39.3 =
 ** 22/12/2026 **
+* New: "Fee or Discount" block on the Cielo gateway settings (credit, debit and PIX) pointing to the Link Invoice Payment for WooCommerce plugin: when active it opens the fee/discount tab, when installed but inactive it asks to activate, and when missing it shows the install button.
 * Tweak: removed the fee or discount fields from the Cielo gateways (credit, debit and PIX). The feature now lives in the Link Invoice Payment for WooCommerce plugin, and the gateway settings page points to its installation.
 
 = 1.39.2 =
@@ -600,7 +601,7 @@ CIELO API PIX, credit card, debit payment for WooCommerceCIELO API PIX, credit c
 == Upgrade Notice ==
 
 = 1.39.3 =
-* Fee or discount moved to the Link Invoice Payment for WooCommerce plugin; the Cielo gateway settings point to its installation.
+* New "Fee or Discount" block on the Cielo gateway settings pointing to the Link Invoice Payment for WooCommerce plugin (open settings, activate or install).
 
 = 1.39.2 =
 * New fee/discount preview fields with PRO badge on the gateways; new "Changelog" link on the Plugins screen; fix to the fraud notice AJAX action and to the PIX `person_type` warning.

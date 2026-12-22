@@ -3,7 +3,6 @@
 namespace Lkn\WCCieloPaymentGateway\Tests\Unit\Main;
 
 use Brain\Monkey\Functions;
-use Lkn\WCCieloPaymentGateway\Includes\LknWCCieloInvoiceNotice;
 use Lkn\WCCieloPaymentGateway\Includes\LknWCGatewayCieloCredit;
 use Lkn\WCCieloPaymentGateway\Includes\LknWCGatewayCieloDebit;
 use Lkn\WCCieloPaymentGateway\Includes\LknWcCieloPix;
@@ -11,8 +10,8 @@ use PHPUnit\Framework\TestCase;
 
 /**
  * Taxa ou desconto saiu do Cielo e passou a viver no plugin Link Invoice
- * Payment for WooCommerce: os campos fake sumiram dos gateways e a tela de
- * configuracao aponta a instalacao do plugin Invoice.
+ * Payment for WooCommerce: os campos fake sumiram dos gateways e um bloco
+ * aponta para o plugin Invoice.
  *
  * Rodar:
  *   php vendor/bin/phpunit --no-configuration --bootstrap vendor/autoload.php \
@@ -106,35 +105,4 @@ class FeeOrDiscountRemovedTest extends TestCase
         $this->assertNoFeeKeys($this->fakeFields(LknWcCieloPix::class), 'pix');
     }
 
-    private function renderNotice(): string
-    {
-        $notice = new LknWCCieloInvoiceNotice();
-        ob_start();
-        $notice->maybe_render_notice();
-
-        return (string) ob_get_clean();
-    }
-
-    public function test_cash_settings_page_points_to_invoice_plugin_installation(): void
-    {
-        $html = $this->renderNotice();
-
-        $this->assertStringContainsString('invoice-payment-for-woocommerce', $html);
-        $this->assertStringContainsString('Link Invoice Payment', $html);
-        $this->assertStringContainsString('notice-info', $html);
-    }
-
-    public function test_notice_is_hidden_when_invoice_plugin_is_active(): void
-    {
-        Functions\when('is_plugin_active')->justReturn(true);
-
-        $this->assertSame('', $this->renderNotice());
-    }
-
-    public function test_notice_is_hidden_on_other_admin_pages(): void
-    {
-        $_GET = array('page' => 'dashboard');
-
-        $this->assertSame('', $this->renderNotice());
-    }
 }

@@ -1,0 +1,97 @@
+<?php
+
+namespace Lkn\WCCieloPaymentGateway\Tests\Unit\Main;
+
+use Brain\Monkey\Functions;
+use Lkn\WCCieloPaymentGateway\Includes\LknWCCieloInvoiceSection;
+use PHPUnit\Framework\TestCase;
+
+/**
+ * Bloco "Taxa ou Desconto" nos gateways Cielo: aponta para o plugin Link
+ * Invoice Payment for WooCommerce conforme o estado dele (ativo, instalado
+ * inativo ou ausente).
+ *
+ * Rodar:
+ *   php vendor/bin/phpunit --no-configuration --bootstrap vendor/autoload.php \
+ *     tests/Unit/Main/InvoiceFeeSectionTest.php
+ */
+class InvoiceFeeSectionTest extends TestCase
+{
+    protected function setUp(): void
+    {
+        parent::setUp();
+        \Brain\Monkey\setUp();
+
+        if (! defined('ABSPATH')) {
+            define('ABSPATH', '/tmp/');
+        }
+        if (! defined('WP_PLUGIN_DIR')) {
+            define('WP_PLUGIN_DIR', '/tmp/lkn-no-plugins');
+        }
+
+        Functions\when('__')->returnArg();
+        Functions\when('esc_html__')->returnArg();
+        Functions\when('esc_html')->returnArg();
+        Functions\when('esc_attr')->returnArg();
+        Functions\when('esc_url')->returnArg();
+        Functions\when('admin_url')->returnArg();
+        Functions\when('wp_create_nonce')->alias(function ($action) {
+            return 'nonce-' . $action;
+        });
+        Functions\when('current_user_can')->justReturn(true);
+        Functions\when('is_plugin_active')->justReturn(false);
+        Functions\when('get_plugins')->justReturn(array());
+    }
+
+    protected function tearDown(): void
+    {
+        \Brain\Monkey\tearDown();
+        parent::tearDown();
+    }
+
+    public function test_block_is_a_title_field_with_fee_discount_title(): void
+    {
+        $field = LknWCCieloInvoiceSection::field();
+
+        $this->assertSame('title', $field['type']);
+        $this->assertSame('Fee or Discount', $field['title']);
+        $this->assertArrayHasKey('description', $field);
+    }
+
+    public function test_active_invoice_links_to_fee_discount_tab(): void
+    {
+        Functions\when('is_plugin_active')->justReturn(true);
+        Functions\when('get_plugins')->justReturn(array(
+            'invoice-payment-for-woocommerce/invoice-payment-for-woocommerce.php' => array('Name' => 'Link Invoice Payment'),
+        ));
+
+        $html = LknWCCieloInvoiceSection::field()['description'];
+
+        $this->assertStringContainsString('tab=wc_payment_fees_discounts_settings', $html);
+        $this->assertStringContainsString('Open fee and discount settings', $html);
+        $this->assertStringNotContainsString('install-plugin', $html);
+    }
+
+    public function test_installed_inactive_invoice_asks_to_activate(): void
+    {
+        Functions\when('is_plugin_active')->justReturn(false);
+        Functions\when('get_plugins')->justReturn(array(
+            'woocommerce-invoice-payment/wc-invoice-payment.php' => array('Name' => 'Link Invoice Payment'),
+        ));
+
+        $html = LknWCCieloInvoiceSection::field()['description'];
+
+        $this->assertStringContainsString('plugins.php', $html);
+        $this->assertStringContainsString('Activate plugin', $html);
+        $this->assertStringNotContainsString('install-plugin', $html);
+    }
+
+    public function test_missing_invoice_shows_install_button(): void
+    {
+        $html = LknWCCieloInvoiceSection::field()['description'];
+
+        $this->assertStringContainsString('install-plugin', $html);
+        $this->assertStringContainsString('plugin=invoice-payment-for-woocommerce', $html);
+        $this->assertStringContainsString('Install plugin', $html);
+    }
+}
