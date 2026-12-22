@@ -1,0 +1,106 @@
+/* Botão de instalar/ativar o plugin Invoice com barrinha de progresso. */
+.lkn-invoice-install-button {
+    position: relative !important;
+    overflow: hidden !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.lkn-invoice-install-button__bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: #2e7d32;
+    z-index: 0;
+}
+
+.lkn-invoice-install-button__text {
+    position: relative;
+    z-index: 1;
+}
+
+.lkn-invoice-install-button.is-loading {
+    background: #e8f5e9 !important;
+    border-color: #2e7d32 !important;
+    color: #1e4620 !important;
+    cursor: progress !important;
+}
+
+.lkn-invoice-install-button.is-success {
+    background: #c8e6c9 !important;
+    border-color: #2e7d32 !important;
+    color: #1e4620 !important;
+}
+
+.lkn-invoice-install-button.is-error {
+    background: #ffebee !important;
+    border-color: #c62828 !important;
+    color: #b71c1c !important;
+}
+
+/* Notice de resultado no padrão woo-better: ícone + nome do plugin + pílula. */
+.lkn-invoice-notice {
+    display: flex !important;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px;
+    border-left: 4px solid transparent;
+}
+
+.lkn-invoice-notice--success {
+    border-left-color: #2e7d32;
+}
+
+.lkn-invoice-notice--error {
+    border-left-color: #d63638;
+}
+
+.lkn-invoice-notice__icon {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+}
+
+.lkn-invoice-notice__icon img {
+    width: 40px;
+    height: 40px;
+    display: block;
+    border-radius: 6px;
+}
+
+.lkn-invoice-notice__content {
+    flex: 1 1 auto;
+}
+
+.lkn-invoice-notice__content p {
+    margin: 0 0 8px;
+}
+
+.lkn-invoice-notice__title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    flex-wrap: wrap;
+}
+
+.lkn-invoice-notice__badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.lkn-invoice-notice--success .lkn-invoice-notice__badge {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.lkn-invoice-notice--error .lkn-invoice-notice__badge {
+    background: #d63638;
+    color: #fff;
+}

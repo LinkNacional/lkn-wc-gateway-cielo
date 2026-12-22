@@ -523,6 +523,13 @@
               }
             }
 
+            if (!descBlock.innerHTML) {
+              const rowTitleText = tr.getAttribute('data-title-description')
+              if (rowTitleText) {
+                descBlock.innerHTML = rowTitleText
+              }
+            }
+
             const checkboxInput = bodyDiv.querySelector('input[type="checkbox"]')
             if (checkboxInput) {
               const titleText = checkboxInput.getAttribute('data-title-description')
