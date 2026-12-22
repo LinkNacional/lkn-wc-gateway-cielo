@@ -176,6 +176,10 @@ final class LknWCCieloPayment
         $this->loader->add_action('admin_enqueue_scripts', $fraud_notice, 'enqueue_assets');
         $this->loader->add_action('admin_notices', $fraud_notice, 'maybe_render_notice');
         $this->loader->add_action('wp_ajax_' . LknWCCieloFraudNotice::AJAX_DISMISS, $fraud_notice, 'dismiss_notice');
+        // Taxa ou desconto agora vive no plugin Invoice: aponta a instalacao dele
+        // nas configuracoes dos gateways Cielo.
+        $invoice_notice = new LknWCCieloInvoiceNotice();
+        $this->loader->add_action('admin_notices', $invoice_notice, 'maybe_render_notice');
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta', 10, 2);
         $this->loader->add_filter('plugin_action_links_' . LKN_WC_CIELO_FILE_BASENAME, $this, 'lkn_wc_cielo_plugin_row_meta_pro', 10, 2);
         $this->loader->add_filter('plugin_row_meta', $this, 'lkn_wc_cielo_changelog_link', 99, 2);
@@ -287,11 +291,6 @@ final class LknWCCieloPayment
         $settings['retry_payments'] = 'no';
         $settings['retry_interval'] = 6;
         $settings['save_card_token'] = 'disabled';
-        // Taxa/desconto por gateway e PRO: sem licenca volta ao padrao.
-        $settings['fee_or_discount_type'] = 'none';
-        $settings['fee_or_discount_mode'] = 'percent';
-        $settings['fee_or_discount_value'] = '0';
-
         for ($c = 1; $c <= 18; ++$c) {
             $settings[$c . 'x'] = '0';
             $settings[$c . 'x_discount'] = '0';

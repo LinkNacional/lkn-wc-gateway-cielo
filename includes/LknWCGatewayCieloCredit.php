@@ -829,58 +829,7 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
             );
         }
 
-        $fields['fee_or_discount_type_fake'] = array(
-            'title'       => __('Fee or Discount', 'lkn-wc-gateway-cielo'),
-            'type'        => 'select',
-            'class'       => 'wc-enhanced-select',
-            'description' => __('Select fee or discount to be applied when the customer uses this payment method.', 'lkn-wc-gateway-cielo'),
-            'desc_tip'    => __('Choose whether an extra amount or a discount is applied to the cart total.', 'lkn-wc-gateway-cielo'),
-            'options'     => array(
-                'none'     => __('None', 'lkn-wc-gateway-cielo'),
-                'fee'      => __('Fee', 'lkn-wc-gateway-cielo'),
-                'discount' => __('Discount', 'lkn-wc-gateway-cielo'),
-            ),
-            'default'     => 'none',
-            'custom_attributes' => array_merge(
-                array('data-title-description' => __('Configure a fee or discount applied when this payment method is chosen.', 'lkn-wc-gateway-cielo')),
-                $lock
-            ),
-        );
-
-        $fields['fee_or_discount_mode_fake'] = array(
-            'title'       => __('Calculation', 'lkn-wc-gateway-cielo'),
-            'type'        => 'select',
-            'class'       => 'wc-enhanced-select',
-            'description' => __('Choose whether the amount is a percentage of the cart subtotal or a fixed value.', 'lkn-wc-gateway-cielo'),
-            'desc_tip'    => __('Percentage is calculated from the cart subtotal.', 'lkn-wc-gateway-cielo'),
-            'options'     => array(
-                'percent' => __('Percentage', 'lkn-wc-gateway-cielo'),
-                'fixed'   => __('Fixed value', 'lkn-wc-gateway-cielo'),
-            ),
-            'default'     => 'percent',
-            'custom_attributes' => array_merge(
-                array('data-title-description' => __('Defines how the fee or discount amount is calculated.', 'lkn-wc-gateway-cielo')),
-                $lock
-            ),
-        );
-
-        $fields['fee_or_discount_value_fake'] = array(
-            'title'       => __('Value', 'lkn-wc-gateway-cielo'),
-            'type'        => 'number',
-            'description' => __('Enter the percentage (e.g. 5 for 5%) or the fixed amount in the store currency.', 'lkn-wc-gateway-cielo'),
-            'desc_tip'    => __('Amount applied as fee or discount.', 'lkn-wc-gateway-cielo'),
-            'default'     => '0',
-            'custom_attributes' => array_merge(
-                array(
-                    'min'  => '0',
-                    'step' => '0.01',
-                    'data-title-description' => __('Value of the fee or discount applied to the cart.', 'lkn-wc-gateway-cielo'),
-                ),
-                $lock
-            ),
-        );
-
-        return $fields;
+                return $fields;
     }
 
     /**
