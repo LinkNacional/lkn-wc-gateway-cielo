@@ -319,7 +319,7 @@ final class LknWCCieloInvoiceSection
     private static function render_notice(string $kind, string $badge, string $message): void
     {
         $plugin_name = __('CIELO API PIX, credit card, debit payment for WooCommerce', 'lkn-wc-gateway-cielo');
-        $icon_url = LKN_WC_GATEWAY_CIELO_DIR_URL . 'includes/assets/icon.svg';
+        $icon_url = LKN_WC_GATEWAY_CIELO_DIR_URL . 'resources/assets/wordpressAssets/icon-256x256.gif';
 
         printf(
             '<div class="notice notice-%1$s is-dismissible lkn-invoice-install-notice lkn-invoice-notice lkn-invoice-notice--%2$s">'
