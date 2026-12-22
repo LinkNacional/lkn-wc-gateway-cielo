@@ -12,10 +12,21 @@ if (! defined('ABSPATH')) {
  * O recurso vive no plugin Link Invoice Payment for WooCommerce. O bloco
  * aponta para a aba de taxas/descontos quando o Invoice esta ativo, pede a
  * ativacao quando esta instalado e inativo, ou oferece o botao de instalacao
- * quando ausente.
+ * quando ausente. Instalar/ativar acontece por AJAX, com barrinha de progresso,
+ * e o resultado e guardado num transient booleano exibido como notice.
  */
 final class LknWCCieloInvoiceSection
 {
+    public const AJAX_ACTION = 'lkn_cielo_install_invoice_plugin';
+
+    public const NONCE_ACTION = 'lkn_cielo_install_invoice_plugin_nonce';
+
+    public const SUCCESS_TRANSIENT = 'lkn_cielo_invoice_install_success';
+
+    public const ERROR_TRANSIENT = 'lkn_cielo_invoice_install_error';
+
+    public const INVOICE_SLUG = 'invoice-payment-for-woocommerce';
+
     private const INVOICE_PLUGINS = array(
         'invoice-payment-for-woocommerce/invoice-payment-for-woocommerce.php',
         'woocommerce-invoice-payment/wc-invoice-payment.php',
@@ -87,39 +98,263 @@ final class LknWCCieloInvoiceSection
         if ('active' === $status) {
             $url = admin_url('admin.php?page=wc-settings&tab=wc_payment_fees_discounts_settings');
             $text = esc_html__('Fee and discount settings are managed in the Link Invoice Payment for WooCommerce plugin.', 'lkn-wc-gateway-cielo');
-            $button = esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo');
-            $class = 'button';
+            $button = sprintf(
+                '<a href="%s" class="button">%s</a>',
+                esc_url($url),
+                esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo')
+            );
         } elseif ('inactive' === $status) {
-            $url = admin_url('plugins.php');
             $text = esc_html__('The Link Invoice Payment for WooCommerce plugin is installed but inactive. Activate it to set up fee or discount.', 'lkn-wc-gateway-cielo');
-            $button = esc_html__('Activate plugin', 'lkn-wc-gateway-cielo');
-            $class = 'button button-primary';
+            $button = self::ajax_button('activate', __('Activate plugin', 'lkn-wc-gateway-cielo'), 'button button-primary');
         } else {
-            $url = self::install_url();
             $text = esc_html__('Install the Link Invoice Payment for WooCommerce plugin to configure fee or discount for this payment method.', 'lkn-wc-gateway-cielo');
-            $button = esc_html__('Install plugin', 'lkn-wc-gateway-cielo');
-            $class = 'button button-primary';
+            $button = self::ajax_button('install', __('Install plugin', 'lkn-wc-gateway-cielo'), 'button button-primary');
         }
 
         return sprintf(
-            '<a href="%s" class="%s">%s</a><span class="lkn-invoice-fee-description" style="display:block;margin-top:6px">%s</span>',
-            esc_url($url),
-            $class,
+            '%s<span class="lkn-invoice-fee-description" style="display:block;margin-top:6px">%s</span>',
             $button,
             $text
         );
     }
 
-    private static function install_url(): string
+    /**
+     * Botao que instala/ativa o plugin Invoice via AJAX (barrinha de progresso).
+     */
+    private static function ajax_button(string $action, string $label, string $class): string
     {
-        if (function_exists('current_user_can') && current_user_can('install_plugins') && function_exists('wp_create_nonce')) {
-            return admin_url(
-                'update.php?action=install-plugin&plugin=invoice-payment-for-woocommerce&_wpnonce=' .
-                wp_create_nonce('install-plugin_invoice-payment-for-woocommerce')
-            );
+        return sprintf(
+            '<button type="button" class="%s lkn-invoice-install-button" data-install-action="%s"><span class="lkn-invoice-install-button__bar" aria-hidden="true"></span><span class="lkn-invoice-install-button__text">%s</span></button>',
+            esc_attr($class),
+            esc_attr($action),
+            esc_html($label)
+        );
+    }
+
+    /**
+     * AJAX: instala ou ativa o plugin Invoice e devolve a URL de destino.
+     */
+    public static function ajax_install(): void
+    {
+        if (function_exists('check_ajax_referer')) {
+            check_ajax_referer(self::NONCE_ACTION, 'nonce');
         }
 
-        return admin_url('plugin-install.php?s=invoice-payment-for-woocommerce&tab=search&type=term');
+        $can = (function_exists('current_user_can') && (current_user_can('install_plugins') || current_user_can('activate_plugins')));
+
+        if (! $can) {
+            self::remember_result(false, __('You do not have permission to install or activate plugins.', 'lkn-wc-gateway-cielo'));
+            wp_send_json_error(array('message' => __('You do not have permission to install or activate plugins.', 'lkn-wc-gateway-cielo')), 403);
+        }
+
+        $action = isset($_POST['install_action']) ? sanitize_key(wp_unslash($_POST['install_action'])) : 'install';
+
+        $error = self::run_action($action);
+
+        if ('' !== $error) {
+            self::remember_result(false, $error);
+            wp_send_json_error(array('message' => $error), 400);
+        }
+
+        self::remember_result(true, '');
+
+        wp_send_json_success(array(
+            'message'      => __('Plugin installed and activated.', 'lkn-wc-gateway-cielo'),
+            'redirect_url' => admin_url('admin.php?page=wc-settings&tab=wc_payment_fees_discounts_settings'),
+        ));
+    }
+
+    /**
+     * Executa install/activate. Retorna string vazia em sucesso ou a mensagem de erro.
+     */
+    private static function run_action(string $action): string
+    {
+        self::load_admin_includes();
+
+        if (self::is_active()) {
+            return '';
+        }
+
+        if ('activate' !== $action && ! self::is_installed()) {
+            if (! class_exists('\Plugin_Upgrader')) {
+                return __('Plugin installer is unavailable.', 'lkn-wc-gateway-cielo');
+            }
+
+            $skin = new \Automatic_Upgrader_Skin();
+            $upgrader = new \Plugin_Upgrader($skin);
+            $result = $upgrader->install('https://downloads.wordpress.org/plugin/' . self::INVOICE_SLUG . '.zip');
+
+            if (is_wp_error($result)) {
+                return $result->get_error_message();
+            }
+
+            if (true !== $result) {
+                return __('Could not install the plugin. Try again from the Plugins screen.', 'lkn-wc-gateway-cielo');
+            }
+        }
+
+        if (! self::is_installed()) {
+            return __('Plugin is not installed.', 'lkn-wc-gateway-cielo');
+        }
+
+        $basenames = self::plugin_basenames();
+
+        foreach ($basenames as $basename) {
+            if (function_exists('is_plugin_active') && is_plugin_active($basename)) {
+                return '';
+            }
+        }
+
+        if (! function_exists('activate_plugin')) {
+            return __('Plugin activation is unavailable.', 'lkn-wc-gateway-cielo');
+        }
+
+        $last_error = '';
+
+        foreach ($basenames as $basename) {
+            if (! self::plugin_file_exists($basename)) {
+                continue;
+            }
+
+            $activation = activate_plugin($basename);
+
+            if (! is_wp_error($activation)) {
+                return '';
+            }
+
+            $last_error = $activation->get_error_message();
+        }
+
+        return '' !== $last_error ? $last_error : __('Could not activate the plugin.', 'lkn-wc-gateway-cielo');
+    }
+
+    private static function load_admin_includes(): void
+    {
+        if (! function_exists('request_filesystem_credentials')) {
+            require_once ABSPATH . 'wp-admin/includes/file.php';
+        }
+        if (! function_exists('is_plugin_active')) {
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+        if (! class_exists('\Plugin_Upgrader')) {
+            require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader.php';
+        }
+        if (! class_exists('\Automatic_Upgrader_Skin')) {
+            require_once ABSPATH . 'wp-admin/includes/class-wp-upgrader-skins.php';
+        }
+        if (! function_exists('get_plugins')) {
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+    }
+
+    /**
+     * Guarda o resultado (booleano) em transient para o notice exibido no reload.
+     */
+    private static function remember_result(bool $success, string $message): void
+    {
+        if (! function_exists('set_transient')) {
+            return;
+        }
+
+        if ($success) {
+            set_transient(self::SUCCESS_TRANSIENT, 1, 5 * MINUTE_IN_SECONDS);
+            if (function_exists('delete_transient')) {
+                delete_transient(self::ERROR_TRANSIENT);
+            }
+            return;
+        }
+
+        set_transient(self::ERROR_TRANSIENT, $message, 5 * MINUTE_IN_SECONDS);
+        if (function_exists('delete_transient')) {
+            delete_transient(self::SUCCESS_TRANSIENT);
+        }
+    }
+
+    /**
+     * Notice de resultado (uma vez), consumindo o transient booleano.
+     */
+    public static function maybe_render_notice(): void
+    {
+        if (! function_exists('get_transient')) {
+            return;
+        }
+
+        $success = get_transient(self::SUCCESS_TRANSIENT);
+        $error = get_transient(self::ERROR_TRANSIENT);
+
+        if (false === $success && false === $error) {
+            return;
+        }
+
+        if (false !== $success) {
+            if (function_exists('delete_transient')) {
+                delete_transient(self::SUCCESS_TRANSIENT);
+            }
+            echo '<div class="notice notice-success is-dismissible lkn-invoice-install-notice"><p>'
+                . esc_html__('The Link Invoice Payment for WooCommerce plugin is active. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo')
+                . ' <a href="' . esc_url(admin_url('admin.php?page=wc-settings&tab=wc_payment_fees_discounts_settings')) . '">'
+                . esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo') . '</a></p></div>';
+            return;
+        }
+
+        if (function_exists('delete_transient')) {
+            delete_transient(self::ERROR_TRANSIENT);
+        }
+        echo '<div class="notice notice-error is-dismissible lkn-invoice-install-notice"><p>'
+            . esc_html((string) $error)
+            . '</p></div>';
+    }
+
+    /**
+     * Enfileira CSS/JS nas telas de configuracao dos gateways Cielo.
+     */
+    public static function enqueue_assets(): void
+    {
+        if (! function_exists('is_admin') || ! is_admin()) {
+            return;
+        }
+
+        $page = isset($_GET['page']) ? sanitize_text_field(wp_unslash($_GET['page'])) : '';
+        $tab = isset($_GET['tab']) ? sanitize_text_field(wp_unslash($_GET['tab'])) : '';
+        $section = isset($_GET['section']) ? sanitize_text_field(wp_unslash($_GET['section'])) : '';
+
+        $sections = array(
+            'lkn_cielo_credit',
+            'lkn_cielo_debit',
+            'lkn_wc_cielo_pix',
+            'lkn_cielo_pix',
+            'lkn_cielo_boleto',
+            'lkn_cielo_google_pay',
+        );
+
+        if ('wc-settings' !== $page || 'checkout' !== $tab || ! in_array($section, $sections, true)) {
+            return;
+        }
+
+        wp_enqueue_style(
+            'lkn-cielo-invoice-install',
+            LKN_WC_GATEWAY_CIELO_DIR_URL . 'resources/css/admin/lkn-cielo-invoice-install.css',
+            array(),
+            LKN_WC_CIELO_VERSION
+        );
+
+        wp_enqueue_script(
+            'lkn-cielo-invoice-install',
+            LKN_WC_GATEWAY_CIELO_DIR_URL . 'resources/js/admin/lkn-invoice-install.js',
+            array(),
+            LKN_WC_CIELO_VERSION,
+            true
+        );
+
+        wp_localize_script('lkn-cielo-invoice-install', 'LknCieloInvoiceInstall', array(
+            'ajaxurl'      => admin_url('admin-ajax.php'),
+            'action'       => self::AJAX_ACTION,
+            'nonce'        => wp_create_nonce(self::NONCE_ACTION),
+            'fallbackUrl'  => function_exists('wp_login_url') ? wp_login_url() : admin_url('plugins.php'),
+            'successText'  => __('Success!', 'lkn-wc-gateway-cielo'),
+            'loadingText'  => __('Installing…', 'lkn-wc-gateway-cielo'),
+            'errorText'    => __('Could not complete the operation.', 'lkn-wc-gateway-cielo'),
+        ));
     }
 
     private static function is_active(): bool
@@ -144,12 +379,17 @@ final class LknWCCieloInvoiceSection
     private static function is_installed(): bool
     {
         foreach (self::INVOICE_PLUGINS as $plugin) {
-            if (defined('WP_PLUGIN_DIR') && file_exists(WP_PLUGIN_DIR . '/' . $plugin)) {
+            if (self::plugin_file_exists($plugin)) {
                 return true;
             }
         }
 
         return ! empty(self::installed_plugin_basenames());
+    }
+
+    private static function plugin_file_exists(string $plugin): bool
+    {
+        return defined('WP_PLUGIN_DIR') && file_exists(WP_PLUGIN_DIR . '/' . $plugin);
     }
 
     private static function plugin_basenames(): array

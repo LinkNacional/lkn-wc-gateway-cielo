@@ -127,7 +127,8 @@ class InvoiceFeeSectionTest extends TestCase
 
         $html = LknWCCieloInvoiceSection::field()['description'];
 
-        $this->assertStringContainsString('plugins.php', $html);
+        $this->assertStringContainsString('lkn-invoice-install-button', $html);
+        $this->assertStringContainsString('data-install-action="activate"', $html);
         $this->assertStringContainsString('Activate plugin', $html);
         $this->assertStringNotContainsString('install-plugin', $html);
     }
@@ -136,8 +137,22 @@ class InvoiceFeeSectionTest extends TestCase
     {
         $html = LknWCCieloInvoiceSection::field()['description'];
 
-        $this->assertStringContainsString('install-plugin', $html);
-        $this->assertStringContainsString('plugin=invoice-payment-for-woocommerce', $html);
+        $this->assertStringContainsString('lkn-invoice-install-button', $html);
+        $this->assertStringContainsString('data-install-action="install"', $html);
         $this->assertStringContainsString('Install plugin', $html);
+        $this->assertStringContainsString('lkn-invoice-install-button__bar', $html);
+    }
+
+    public function test_install_handler_requires_nonce_and_permission(): void
+    {
+        $source = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCCieloInvoiceSection.php');
+
+        $this->assertStringContainsString("check_ajax_referer(self::NONCE_ACTION, 'nonce')", $source);
+        $this->assertStringContainsString("current_user_can('install_plugins')", $source);
+        $this->assertStringContainsString("sanitize_key(wp_unslash(\$_POST['install_action']))", $source);
+        $this->assertStringContainsString('activate_plugin($basename)', $source);
+        $this->assertStringContainsString("set_transient(self::SUCCESS_TRANSIENT", $source);
+        $this->assertStringContainsString("set_transient(self::ERROR_TRANSIENT", $source);
+        $this->assertStringContainsString("wp_ajax_lkn_cielo_install_invoice_plugin", (string) file_get_contents(__DIR__ . '/../../../includes/LknWCCieloPayment.php'));
     }
 }

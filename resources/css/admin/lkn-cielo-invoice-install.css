@@ -1,0 +1,42 @@
+/* Botão de instalar/ativar o plugin Invoice com barrinha de progresso. */
+.lkn-invoice-install-button {
+    position: relative !important;
+    overflow: hidden !important;
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+.lkn-invoice-install-button__bar {
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 0;
+    background: #2e7d32;
+    z-index: 0;
+}
+
+.lkn-invoice-install-button__text {
+    position: relative;
+    z-index: 1;
+}
+
+.lkn-invoice-install-button.is-loading {
+    background: #e8f5e9 !important;
+    border-color: #2e7d32 !important;
+    color: #1e4620 !important;
+    cursor: progress !important;
+}
+
+.lkn-invoice-install-button.is-success {
+    background: #c8e6c9 !important;
+    border-color: #2e7d32 !important;
+    color: #1e4620 !important;
+}
+
+.lkn-invoice-install-button.is-error {
+    background: #ffebee !important;
+    border-color: #c62828 !important;
+    color: #b71c1c !important;
+}

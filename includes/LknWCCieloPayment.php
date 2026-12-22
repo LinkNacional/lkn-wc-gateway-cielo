@@ -188,6 +188,12 @@ final class LknWCCieloPayment
         
         // Admin settings card for specific sections
         $this->loader->add_action('admin_enqueue_scripts', $this, 'setup_admin_settings_card');
+
+        // Campo "Taxa ou Desconto": instala/ativa o plugin Invoice via AJAX e
+        // exibe o resultado (notice) após o redirect.
+        $this->loader->add_action('admin_enqueue_scripts', LknWCCieloInvoiceSection::class, 'enqueue_assets');
+        $this->loader->add_action('admin_notices', LknWCCieloInvoiceSection::class, 'maybe_render_notice');
+        $this->loader->add_action('wp_ajax_lkn_cielo_install_invoice_plugin', LknWCCieloInvoiceSection::class, 'ajax_install');
         
         // AJAX hooks for admin functionality
         $this->loader->add_action('wp_ajax_lkn_cielo_clear_order_logs', $this->lknWcGatewayCieloEndpoint, 'ajax_clear_order_logs');
