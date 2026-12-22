@@ -49,13 +49,40 @@ class InvoiceFeeSectionTest extends TestCase
         parent::tearDown();
     }
 
-    public function test_block_is_a_title_field_with_fee_discount_title(): void
+    public function test_block_is_a_form_field_with_fee_discount_title(): void
     {
         $field = LknWCCieloInvoiceSection::field();
 
-        $this->assertSame('title', $field['type']);
+        $this->assertSame('lkn_invoice_fee', $field['type']);
         $this->assertSame('Fee or Discount', $field['title']);
         $this->assertArrayHasKey('description', $field);
+    }
+
+    public function test_block_renders_as_a_form_row(): void
+    {
+        Functions\when('admin_url')->returnArg();
+        Functions\when('esc_url')->returnArg();
+        Functions\when('esc_html')->returnArg();
+
+        $html = LknWCCieloInvoiceSection::render('invoice_fee_discount', LknWCCieloInvoiceSection::field());
+
+        $this->assertStringContainsString('<tr', $html);
+        $this->assertStringContainsString('Fee or Discount', $html);
+        $this->assertStringContainsString('titledesc', $html);
+    }
+
+    public function test_block_is_placed_in_general_pro_after_validate_license(): void
+    {
+        $credit = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloCredit.php');
+        $debit = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloDebit.php');
+
+        foreach (array('credit' => $credit, 'debit' => $debit) as $name => $source) {
+            $this->assertMatchesRegularExpression(
+                '/validate_license(?:_fake)?[^\n]*\n(?:.*\n){0,40}.*invoice_fee_discount/',
+                $source,
+                $name
+            );
+        }
     }
 
     public function test_active_invoice_links_to_fee_discount_tab(): void

@@ -793,7 +793,6 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
         // preview) é removido — evita duplicar a escolha de layout.
         $this->move_layout_field_to_fields_section();
 
-        $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
     }
 
     /**
@@ -949,6 +948,11 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
         return $fields;
     }
 
+    public function generate_lkn_invoice_fee_html($key, $data)
+    {
+        return LknWCCieloInvoiceSection::render($key, $data);
+    }
+
     /**
      * Campo oculto que persiste um override de label/placeholder (seção Fields).
      *
@@ -1080,6 +1084,8 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 ),
             );
         }
+
+        $fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
 
         $fields['show_cardholder_name_fake'] = array(
             'title'       => __('Cardholder Name Field', 'lkn-wc-gateway-cielo'),

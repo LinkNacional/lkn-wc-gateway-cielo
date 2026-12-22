@@ -30,8 +30,22 @@ final class LknWCCieloInvoiceSection
     {
         return array(
             'title'       => __('Fee or Discount', 'lkn-wc-gateway-cielo'),
-            'type'        => 'title',
+            'type'        => 'lkn_invoice_fee',
             'description' => self::description(),
+        );
+    }
+
+    public static function render($key = '', $data = array()): string
+    {
+        $title = isset($data['title']) && '' !== $data['title']
+            ? $data['title']
+            : __('Fee or Discount', 'lkn-wc-gateway-cielo');
+
+        return sprintf(
+            '<tr valign="top"><th scope="row" class="titledesc"><label>%s</label></th><td class="forminp"><fieldset><legend class="screen-reader-text"><span>%s</span></legend>%s</fieldset></td></tr>',
+            esc_html($title),
+            esc_html($title),
+            self::description()
         );
     }
 

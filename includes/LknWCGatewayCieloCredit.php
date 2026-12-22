@@ -437,7 +437,11 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
             $this->form_fields = array_merge($this->form_fields, $this->get_fake_pro_fields($customConfigs));
         }
 
-        $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
+    }
+
+    public function generate_lkn_invoice_fee_html($key, $data)
+    {
+        return LknWCCieloInvoiceSection::render($key, $data);
     }
 
     /**
@@ -498,6 +502,8 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
                 ),
             );
         }
+
+        $fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
 
         $fields['show_cardholder_name_fake'] = array(
             'title'       => __('Cardholder Name Field', 'lkn-wc-gateway-cielo'),

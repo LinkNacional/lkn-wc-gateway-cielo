@@ -464,6 +464,11 @@ final class LknWcCieloPix extends WC_Payment_Gateway
         $this->form_fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
     }
 
+    public function generate_lkn_invoice_fee_html($key, $data)
+    {
+        return LknWCCieloInvoiceSection::render($key, $data);
+    }
+
     /**
      * Campos PRO do PIX em modo "fake": mesmos campos do PRO (chave propria
      * _fake e selo PRO). Inerte: nao grava nada nas opcoes reais.

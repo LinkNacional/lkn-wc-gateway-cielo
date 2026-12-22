@@ -5,7 +5,7 @@ msgstr ""
 "WooCommerce 1.39.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-12-22T13:40:38+00:00\n"
+"POT-Creation-Date: 2026-12-22T13:50:34+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -1266,8 +1266,8 @@ msgid "Security Code"
 msgstr "Cód. de Segurança"
 
 #: includes/LknWcCieloCreditBlocks.php:221 includes/LknWcCieloHelper.php:248
-#: includes/LknWCGatewayCieloCredit.php:565
-#: includes/LknWCGatewayCieloDebit.php:1135
+#: includes/LknWCGatewayCieloCredit.php:571
+#: includes/LknWCGatewayCieloDebit.php:1141
 #: includes/templates/lkn-cielo-credit-payment-fields-default-layout.php:146
 #: includes/templates/lkn-cielo-credit-payment-fields-modern-layout.php:215
 msgid "Installments"
@@ -1319,8 +1319,8 @@ msgid "Save card for safe and fast purchase."
 msgstr "Salve o cartão para uma compra segura e rápida."
 
 #: includes/LknWCCieloFraudNotice.php:110
-#: includes/LknWCGatewayCieloCredit.php:2080
-#: includes/LknWCGatewayCieloDebit.php:3561
+#: includes/LknWCGatewayCieloCredit.php:2086
+#: includes/LknWCGatewayCieloDebit.php:3567
 msgid "Insufficient permissions"
 msgstr "Permissões insuficientes"
 
@@ -1364,50 +1364,57 @@ msgid "Diners Club"
 msgstr "Diners Club"
 
 #: includes/LknWCCieloInvoiceSection.php:32
+#: includes/LknWCCieloInvoiceSection.php:42
 msgid "Fee or Discount"
 msgstr "Taxa ou Desconto"
 
-#: includes/LknWCCieloInvoiceSection.php:57
+#: includes/LknWCCieloInvoiceSection.php:71
 msgid ""
 "Fee and discount settings are managed in the Link Invoice Payment for "
 "WooCommerce plugin."
-msgstr "As configurações de taxa e desconto são gerenciadas no plugin Link Invoice Payment for WooCommerce."
+msgstr ""
+"As configurações de taxa e desconto são gerenciadas no plugin Link Invoice "
+"Payment for WooCommerce."
 
-#: includes/LknWCCieloInvoiceSection.php:58
+#: includes/LknWCCieloInvoiceSection.php:72
 msgid "Open fee and discount settings"
 msgstr "Abrir configurações de taxa e desconto"
 
-#: includes/LknWCCieloInvoiceSection.php:62
+#: includes/LknWCCieloInvoiceSection.php:76
 msgid ""
 "The Link Invoice Payment for WooCommerce plugin is installed but inactive. "
 "Activate it to set up fee or discount."
-msgstr "O plugin Link Invoice Payment for WooCommerce está instalado, mas inativo. Ative-o para configurar taxa ou desconto."
+msgstr ""
+"O plugin Link Invoice Payment for WooCommerce está instalado, mas inativo. "
+"Ative-o para configurar taxa ou desconto."
 
-#: includes/LknWCCieloInvoiceSection.php:63
+#: includes/LknWCCieloInvoiceSection.php:77
 msgid "Activate plugin"
 msgstr "Ativar plugin"
 
-#: includes/LknWCCieloInvoiceSection.php:67
+#: includes/LknWCCieloInvoiceSection.php:81
 msgid ""
 "Install the Link Invoice Payment for WooCommerce plugin to configure fee or "
 "discount for this payment method."
-msgstr "Instale o plugin Link Invoice Payment for WooCommerce para configurar taxa ou desconto neste meio de pagamento."
+msgstr ""
+"Instale o plugin Link Invoice Payment for WooCommerce para configurar taxa "
+"ou desconto neste meio de pagamento."
 
-#: includes/LknWCCieloInvoiceSection.php:68
+#: includes/LknWCCieloInvoiceSection.php:82
 msgid "Install plugin"
 msgstr "Instalar plugin"
 
-#: includes/LknWCCieloPayment.php:586 includes/LknWCGatewayCieloCredit.php:1538
-#: includes/LknWCGatewayCieloCredit.php:1555
-#: includes/LknWCGatewayCieloDebit.php:1586
-#: includes/LknWCGatewayCieloDebit.php:1603
+#: includes/LknWCCieloPayment.php:586 includes/LknWCGatewayCieloCredit.php:1544
+#: includes/LknWCGatewayCieloCredit.php:1561
+#: includes/LknWCGatewayCieloDebit.php:1592
+#: includes/LknWCGatewayCieloDebit.php:1609
 msgid "Card Discount"
 msgstr "Desconto no cartão"
 
-#: includes/LknWCCieloPayment.php:626 includes/LknWCGatewayCieloCredit.php:1537
-#: includes/LknWCGatewayCieloCredit.php:1554
-#: includes/LknWCGatewayCieloDebit.php:1585
-#: includes/LknWCGatewayCieloDebit.php:1602
+#: includes/LknWCCieloPayment.php:626 includes/LknWCGatewayCieloCredit.php:1543
+#: includes/LknWCGatewayCieloCredit.php:1560
+#: includes/LknWCGatewayCieloDebit.php:1591
+#: includes/LknWCGatewayCieloDebit.php:1608
 msgid "Card Interest"
 msgstr "Juros no cartão"
 
@@ -1471,8 +1478,8 @@ msgid "Order ID is required"
 msgstr "O ID do pedido é obrigatório"
 
 #: includes/LknWCCieloPayment.php:1517
-#: includes/LknWCGatewayCieloCredit.php:2093
-#: includes/LknWCGatewayCieloDebit.php:3574
+#: includes/LknWCGatewayCieloCredit.php:2099
+#: includes/LknWCGatewayCieloDebit.php:3580
 msgid "Order not found"
 msgstr "Pedido não encontrado"
 
@@ -1716,31 +1723,31 @@ msgstr "Merchant Key"
 msgid "Enter your Merchant Key from Cielo API 3.0."
 msgstr "Informe sua Merchant Key da Cielo API 3.0."
 
-#: includes/LknWcCieloPix.php:303 includes/LknWCGatewayCieloCredit.php:727
-#: includes/LknWCGatewayCieloDebit.php:1299
+#: includes/LknWcCieloPix.php:303 includes/LknWCGatewayCieloCredit.php:733
+#: includes/LknWCGatewayCieloDebit.php:1305
 msgid "Payment Complete Status"
 msgstr "Status de Pagamento Completo"
 
-#: includes/LknWcCieloPix.php:306 includes/LknWCGatewayCieloCredit.php:733
-#: includes/LknWCGatewayCieloDebit.php:1305
+#: includes/LknWcCieloPix.php:306 includes/LknWCGatewayCieloCredit.php:739
+#: includes/LknWCGatewayCieloDebit.php:1311
 msgctxt "Order status"
 msgid "Processing"
 msgstr "Processando"
 
-#: includes/LknWcCieloPix.php:307 includes/LknWCGatewayCieloCredit.php:734
-#: includes/LknWCGatewayCieloDebit.php:1306
+#: includes/LknWcCieloPix.php:307 includes/LknWCGatewayCieloCredit.php:740
+#: includes/LknWCGatewayCieloDebit.php:1312
 msgctxt "Order status"
 msgid "On hold"
 msgstr "Em espera"
 
-#: includes/LknWcCieloPix.php:308 includes/LknWCGatewayCieloCredit.php:735
-#: includes/LknWCGatewayCieloDebit.php:1307
+#: includes/LknWcCieloPix.php:308 includes/LknWCGatewayCieloCredit.php:741
+#: includes/LknWCGatewayCieloDebit.php:1313
 msgctxt "Order status"
 msgid "Completed"
 msgstr "Concluído"
 
-#: includes/LknWcCieloPix.php:311 includes/LknWCGatewayCieloCredit.php:731
-#: includes/LknWCGatewayCieloDebit.php:1303
+#: includes/LknWcCieloPix.php:311 includes/LknWCGatewayCieloCredit.php:737
+#: includes/LknWCGatewayCieloDebit.php:1309
 msgid ""
 "Option to automatically set the order status after payment confirmation "
 "through this gateway."
@@ -1988,11 +1995,11 @@ msgstr "Botão para limpar os logs armazenados nos pedidos."
 msgid "Transactions"
 msgstr "Transações"
 
-#: includes/LknWcCieloPix.php:628
+#: includes/LknWcCieloPix.php:633
 msgid "Please enter a valid CPF or CNPJ."
 msgstr "Por favor, insira um CPF ou CNPJ válido."
 
-#: includes/LknWcCieloPix.php:663
+#: includes/LknWcCieloPix.php:668
 msgid ""
 "Error generating PIX: QR Code information is missing. Please try again or "
 "contact support."
@@ -2000,29 +2007,29 @@ msgstr ""
 "Erro ao gerar PIX: as informações do QR Code estão faltando. Tente novamente "
 "ou entre em contato com o suporte."
 
-#: includes/LknWcCieloPix.php:702 includes/LknWcCieloPix.php:712
+#: includes/LknWcCieloPix.php:707 includes/LknWcCieloPix.php:717
 msgid "PIX Payment Failed"
 msgstr "Falha no pagamento PIX"
 
-#: includes/LknWcCieloPix.php:850
+#: includes/LknWcCieloPix.php:855
 msgid "Copied!"
 msgstr "Copiado!"
 
-#: includes/LknWcCieloPix.php:894
+#: includes/LknWcCieloPix.php:899
 msgid "You are not allowed to modify this field (Description)."
 msgstr "Você não tem permissão para modificar este campo (Descrição)."
 
-#: includes/LknWcCieloPix.php:911
+#: includes/LknWcCieloPix.php:916
 msgid "You are not allowed to modify this field (Payment Complete Status)."
 msgstr ""
 "Você não tem permissão para modificar este campo (Status de pagamento "
 "concluído)."
 
-#: includes/LknWcCieloPix.php:925
+#: includes/LknWcCieloPix.php:930
 msgid "You are not allowed to modify this field (Pix Layout)."
 msgstr "Você não tem permissão para modificar este campo (Layout do Pix)."
 
-#: includes/LknWcCieloPix.php:940
+#: includes/LknWcCieloPix.php:945
 msgid "You are not allowed to modify this field (Layout Location)."
 msgstr "Você não tem permissão para modificar este campo (Local do layout)."
 
@@ -2219,14 +2226,14 @@ msgstr "Pagamento PIX confirmado automaticamente."
 msgid "Payment ID:"
 msgstr "ID do pagamento:"
 
-#: includes/LknWcCieloRequest.php:255 includes/LknWCGatewayCieloCredit.php:1328
-#: includes/LknWCGatewayCieloDebit.php:3049
+#: includes/LknWcCieloRequest.php:255 includes/LknWCGatewayCieloCredit.php:1334
+#: includes/LknWCGatewayCieloDebit.php:3055
 #: includes/LknWCGatewayCieloGooglePay.php:604
 msgid "Proof of sale (NSU)"
 msgstr "Comprovante de venda (NSU)"
 
-#: includes/LknWcCieloRequest.php:259 includes/LknWCGatewayCieloCredit.php:1345
-#: includes/LknWCGatewayCieloDebit.php:3061
+#: includes/LknWcCieloRequest.php:259 includes/LknWCGatewayCieloCredit.php:1351
+#: includes/LknWCGatewayCieloDebit.php:3067
 #: includes/LknWCGatewayCieloGooglePay.php:612
 msgid "Return code"
 msgstr "Código de retorno"
@@ -2505,70 +2512,70 @@ msgstr ""
 "Melhore a experiência do usuário exibindo uma pré-visualização dinâmica do "
 "cartão enquanto preenche os dados do cartão."
 
-#: includes/LknWCGatewayCieloCredit.php:462
-#: includes/LknWCGatewayCieloDebit.php:1044
+#: includes/LknWCGatewayCieloCredit.php:466
+#: includes/LknWCGatewayCieloDebit.php:1048
 msgid "General PRO"
 msgstr "Geral PRO"
 
-#: includes/LknWCGatewayCieloCredit.php:474
-#: includes/LknWCGatewayCieloDebit.php:1056
+#: includes/LknWCGatewayCieloCredit.php:478
+#: includes/LknWCGatewayCieloDebit.php:1060
 msgid "License"
 msgstr "Licença"
 
-#: includes/LknWCGatewayCieloCredit.php:476
-#: includes/LknWCGatewayCieloDebit.php:1058
+#: includes/LknWCGatewayCieloCredit.php:480
+#: includes/LknWCGatewayCieloDebit.php:1062
 msgid "License for Cielo API 3.0 plugin extensions."
 msgstr "Licença para extensões do plugin Cielo API 3.0."
 
-#: includes/LknWCGatewayCieloCredit.php:477
-#: includes/LknWCGatewayCieloDebit.php:1059
+#: includes/LknWCGatewayCieloCredit.php:481
+#: includes/LknWCGatewayCieloDebit.php:1063
 msgid "Enter your Link nacional license key to activate PRO features."
 msgstr "Insira sua chave de licença Link Nacional para ativar os recursos PRO."
 
-#: includes/LknWCGatewayCieloCredit.php:479
-#: includes/LknWCGatewayCieloCredit.php:494
-#: includes/LknWCGatewayCieloDebit.php:1061
-#: includes/LknWCGatewayCieloDebit.php:1076
+#: includes/LknWCGatewayCieloCredit.php:483
+#: includes/LknWCGatewayCieloCredit.php:498
+#: includes/LknWCGatewayCieloDebit.php:1065
+#: includes/LknWCGatewayCieloDebit.php:1080
 msgid "Save to enable other options."
 msgstr "Salve para habilitar outras opções."
 
-#: includes/LknWCGatewayCieloCredit.php:485
-#: includes/LknWCGatewayCieloCredit.php:491
-#: includes/LknWCGatewayCieloDebit.php:1067
-#: includes/LknWCGatewayCieloDebit.php:1073
+#: includes/LknWCGatewayCieloCredit.php:489
+#: includes/LknWCGatewayCieloCredit.php:495
+#: includes/LknWCGatewayCieloDebit.php:1071
+#: includes/LknWCGatewayCieloDebit.php:1077
 msgid "Validate License"
 msgstr "Validar Licença"
 
-#: includes/LknWCGatewayCieloCredit.php:493
-#: includes/LknWCGatewayCieloDebit.php:1075
+#: includes/LknWCGatewayCieloCredit.php:497
+#: includes/LknWCGatewayCieloDebit.php:1079
 msgid "Click the button to validate your license."
 msgstr "Clique no botão para validar sua licença."
 
-#: includes/LknWCGatewayCieloCredit.php:496
-#: includes/LknWCGatewayCieloDebit.php:1078
+#: includes/LknWCGatewayCieloCredit.php:500
+#: includes/LknWCGatewayCieloDebit.php:1082
 msgid "Validates your license key to unlock all PRO features."
 msgstr "Valida sua chave de licença para desbloquear todos os recursos PRO."
 
-#: includes/LknWCGatewayCieloCredit.php:503
-#: includes/LknWCGatewayCieloDebit.php:1085
+#: includes/LknWCGatewayCieloCredit.php:509
+#: includes/LknWCGatewayCieloDebit.php:1091
 msgid "Cardholder Name Field"
 msgstr "Campo Nome do Titular do Cartão"
 
-#: includes/LknWCGatewayCieloCredit.php:505
-#: includes/LknWCGatewayCieloDebit.php:1087
+#: includes/LknWCGatewayCieloCredit.php:511
+#: includes/LknWCGatewayCieloDebit.php:1093
 msgid "Disable the cardholder name field"
 msgstr "Desativar o campo nome do titular do cartão"
 
-#: includes/LknWCGatewayCieloCredit.php:506
-#: includes/LknWCGatewayCieloDebit.php:1088
+#: includes/LknWCGatewayCieloCredit.php:512
+#: includes/LknWCGatewayCieloDebit.php:1094
 msgid ""
 "Hide the cardholder name field and query the field from billing details."
 msgstr ""
 "Oculta o campo nome do titular do cartão e obtém o campo dos dados de "
 "cobrança."
 
-#: includes/LknWCGatewayCieloCredit.php:507
-#: includes/LknWCGatewayCieloDebit.php:1089
+#: includes/LknWCGatewayCieloCredit.php:513
+#: includes/LknWCGatewayCieloDebit.php:1095
 msgid ""
 "Enable this option if you want to use the billing name instead of collecting "
 "the cardholder name separately."
@@ -2576,30 +2583,30 @@ msgstr ""
 "Habilite esta opção se quiser usar o nome de cobrança em vez de coletar o "
 "nome do titular do cartão separadamente."
 
-#: includes/LknWCGatewayCieloCredit.php:510
-#: includes/LknWCGatewayCieloDebit.php:1092
+#: includes/LknWCGatewayCieloCredit.php:516
+#: includes/LknWCGatewayCieloDebit.php:1098
 msgid "Disables the name input and uses the billing name instead."
 msgstr "Desativa a entrada de nome e usa o nome de cobrança em vez disso."
 
-#: includes/LknWCGatewayCieloCredit.php:516
-#: includes/LknWCGatewayCieloDebit.php:1098
+#: includes/LknWCGatewayCieloCredit.php:522
+#: includes/LknWCGatewayCieloDebit.php:1104
 msgid "Validation Compatibility Mode"
 msgstr "Modo de Compatibilidade de Validação"
 
-#: includes/LknWCGatewayCieloCredit.php:518
-#: includes/LknWCGatewayCieloDebit.php:1100
+#: includes/LknWCGatewayCieloCredit.php:524
+#: includes/LknWCGatewayCieloDebit.php:1106
 msgid "Compatibility mode that prevents duplicate validation messages"
 msgstr "Modo de compatibilidade que evita mensagens de validação duplicadas"
 
-#: includes/LknWCGatewayCieloCredit.php:519
-#: includes/LknWCGatewayCieloDebit.php:1101
+#: includes/LknWCGatewayCieloCredit.php:525
+#: includes/LknWCGatewayCieloDebit.php:1107
 msgid "Enable only if you experience duplicate messages on the payment page."
 msgstr ""
 "Habilite apenas se você encontrar mensagens duplicadas na página de "
 "pagamento."
 
-#: includes/LknWCGatewayCieloCredit.php:520
-#: includes/LknWCGatewayCieloDebit.php:1102
+#: includes/LknWCGatewayCieloCredit.php:526
+#: includes/LknWCGatewayCieloDebit.php:1108
 msgid ""
 "Use this setting if your theme or plugins interfere with WooCommerce form "
 "validation."
@@ -2607,52 +2614,52 @@ msgstr ""
 "Use esta configuração se seu tema ou plugins interferirem na validação de "
 "formulário do WooCommerce."
 
-#: includes/LknWCGatewayCieloCredit.php:523
-#: includes/LknWCGatewayCieloDebit.php:1105
+#: includes/LknWCGatewayCieloCredit.php:529
+#: includes/LknWCGatewayCieloDebit.php:1111
 msgid "Avoids duplicated validation warnings during checkout."
 msgstr "Evita avisos de validação duplicados durante a finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:529
-#: includes/LknWCGatewayCieloCredit.php:2040
-#: includes/LknWCGatewayCieloCredit.php:2057
-#: includes/LknWCGatewayCieloDebit.php:1111
-#: includes/LknWCGatewayCieloDebit.php:3519
-#: includes/LknWCGatewayCieloDebit.php:3536
+#: includes/LknWCGatewayCieloCredit.php:535
+#: includes/LknWCGatewayCieloCredit.php:2046
+#: includes/LknWCGatewayCieloCredit.php:2063
+#: includes/LknWCGatewayCieloDebit.php:1117
+#: includes/LknWCGatewayCieloDebit.php:3525
+#: includes/LknWCGatewayCieloDebit.php:3542
 msgid "Capture"
 msgstr "Captura"
 
-#: includes/LknWCGatewayCieloCredit.php:531
-#: includes/LknWCGatewayCieloDebit.php:1113
+#: includes/LknWCGatewayCieloCredit.php:537
+#: includes/LknWCGatewayCieloDebit.php:1119
 msgid "Enable automatic capture for payments"
 msgstr "Habilita a captura automática para pagamentos"
 
-#: includes/LknWCGatewayCieloCredit.php:532
-#: includes/LknWCGatewayCieloDebit.php:1114
+#: includes/LknWCGatewayCieloCredit.php:538
+#: includes/LknWCGatewayCieloDebit.php:1120
 msgid ""
 "If disabled, payments will only be authorized and must be captured manually."
 msgstr ""
 "Se desativado, os pagamentos serão apenas autorizados e deverão ser "
 "capturados manualmente."
 
-#: includes/LknWCGatewayCieloCredit.php:533
-#: includes/LknWCGatewayCieloDebit.php:1115
+#: includes/LknWCGatewayCieloCredit.php:539
+#: includes/LknWCGatewayCieloDebit.php:1121
 msgid ""
 "Enable to automatically capture the amount upon transaction authorization."
 msgstr ""
 "Habilite para capturar automaticamente o valor após a autorização da "
 "transação."
 
-#: includes/LknWCGatewayCieloCredit.php:536
-#: includes/LknWCGatewayCieloDebit.php:1118
+#: includes/LknWCGatewayCieloCredit.php:542
+#: includes/LknWCGatewayCieloDebit.php:1124
 msgid "Automatically captures the payment once authorized by Cielo."
 msgstr "Captura automaticamente o pagamento assim que autorizado pela Cielo."
 
-#: includes/LknWCGatewayCieloCredit.php:542
+#: includes/LknWCGatewayCieloCredit.php:548
 #: includes/LknWCGatewayCieloDebit.php:580
 msgid "Online Card Validation"
 msgstr "Validação Online do Cartão"
 
-#: includes/LknWCGatewayCieloCredit.php:544
+#: includes/LknWCGatewayCieloCredit.php:550
 #: includes/LknWCGatewayCieloDebit.php:583
 msgid ""
 "Enables online BIN validation via Cielo API 3.0 (Requires Cielo BIN "
@@ -2661,7 +2668,7 @@ msgstr ""
 "Habilita validação online de BIN via Cielo API 3.0 (Requer a funcionalidade "
 "de BIN da Cielo habilitada)."
 
-#: includes/LknWCGatewayCieloCredit.php:545
+#: includes/LknWCGatewayCieloCredit.php:551
 #: includes/LknWCGatewayCieloDebit.php:584
 msgid ""
 "Check this if your Cielo account supports online brand validation (BIN "
@@ -2670,20 +2677,20 @@ msgstr ""
 "Marque isto se sua conta Cielo oferece suporte à validação online de "
 "bandeira (consulta de BIN)."
 
-#: includes/LknWCGatewayCieloCredit.php:548
+#: includes/LknWCGatewayCieloCredit.php:554
 #: includes/LknWCGatewayCieloDebit.php:588
 msgid "Performs card brand validation using Cielo’s BIN database."
 msgstr ""
 "Realiza a validação da bandeira do cartão usando o banco de dados de BIN da "
 "Cielo."
 
-#: includes/LknWCGatewayCieloCredit.php:570
-#: includes/LknWCGatewayCieloDebit.php:1140
+#: includes/LknWCGatewayCieloCredit.php:576
+#: includes/LknWCGatewayCieloDebit.php:1146
 msgid "Minimum Installment Value"
 msgstr "Valor Mínimo da Parcela"
 
-#: includes/LknWCGatewayCieloCredit.php:572
-#: includes/LknWCGatewayCieloDebit.php:1142
+#: includes/LknWCGatewayCieloCredit.php:578
+#: includes/LknWCGatewayCieloDebit.php:1148
 msgid ""
 "Sets the minimum accepted installment value. Cielo does not accept "
 "installments lower than R$ 5.00. Use a comma (,) to separate cents."
@@ -2691,8 +2698,8 @@ msgstr ""
 "Define o valor mínimo aceito por parcela. A Cielo não aceita parcelas "
 "inferiores a R$ 5,00. Use vírgula (,) para separar os centavos."
 
-#: includes/LknWCGatewayCieloCredit.php:573
-#: includes/LknWCGatewayCieloDebit.php:1143
+#: includes/LknWCGatewayCieloCredit.php:579
+#: includes/LknWCGatewayCieloDebit.php:1149
 msgid ""
 "Recommended minimum is R$ 5.00. Enter the value in Brazilian format (e.g., "
 "5,00)."
@@ -2700,19 +2707,19 @@ msgstr ""
 "O mínimo recomendado é R$ 5,00. Insira o valor no formato brasileiro (ex.: "
 "5,00)."
 
-#: includes/LknWCGatewayCieloCredit.php:576
-#: includes/LknWCGatewayCieloDebit.php:1146
+#: includes/LknWCGatewayCieloCredit.php:582
+#: includes/LknWCGatewayCieloDebit.php:1152
 msgid ""
 "Defines the lowest possible value for each installment. Required by Cielo."
 msgstr "Define o menor valor possível para cada parcela. Exigido pela Cielo."
 
-#: includes/LknWCGatewayCieloCredit.php:582
-#: includes/LknWCGatewayCieloDebit.php:1169
+#: includes/LknWCGatewayCieloCredit.php:588
+#: includes/LknWCGatewayCieloDebit.php:1175
 msgid "Set Installment Limit"
 msgstr "Definir Limite de Parcelas"
 
-#: includes/LknWCGatewayCieloCredit.php:584
-#: includes/LknWCGatewayCieloDebit.php:1171
+#: includes/LknWCGatewayCieloCredit.php:590
+#: includes/LknWCGatewayCieloDebit.php:1177
 msgid ""
 "Sets a maximum number of installments. Only certain brands accept more than "
 "12x."
@@ -2720,48 +2727,48 @@ msgstr ""
 "Define um número máximo de parcelas. Apenas certas bandeiras aceitam mais de "
 "12x."
 
-#: includes/LknWCGatewayCieloCredit.php:585
-#: includes/LknWCGatewayCieloDebit.php:1172
+#: includes/LknWCGatewayCieloCredit.php:591
+#: includes/LknWCGatewayCieloDebit.php:1178
 msgid "Choose the highest number of installments allowed for card payments."
 msgstr ""
 "Escolha o maior número de parcelas permitido para pagamentos com cartão."
 
-#: includes/LknWCGatewayCieloCredit.php:589
-#: includes/LknWCGatewayCieloDebit.php:1176
+#: includes/LknWCGatewayCieloCredit.php:595
+#: includes/LknWCGatewayCieloDebit.php:1182
 msgid "Maximum number of times the purchase can be split into installments."
 msgstr "Número máximo de vezes que a compra pode ser dividida em parcelas."
 
-#: includes/LknWCGatewayCieloCredit.php:595
-#: includes/LknWCGatewayCieloDebit.php:1152
+#: includes/LknWCGatewayCieloCredit.php:601
+#: includes/LknWCGatewayCieloDebit.php:1158
 msgid "Installment Settings"
 msgstr "Configurações de Parcelamento"
 
-#: includes/LknWCGatewayCieloCredit.php:598
-#: includes/LknWCGatewayCieloDebit.php:1155
+#: includes/LknWCGatewayCieloCredit.php:604
+#: includes/LknWCGatewayCieloDebit.php:1161
 msgid "Select the option interest or discount. Save to continue configuration."
 msgstr ""
 "Selecione a opção juros ou desconto. Salve para continuar a configuração."
 
-#: includes/LknWCGatewayCieloCredit.php:599
-#: includes/LknWCGatewayCieloDebit.php:1156
+#: includes/LknWCGatewayCieloCredit.php:605
+#: includes/LknWCGatewayCieloDebit.php:1162
 msgid ""
 "Allows the user to select discount or interest on credit card installments."
 msgstr ""
 "Permite ao usuário selecionar desconto ou juros nas parcelas do cartão de "
 "crédito."
 
-#: includes/LknWCGatewayCieloCredit.php:601
-#: includes/LknWCGatewayCieloDebit.php:1158
+#: includes/LknWCGatewayCieloCredit.php:607
+#: includes/LknWCGatewayCieloDebit.php:1164
 msgid "Interest"
 msgstr "Juros"
 
-#: includes/LknWCGatewayCieloCredit.php:602
-#: includes/LknWCGatewayCieloDebit.php:1159
+#: includes/LknWCGatewayCieloCredit.php:608
+#: includes/LknWCGatewayCieloDebit.php:1165
 msgid "Discount"
 msgstr "Desconto"
 
-#: includes/LknWCGatewayCieloCredit.php:606
-#: includes/LknWCGatewayCieloDebit.php:1163
+#: includes/LknWCGatewayCieloCredit.php:612
+#: includes/LknWCGatewayCieloDebit.php:1169
 msgid ""
 "Defines whether the installment will apply interest or offer a discount. "
 "Save to load more settings."
@@ -2769,27 +2776,27 @@ msgstr ""
 "Define se a parcela aplicará juros ou oferecerá desconto. Salve para "
 "carregar mais configurações."
 
-#: includes/LknWCGatewayCieloCredit.php:612
-#: includes/LknWCGatewayCieloCredit.php:639
-#: includes/LknWCGatewayCieloDebit.php:1182
-#: includes/LknWCGatewayCieloDebit.php:1209
+#: includes/LknWCGatewayCieloCredit.php:618
+#: includes/LknWCGatewayCieloCredit.php:645
+#: includes/LknWCGatewayCieloDebit.php:1188
+#: includes/LknWCGatewayCieloDebit.php:1215
 msgid "Installment Interest"
 msgstr "Juros de Parcelamento"
 
-#: includes/LknWCGatewayCieloCredit.php:614
-#: includes/LknWCGatewayCieloDebit.php:1184
+#: includes/LknWCGatewayCieloCredit.php:620
+#: includes/LknWCGatewayCieloDebit.php:1190
 msgid ""
 "Allows payment with interest in installments. Save to continue configuration."
 msgstr ""
 "Permite pagamento com juros em parcelas. Salve para continuar a configuração."
 
-#: includes/LknWCGatewayCieloCredit.php:615
-#: includes/LknWCGatewayCieloDebit.php:1185
+#: includes/LknWCGatewayCieloCredit.php:621
+#: includes/LknWCGatewayCieloDebit.php:1191
 msgid "Enable to allow interest to be charged on installment payments."
 msgstr "Habilite para permitir a cobrança de juros nos pagamentos parcelados."
 
-#: includes/LknWCGatewayCieloCredit.php:618
-#: includes/LknWCGatewayCieloDebit.php:1188
+#: includes/LknWCGatewayCieloCredit.php:624
+#: includes/LknWCGatewayCieloDebit.php:1194
 msgid ""
 "Applies an interest rate to each installment. Use this if you want to charge "
 "extra per installment."
@@ -2797,25 +2804,25 @@ msgstr ""
 "Aplica uma taxa de juros a cada parcela. Use isto se quiser cobrar um "
 "acréscimo por parcela."
 
-#: includes/LknWCGatewayCieloCredit.php:624
-#: includes/LknWCGatewayCieloDebit.php:1194
+#: includes/LknWCGatewayCieloCredit.php:630
+#: includes/LknWCGatewayCieloDebit.php:1200
 msgid "Discount on Installments"
 msgstr "Desconto nas Parcelas"
 
-#: includes/LknWCGatewayCieloCredit.php:626
-#: includes/LknWCGatewayCieloDebit.php:1196
+#: includes/LknWCGatewayCieloCredit.php:632
+#: includes/LknWCGatewayCieloDebit.php:1202
 msgid "Enables payment with discount on installments."
 msgstr "Habilita pagamento com desconto nas parcelas."
 
-#: includes/LknWCGatewayCieloCredit.php:627
-#: includes/LknWCGatewayCieloDebit.php:1197
+#: includes/LknWCGatewayCieloCredit.php:633
+#: includes/LknWCGatewayCieloDebit.php:1203
 msgid ""
 "Enable to give a discount when the customer chooses to pay in installments."
 msgstr ""
 "Habilite para dar um desconto quando o cliente escolher pagar em parcelas."
 
-#: includes/LknWCGatewayCieloCredit.php:630
-#: includes/LknWCGatewayCieloDebit.php:1200
+#: includes/LknWCGatewayCieloCredit.php:636
+#: includes/LknWCGatewayCieloDebit.php:1206
 msgid ""
 "Applies a discount per installment when selected. Useful to encourage multi-"
 "payment options."
@@ -2823,8 +2830,8 @@ msgstr ""
 "Aplica um desconto por parcela quando selecionado. Útil para incentivar "
 "opções de pagamento múltiplo."
 
-#: includes/LknWCGatewayCieloCredit.php:641
-#: includes/LknWCGatewayCieloDebit.php:1211
+#: includes/LknWCGatewayCieloCredit.php:647
+#: includes/LknWCGatewayCieloDebit.php:1217
 msgid ""
 "Defines the interest rate per installment in percentage. Only numbers are "
 "accepted. E.g., enter 10 for 10% interest, leave blank or enter zero for no "
@@ -2834,14 +2841,14 @@ msgstr ""
 "aceitos. Ex.: insira 10 para 10% de juros, deixe em branco ou insira zero "
 "para sem juros."
 
-#: includes/LknWCGatewayCieloCredit.php:643
-#: includes/LknWCGatewayCieloDebit.php:1213
+#: includes/LknWCGatewayCieloCredit.php:649
+#: includes/LknWCGatewayCieloDebit.php:1219
 msgid "Interest applied to each installment."
 msgstr "Juros aplicados a cada parcela."
 
 #. translators: %d is the number of installments (e.g., 2x, 3x, etc.)
-#: includes/LknWCGatewayCieloCredit.php:650
-#: includes/LknWCGatewayCieloDebit.php:1220
+#: includes/LknWCGatewayCieloCredit.php:656
+#: includes/LknWCGatewayCieloDebit.php:1226
 #, php-format
 msgid ""
 "Interest applied when customer selects to pay in %dx. Leave 0 for no "
@@ -2850,13 +2857,13 @@ msgstr ""
 "Juros aplicados quando o cliente escolhe pagar em %dx. Deixe 0 para sem "
 "juros."
 
-#: includes/LknWCGatewayCieloCredit.php:659
-#: includes/LknWCGatewayCieloDebit.php:1229
+#: includes/LknWCGatewayCieloCredit.php:665
+#: includes/LknWCGatewayCieloDebit.php:1235
 msgid "Installment Discount"
 msgstr "Desconto de Parcelamento"
 
-#: includes/LknWCGatewayCieloCredit.php:661
-#: includes/LknWCGatewayCieloDebit.php:1231
+#: includes/LknWCGatewayCieloCredit.php:667
+#: includes/LknWCGatewayCieloDebit.php:1237
 msgid ""
 "Defines the discount rate per installment in percentage. Only numbers are "
 "accepted. E.g., enter 10 for 10% discount, leave blank or enter zero for no "
@@ -2866,14 +2873,14 @@ msgstr ""
 "aceitos. Ex.: insira 10 para 10% de desconto, deixe em branco ou insira zero "
 "para sem desconto."
 
-#: includes/LknWCGatewayCieloCredit.php:663
-#: includes/LknWCGatewayCieloDebit.php:1233
+#: includes/LknWCGatewayCieloCredit.php:669
+#: includes/LknWCGatewayCieloDebit.php:1239
 msgid "Discount applied to each installment."
 msgstr "Desconto aplicado a cada parcela."
 
 #. translators: %d is the number of installments (e.g., 2x, 3x, etc.)
-#: includes/LknWCGatewayCieloCredit.php:671
-#: includes/LknWCGatewayCieloDebit.php:1241
+#: includes/LknWCGatewayCieloCredit.php:677
+#: includes/LknWCGatewayCieloDebit.php:1247
 #, php-format
 msgid ""
 "Discount applied when customer selects to pay in %dx. Leave 0 for no "
@@ -2882,84 +2889,84 @@ msgstr ""
 "Desconto aplicado quando o cliente escolhe pagar em %dx. Deixe 0 para sem "
 "desconto."
 
-#: includes/LknWCGatewayCieloCredit.php:682
-#: includes/LknWCGatewayCieloDebit.php:1252
+#: includes/LknWCGatewayCieloCredit.php:688
+#: includes/LknWCGatewayCieloDebit.php:1258
 msgid "Extras"
 msgstr "Extras"
 
-#: includes/LknWCGatewayCieloCredit.php:687
-#: includes/LknWCGatewayCieloDebit.php:1257
+#: includes/LknWCGatewayCieloCredit.php:693
+#: includes/LknWCGatewayCieloDebit.php:1263
 msgid "Layout"
 msgstr "Layout"
 
-#: includes/LknWCGatewayCieloCredit.php:689
-#: includes/LknWCGatewayCieloCredit.php:697
-#: includes/LknWCGatewayCieloDebit.php:1260
-#: includes/LknWCGatewayCieloDebit.php:1269
+#: includes/LknWCGatewayCieloCredit.php:695
+#: includes/LknWCGatewayCieloCredit.php:703
+#: includes/LknWCGatewayCieloDebit.php:1266
+#: includes/LknWCGatewayCieloDebit.php:1275
 msgid "Choose the layout style for the checkout page."
 msgstr "Escolha o estilo de layout para a página de finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:690
+#: includes/LknWCGatewayCieloCredit.php:696
 msgid ""
 "Select between Modern Version and Standard Version for the checkout layout."
 msgstr ""
 "Selecione entre Versão Moderna e Versão Padrão para o layout da finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:692
+#: includes/LknWCGatewayCieloCredit.php:698
 msgid "Modern Version"
 msgstr "Versão Moderna"
 
-#: includes/LknWCGatewayCieloCredit.php:693
-#: includes/LknWCGatewayCieloDebit.php:1263
+#: includes/LknWCGatewayCieloCredit.php:699
+#: includes/LknWCGatewayCieloDebit.php:1269
 msgid "Standard Version"
 msgstr "Versão Padrão"
 
-#: includes/LknWCGatewayCieloCredit.php:703
-#: includes/LknWCGatewayCieloDebit.php:1275
+#: includes/LknWCGatewayCieloCredit.php:709
+#: includes/LknWCGatewayCieloDebit.php:1281
 msgid "Show card brand icons"
 msgstr "Mostrar ícones das bandeiras dos cartões"
 
-#: includes/LknWCGatewayCieloCredit.php:705
-#: includes/LknWCGatewayCieloDebit.php:1277
+#: includes/LknWCGatewayCieloCredit.php:711
+#: includes/LknWCGatewayCieloDebit.php:1283
 msgid "Enable display of card brand icons"
 msgstr "Habilitar exibição dos ícones das bandeiras dos cartões"
 
-#: includes/LknWCGatewayCieloCredit.php:706
-#: includes/LknWCGatewayCieloDebit.php:1278
+#: includes/LknWCGatewayCieloCredit.php:712
+#: includes/LknWCGatewayCieloDebit.php:1284
 msgid "Show or hide card brand icons on the checkout page."
 msgstr ""
 "Mostrar ou ocultar os ícones das bandeiras dos cartões na página de "
 "finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:707
-#: includes/LknWCGatewayCieloDebit.php:1279
+#: includes/LknWCGatewayCieloCredit.php:713
+#: includes/LknWCGatewayCieloDebit.php:1285
 msgid "Enable to display card brand icons on the checkout page."
 msgstr ""
 "Habilite para exibir os ícones das bandeiras dos cartões na página de "
 "finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:710
-#: includes/LknWCGatewayCieloDebit.php:1282
+#: includes/LknWCGatewayCieloCredit.php:716
+#: includes/LknWCGatewayCieloDebit.php:1288
 msgid "Allows you to show or hide card brand icons on the checkout."
 msgstr ""
 "Permite mostrar ou ocultar os ícones das bandeiras dos cartões na "
 "finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:716
-#: includes/LknWCGatewayCieloDebit.php:1288
+#: includes/LknWCGatewayCieloCredit.php:722
+#: includes/LknWCGatewayCieloDebit.php:1294
 msgid "Additional CSS"
 msgstr "CSS Adicional"
 
-#: includes/LknWCGatewayCieloCredit.php:718
-#: includes/LknWCGatewayCieloDebit.php:1290
+#: includes/LknWCGatewayCieloCredit.php:724
+#: includes/LknWCGatewayCieloDebit.php:1296
 msgid ""
 "Add custom CSS to style credit and debit card fields on the checkout page."
 msgstr ""
 "Adicione CSS personalizado para estilizar os campos de cartão de crédito e "
 "débito na página de finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:719
-#: includes/LknWCGatewayCieloDebit.php:1291
+#: includes/LknWCGatewayCieloCredit.php:725
+#: includes/LknWCGatewayCieloDebit.php:1297
 msgid ""
 "This setting allows you to inject custom CSS to style the credit and debit "
 "card fields in the checkout."
@@ -2967,24 +2974,24 @@ msgstr ""
 "Esta configuração permite injetar CSS personalizado para estilizar os campos "
 "de cartão de crédito e débito na finalização."
 
-#: includes/LknWCGatewayCieloCredit.php:721
-#: includes/LknWCGatewayCieloDebit.php:1293
+#: includes/LknWCGatewayCieloCredit.php:727
+#: includes/LknWCGatewayCieloDebit.php:1299
 msgid ""
 "Customize visual appearance of card input fields using your own CSS rules."
 msgstr ""
 "Personalize a aparência visual dos campos de entrada do cartão usando suas "
 "próprias regras CSS."
 
-#: includes/LknWCGatewayCieloCredit.php:730
-#: includes/LknWCGatewayCieloDebit.php:1302
+#: includes/LknWCGatewayCieloCredit.php:736
+#: includes/LknWCGatewayCieloDebit.php:1308
 msgid ""
 "Select what status should be set for the order once the payment is confirmed."
 msgstr ""
 "Selecione qual status deve ser definido para o pedido assim que o pagamento "
 "for confirmado."
 
-#: includes/LknWCGatewayCieloCredit.php:739
-#: includes/LknWCGatewayCieloDebit.php:1311
+#: includes/LknWCGatewayCieloCredit.php:745
+#: includes/LknWCGatewayCieloDebit.php:1317
 msgid ""
 "Choose the status WooCommerce should apply after a successful payment "
 "confirmation."
@@ -2992,18 +2999,18 @@ msgstr ""
 "Escolha o status que o WooCommerce deve aplicar após uma confirmação de "
 "pagamento bem-sucedida."
 
-#: includes/LknWCGatewayCieloCredit.php:745
-#: includes/LknWCGatewayCieloDebit.php:1317
+#: includes/LknWCGatewayCieloCredit.php:751
+#: includes/LknWCGatewayCieloDebit.php:1323
 msgid "Automatic Refund on Cancellation"
 msgstr "Reembolso automático no cancelamento"
 
-#: includes/LknWCGatewayCieloCredit.php:747
-#: includes/LknWCGatewayCieloDebit.php:1319
+#: includes/LknWCGatewayCieloCredit.php:753
+#: includes/LknWCGatewayCieloDebit.php:1325
 msgid "Enable automatic refund when the order is cancelled"
 msgstr "Habilitar o reembolso automático quando o pedido for cancelado"
 
-#: includes/LknWCGatewayCieloCredit.php:748
-#: includes/LknWCGatewayCieloDebit.php:1320
+#: includes/LknWCGatewayCieloCredit.php:754
+#: includes/LknWCGatewayCieloDebit.php:1326
 msgid ""
 "If enabled, WooCommerce automatically refunds the full amount through this "
 "gateway when an order is cancelled."
@@ -3011,8 +3018,8 @@ msgstr ""
 "Se habilitado, o WooCommerce reembolsa automaticamente o valor total por "
 "este meio de pagamento quando o pedido for cancelado."
 
-#: includes/LknWCGatewayCieloCredit.php:749
-#: includes/LknWCGatewayCieloDebit.php:1321
+#: includes/LknWCGatewayCieloCredit.php:755
+#: includes/LknWCGatewayCieloDebit.php:1327
 msgid ""
 "Refunds the customer automatically when an order is moved to the cancelled "
 "status."
@@ -3020,26 +3027,26 @@ msgstr ""
 "Reembolsa o cliente automaticamente quando o pedido passa para o status "
 "cancelado."
 
-#: includes/LknWCGatewayCieloCredit.php:752
-#: includes/LknWCGatewayCieloDebit.php:1324
+#: includes/LknWCGatewayCieloCredit.php:758
+#: includes/LknWCGatewayCieloDebit.php:1330
 msgid "Issues a full refund through Cielo when the order is cancelled."
 msgstr "Realiza o reembolso total pela Cielo quando o pedido é cancelado."
 
-#: includes/LknWCGatewayCieloCredit.php:758
-#: includes/LknWCGatewayCieloDebit.php:1330
+#: includes/LknWCGatewayCieloCredit.php:764
+#: includes/LknWCGatewayCieloDebit.php:1336
 msgid "Autocomplete Orders"
 msgstr "Concluir Pedidos Automaticamente"
 
-#: includes/LknWCGatewayCieloCredit.php:760
-#: includes/LknWCGatewayCieloDebit.php:1332
+#: includes/LknWCGatewayCieloCredit.php:766
+#: includes/LknWCGatewayCieloDebit.php:1338
 msgid ""
 "Defines if the order should be completed automatically based on product type."
 msgstr ""
 "Define se o pedido deve ser concluído automaticamente com base no tipo de "
 "produto."
 
-#: includes/LknWCGatewayCieloCredit.php:761
-#: includes/LknWCGatewayCieloDebit.php:1333
+#: includes/LknWCGatewayCieloCredit.php:767
+#: includes/LknWCGatewayCieloDebit.php:1339
 msgid ""
 "Setting to set the order status after payment confirmation according to the "
 "product type. None: follow default settings or full payment status."
@@ -3048,23 +3055,23 @@ msgstr ""
 "de acordo com o tipo do produto. Nenhum: seguir as configurações padrão ou "
 "status de pagamento completo."
 
-#: includes/LknWCGatewayCieloCredit.php:764
-#: includes/LknWCGatewayCieloDebit.php:1336
+#: includes/LknWCGatewayCieloCredit.php:770
+#: includes/LknWCGatewayCieloDebit.php:1342
 msgid "None"
 msgstr "Nenhum"
 
-#: includes/LknWCGatewayCieloCredit.php:765
-#: includes/LknWCGatewayCieloDebit.php:1337
+#: includes/LknWCGatewayCieloCredit.php:771
+#: includes/LknWCGatewayCieloDebit.php:1343
 msgid "Virtual Orders"
 msgstr "Pedidos Virtuais"
 
-#: includes/LknWCGatewayCieloCredit.php:766
-#: includes/LknWCGatewayCieloDebit.php:1338
+#: includes/LknWCGatewayCieloCredit.php:772
+#: includes/LknWCGatewayCieloDebit.php:1344
 msgid "Virtual & Downloadable Orders"
 msgstr "Pedidos Virtuais e para Download"
 
-#: includes/LknWCGatewayCieloCredit.php:769
-#: includes/LknWCGatewayCieloDebit.php:1341
+#: includes/LknWCGatewayCieloCredit.php:775
+#: includes/LknWCGatewayCieloDebit.php:1347
 msgid ""
 "Allows automatic completion of orders based on the type of products being "
 "sold."
@@ -3072,19 +3079,19 @@ msgstr ""
 "Permite a conclusão automática de pedidos com base no tipo de produtos "
 "vendidos."
 
-#: includes/LknWCGatewayCieloCredit.php:775
-#: includes/LknWCGatewayCieloDebit.php:1347
+#: includes/LknWCGatewayCieloCredit.php:781
+#: includes/LknWCGatewayCieloDebit.php:1353
 msgid "Elementor Checkout Compatibility Mode"
 msgstr "Modo de Compatibilidade do Checkout do Elementor"
 
-#: includes/LknWCGatewayCieloCredit.php:777
-#: includes/LknWCGatewayCieloDebit.php:1349
+#: includes/LknWCGatewayCieloCredit.php:783
+#: includes/LknWCGatewayCieloDebit.php:1355
 msgid "Compatibility mode for WooCommerce checkout using Elementor"
 msgstr ""
 "Modo de compatibilidade para a finalização do WooCommerce usando o Elementor"
 
-#: includes/LknWCGatewayCieloCredit.php:778
-#: includes/LknWCGatewayCieloDebit.php:1350
+#: includes/LknWCGatewayCieloCredit.php:784
+#: includes/LknWCGatewayCieloDebit.php:1356
 msgid ""
 "Enable only if you use Elementor checkout. This setting is crucial for "
 "plugin functionality in this context."
@@ -3092,14 +3099,14 @@ msgstr ""
 "Habilite apenas se você usar a finalização do Elementor. Esta configuração é "
 "crucial para o funcionamento do plugin neste contexto."
 
-#: includes/LknWCGatewayCieloCredit.php:779
-#: includes/LknWCGatewayCieloDebit.php:1351
+#: includes/LknWCGatewayCieloCredit.php:785
+#: includes/LknWCGatewayCieloDebit.php:1357
 msgid "Compatibility with Elementor’s custom checkout layout."
 msgstr ""
 "Compatibilidade com o layout de finalização personalizado do Elementor."
 
-#: includes/LknWCGatewayCieloCredit.php:782
-#: includes/LknWCGatewayCieloDebit.php:1354
+#: includes/LknWCGatewayCieloCredit.php:788
+#: includes/LknWCGatewayCieloDebit.php:1360
 msgid ""
 "Activate this only when your checkout is built with Elementor to avoid "
 "layout or JS issues."
@@ -3107,11 +3114,11 @@ msgstr ""
 "Ative isto apenas quando sua finalização for criada com o Elementor para "
 "evitar problemas de layout ou JS."
 
-#: includes/LknWCGatewayCieloCredit.php:788
+#: includes/LknWCGatewayCieloCredit.php:794
 msgid "Zero Auth Validation"
 msgstr "Validação Zero Auth"
 
-#: includes/LknWCGatewayCieloCredit.php:790
+#: includes/LknWCGatewayCieloCredit.php:796
 msgid ""
 "Enables Zero Auth validation (Requires enabling the Zero Auth feature on "
 "Cielo)."
@@ -3119,11 +3126,11 @@ msgstr ""
 "Habilita a validação Zero Auth (Requer habilitar o recurso Zero Auth na "
 "Cielo)."
 
-#: includes/LknWCGatewayCieloCredit.php:791
+#: includes/LknWCGatewayCieloCredit.php:797
 msgid "Zero Auth allows validation of a card without charging the user."
 msgstr "O Zero Auth permite validar um cartão sem cobrar o usuário."
 
-#: includes/LknWCGatewayCieloCredit.php:794
+#: includes/LknWCGatewayCieloCredit.php:800
 msgid ""
 "Use this if your business process needs to verify card validity before an "
 "actual charge."
@@ -3131,19 +3138,19 @@ msgstr ""
 "Use isto se o seu processo de negócio precisar verificar a validade do "
 "cartão antes de uma cobrança real."
 
-#: includes/LknWCGatewayCieloCredit.php:801
+#: includes/LknWCGatewayCieloCredit.php:807
 msgid "Retry payments on subscriptions"
 msgstr "Repetir pagamentos em assinaturas"
 
-#: includes/LknWCGatewayCieloCredit.php:805
+#: includes/LknWCGatewayCieloCredit.php:811
 msgid "Enables retry for subscription payments in case of"
 msgstr "Habilita a repetição para pagamentos de assinaturas em caso de"
 
-#: includes/LknWCGatewayCieloCredit.php:807
+#: includes/LknWCGatewayCieloCredit.php:813
 msgid "reversible errors of type."
 msgstr "erros reversíveis do tipo."
 
-#: includes/LknWCGatewayCieloCredit.php:809
+#: includes/LknWCGatewayCieloCredit.php:815
 msgid ""
 "Automatically attempts to charge again when Cielo returns a reversible error "
 "on subscriptions."
@@ -3151,7 +3158,7 @@ msgstr ""
 "Tenta cobrar novamente automaticamente quando a Cielo retorna um erro "
 "reversível em assinaturas."
 
-#: includes/LknWCGatewayCieloCredit.php:812
+#: includes/LknWCGatewayCieloCredit.php:818
 msgid ""
 "Useful to reduce failed subscription payments due to temporary issues like "
 "insufficient funds or communication problems."
@@ -3159,11 +3166,11 @@ msgstr ""
 "Útil para reduzir falhas em pagamentos de assinaturas devido a problemas "
 "temporários como saldo insuficiente ou problemas de comunicação."
 
-#: includes/LknWCGatewayCieloCredit.php:818
+#: includes/LknWCGatewayCieloCredit.php:824
 msgid "Retry interval"
 msgstr "Intervalo de repetição"
 
-#: includes/LknWCGatewayCieloCredit.php:820
+#: includes/LknWCGatewayCieloCredit.php:826
 msgid ""
 "Set the time in hours until the second payment attempt. If it fails again, a "
 "third attempt will not be made."
@@ -3171,7 +3178,7 @@ msgstr ""
 "Defina o tempo em horas até a segunda tentativa de pagamento. Se falhar "
 "novamente, uma terceira tentativa não será feita."
 
-#: includes/LknWCGatewayCieloCredit.php:821
+#: includes/LknWCGatewayCieloCredit.php:827
 msgid ""
 "Defines the waiting time between the first and second attempt when a "
 "reversible error occurs during subscription renewal."
@@ -3179,7 +3186,7 @@ msgstr ""
 "Define o tempo de espera entre a primeira e a segunda tentativa quando "
 "ocorre um erro reversível durante a renovação da assinatura."
 
-#: includes/LknWCGatewayCieloCredit.php:827
+#: includes/LknWCGatewayCieloCredit.php:833
 msgid ""
 "Enter the number of hours to wait before retrying a failed payment due to "
 "reversible error."
@@ -3187,168 +3194,168 @@ msgstr ""
 "Informe o número de horas a esperar antes de repetir um pagamento com falha "
 "devido a erro reversível."
 
-#: includes/LknWCGatewayCieloCredit.php:1020
-#: includes/LknWCGatewayCieloCredit.php:1056
-#: includes/LknWCGatewayCieloCredit.php:1057
-#: includes/LknWCGatewayCieloDebit.php:2099
-#: includes/LknWCGatewayCieloDebit.php:2353
-#: includes/LknWCGatewayCieloDebit.php:2354
+#: includes/LknWCGatewayCieloCredit.php:1026
+#: includes/LknWCGatewayCieloCredit.php:1062
+#: includes/LknWCGatewayCieloCredit.php:1063
+#: includes/LknWCGatewayCieloDebit.php:2105
+#: includes/LknWCGatewayCieloDebit.php:2359
+#: includes/LknWCGatewayCieloDebit.php:2360
 #: includes/LknWCGatewayCieloGooglePay.php:440
 #: includes/LknWCGatewayCieloGooglePay.php:441
 msgid "Nonce verification failed, try reloading the page"
 msgstr "Falha na verificação de nonce, tente recarregar a página"
 
-#: includes/LknWCGatewayCieloCredit.php:1108
-#: includes/LknWCGatewayCieloCredit.php:1774
-#: includes/LknWCGatewayCieloDebit.php:2462
-#: includes/LknWCGatewayCieloDebit.php:3125
+#: includes/LknWCGatewayCieloCredit.php:1114
+#: includes/LknWCGatewayCieloCredit.php:1780
+#: includes/LknWCGatewayCieloDebit.php:2468
+#: includes/LknWCGatewayCieloDebit.php:3131
 msgid "Card Holder Name is required!"
 msgstr "O nome do titular do cartão é obrigatório!"
 
-#: includes/LknWCGatewayCieloCredit.php:1124
-#: includes/LknWCGatewayCieloCredit.php:1747
-#: includes/LknWCGatewayCieloDebit.php:2478
-#: includes/LknWCGatewayCieloDebit.php:3269
+#: includes/LknWCGatewayCieloCredit.php:1130
+#: includes/LknWCGatewayCieloCredit.php:1753
+#: includes/LknWCGatewayCieloDebit.php:2484
+#: includes/LknWCGatewayCieloDebit.php:3275
 msgid "Cards starting with 0 are not accepted"
 msgstr "Cartões que começam com 0 não são aceitos"
 
-#: includes/LknWCGatewayCieloCredit.php:1138
-#: includes/LknWCGatewayCieloCredit.php:1761
+#: includes/LknWCGatewayCieloCredit.php:1144
+#: includes/LknWCGatewayCieloCredit.php:1767
 msgid "Credit Card number is invalid!"
 msgstr "Número de cartão de crédito inválido!"
 
-#: includes/LknWCGatewayCieloCredit.php:1152
-#: includes/LknWCGatewayCieloCredit.php:1806
-#: includes/LknWCGatewayCieloCredit.php:1818
-#: includes/LknWCGatewayCieloCredit.php:1827
-#: includes/LknWCGatewayCieloCredit.php:1836
-#: includes/LknWCGatewayCieloCredit.php:1857
-#: includes/LknWCGatewayCieloDebit.php:2506
-#: includes/LknWCGatewayCieloDebit.php:3321
+#: includes/LknWCGatewayCieloCredit.php:1158
+#: includes/LknWCGatewayCieloCredit.php:1812
+#: includes/LknWCGatewayCieloCredit.php:1824
+#: includes/LknWCGatewayCieloCredit.php:1833
+#: includes/LknWCGatewayCieloCredit.php:1842
+#: includes/LknWCGatewayCieloCredit.php:1863
+#: includes/LknWCGatewayCieloDebit.php:2512
+#: includes/LknWCGatewayCieloDebit.php:3327
 msgid "Expiration date is invalid!"
 msgstr "Data de expiração é inválida!"
 
-#: includes/LknWCGatewayCieloCredit.php:1166
-#: includes/LknWCGatewayCieloCredit.php:1885
-#: includes/LknWCGatewayCieloDebit.php:2520
-#: includes/LknWCGatewayCieloDebit.php:3345
+#: includes/LknWCGatewayCieloCredit.php:1172
+#: includes/LknWCGatewayCieloCredit.php:1891
+#: includes/LknWCGatewayCieloDebit.php:2526
+#: includes/LknWCGatewayCieloDebit.php:3351
 msgid "CVV is invalid!"
 msgstr "CVV inválido!"
 
-#: includes/LknWCGatewayCieloCredit.php:1180
-#: includes/LknWCGatewayCieloCredit.php:1194
-#: includes/LknWCGatewayCieloDebit.php:2534
-#: includes/LknWCGatewayCieloDebit.php:2548
+#: includes/LknWCGatewayCieloCredit.php:1186
+#: includes/LknWCGatewayCieloCredit.php:1200
+#: includes/LknWCGatewayCieloDebit.php:2540
+#: includes/LknWCGatewayCieloDebit.php:2554
 msgid "Invalid Cielo API 3.0 credentials."
 msgstr "Credenciais da Cielo API 3.0 inválidas."
 
-#: includes/LknWCGatewayCieloCredit.php:1283
-#: includes/LknWCGatewayCieloDebit.php:2951
+#: includes/LknWCGatewayCieloCredit.php:1289
+#: includes/LknWCGatewayCieloDebit.php:2957
 #: includes/LknWCGatewayCieloGooglePay.php:534
 msgid "Order payment failed. Please review the gateway settings."
 msgstr ""
 "Pagamento do pedido falhou. Por favor verifique as configurações do método "
 "de pagamento."
 
-#: includes/LknWCGatewayCieloCredit.php:1324
-#: includes/LknWCGatewayCieloDebit.php:3045
+#: includes/LknWCGatewayCieloCredit.php:1330
+#: includes/LknWCGatewayCieloDebit.php:3051
 #: includes/LknWCGatewayCieloGooglePay.php:600
 msgid "Payment completed successfully. Payment id:"
 msgstr "Pagamento de pedido realizado com sucesso. Id de pagamento:"
 
-#: includes/LknWCGatewayCieloCredit.php:1340
-#: includes/LknWCGatewayCieloDebit.php:2610
+#: includes/LknWCGatewayCieloCredit.php:1346
+#: includes/LknWCGatewayCieloDebit.php:2616
 msgid "Installments quantity"
 msgstr "Quantidade de parcelas"
 
-#: includes/LknWCGatewayCieloCredit.php:1435
-#: includes/LknWCGatewayCieloDebit.php:3082
+#: includes/LknWCGatewayCieloCredit.php:1441
+#: includes/LknWCGatewayCieloDebit.php:3088
 #: includes/LknWCGatewayCieloGooglePay.php:631
 msgid "Please contact Cielo for further assistance."
 msgstr "Por favor, entre em contato com a Cielo para mais assistência."
 
-#: includes/LknWCGatewayCieloCredit.php:1445
-#: includes/LknWCGatewayCieloCredit.php:1465
-#: includes/LknWCGatewayCieloDebit.php:3092
-#: includes/LknWCGatewayCieloDebit.php:3109
+#: includes/LknWCGatewayCieloCredit.php:1451
+#: includes/LknWCGatewayCieloCredit.php:1471
+#: includes/LknWCGatewayCieloDebit.php:3098
+#: includes/LknWCGatewayCieloDebit.php:3115
 msgid "Order payment failed. Make sure your credit card is valid."
 msgstr ""
 "Pagamento de pedido falhou. Certifique-se que seu cartão de crédito é válido."
 
-#: includes/LknWCGatewayCieloCredit.php:1631
-#: includes/LknWCGatewayCieloDebit.php:3151
+#: includes/LknWCGatewayCieloCredit.php:1637
+#: includes/LknWCGatewayCieloDebit.php:3157
 #: includes/LknWCGatewayCieloGooglePay.php:681
 msgid "You do not have permission to process refunds."
 msgstr "Você não tem permissão para processar reembolsos."
 
-#: includes/LknWCGatewayCieloCredit.php:1655
-#: includes/LknWCGatewayCieloDebit.php:3176
+#: includes/LknWCGatewayCieloCredit.php:1661
+#: includes/LknWCGatewayCieloDebit.php:3182
 msgid "Failed to query transaction status"
 msgstr "Falha ao consultar o status da transação"
 
-#: includes/LknWCGatewayCieloCredit.php:1656
-#: includes/LknWCGatewayCieloDebit.php:3177
+#: includes/LknWCGatewayCieloCredit.php:1662
+#: includes/LknWCGatewayCieloDebit.php:3183
 msgid "Failed to query transaction status. Please try again."
 msgstr "Falha ao consultar o status da transação. Tente novamente."
 
-#: includes/LknWCGatewayCieloCredit.php:1674
-#: includes/LknWCGatewayCieloCredit.php:1675
-#: includes/LknWCGatewayCieloDebit.php:3196
-#: includes/LknWCGatewayCieloDebit.php:3197
+#: includes/LknWCGatewayCieloCredit.php:1680
+#: includes/LknWCGatewayCieloCredit.php:1681
+#: includes/LknWCGatewayCieloDebit.php:3202
+#: includes/LknWCGatewayCieloDebit.php:3203
 msgid "Partial refund not allowed for non-captured transactions"
 msgstr "Reembolso parcial não permitido para transações não capturadas"
 
-#: includes/LknWCGatewayCieloCredit.php:1688
-#: includes/LknWCGatewayCieloDebit.php:3210
+#: includes/LknWCGatewayCieloCredit.php:1694
+#: includes/LknWCGatewayCieloDebit.php:3216
 #: includes/LknWCGatewayCieloGooglePay.php:701
 msgid "Order refund blocked: insufficient permissions"
 msgstr "Reembolso do pedido bloqueado: permissões insuficientes"
 
-#: includes/LknWCGatewayCieloCredit.php:1703
-#: includes/LknWCGatewayCieloCredit.php:1718
-#: includes/LknWCGatewayCieloDebit.php:3225
-#: includes/LknWCGatewayCieloDebit.php:3240
+#: includes/LknWCGatewayCieloCredit.php:1709
+#: includes/LknWCGatewayCieloCredit.php:1724
+#: includes/LknWCGatewayCieloDebit.php:3231
+#: includes/LknWCGatewayCieloDebit.php:3246
 #: includes/LknWCGatewayCieloGooglePay.php:716
 #: includes/LknWCGatewayCieloGooglePay.php:731
 msgid "Order refund failed, payment id:"
 msgstr "Falha no reembolso do pedido, id do pagamento:"
 
-#: includes/LknWCGatewayCieloCredit.php:1705
-#: includes/LknWCGatewayCieloDebit.php:3227
+#: includes/LknWCGatewayCieloCredit.php:1711
+#: includes/LknWCGatewayCieloDebit.php:3233
 msgid "Refund failed. Please try again later."
 msgstr "Falha no reembolso. Tente novamente mais tarde."
 
-#: includes/LknWCGatewayCieloCredit.php:1710
-#: includes/LknWCGatewayCieloDebit.php:3232
+#: includes/LknWCGatewayCieloCredit.php:1716
+#: includes/LknWCGatewayCieloDebit.php:3238
 #: includes/LknWCGatewayCieloGooglePay.php:723
 msgid "Order refunded, payment id:"
 msgstr "Pedido reembolsado, id do pagamento:"
 
-#: includes/LknWCGatewayCieloCredit.php:1720
-#: includes/LknWCGatewayCieloDebit.php:3242
+#: includes/LknWCGatewayCieloCredit.php:1726
+#: includes/LknWCGatewayCieloDebit.php:3248
 msgid "Refund processing failed. Please check the transaction status."
 msgstr "Falha no processamento do reembolso. Verifique o status da transação."
 
-#: includes/LknWCGatewayCieloCredit.php:1735
+#: includes/LknWCGatewayCieloCredit.php:1741
 msgid "Credit Card number is required!"
 msgstr "Número de cartão de crédito é obrigatório!"
 
-#: includes/LknWCGatewayCieloCredit.php:1795
-#: includes/LknWCGatewayCieloDebit.php:3300
+#: includes/LknWCGatewayCieloCredit.php:1801
+#: includes/LknWCGatewayCieloDebit.php:3306
 msgid "Expiration date is required!"
 msgstr "Data de expiração é obrigatória!"
 
-#: includes/LknWCGatewayCieloCredit.php:1848
+#: includes/LknWCGatewayCieloCredit.php:1854
 msgid "Credit card is expired!"
 msgstr "Cartão de crédito está vencido!"
 
-#: includes/LknWCGatewayCieloCredit.php:1876
-#: includes/LknWCGatewayCieloDebit.php:3338
+#: includes/LknWCGatewayCieloCredit.php:1882
+#: includes/LknWCGatewayCieloDebit.php:3344
 msgid "CVV is required!"
 msgstr "CVV é obrigatório!"
 
-#: includes/LknWCGatewayCieloCredit.php:2034
-#: includes/LknWCGatewayCieloDebit.php:3513
+#: includes/LknWCGatewayCieloCredit.php:2040
+#: includes/LknWCGatewayCieloDebit.php:3519
 msgid ""
 "Please enter a valid amount to capture. The value cannot be below 0 or above "
 "the total order amount."
@@ -3356,18 +3363,18 @@ msgstr ""
 "Informe um valor válido para captura. O valor não pode ser menor que 0 nem "
 "maior que o valor total do pedido."
 
-#: includes/LknWCGatewayCieloCredit.php:2035
-#: includes/LknWCGatewayCieloDebit.php:3514
+#: includes/LknWCGatewayCieloCredit.php:2041
+#: includes/LknWCGatewayCieloDebit.php:3520
 msgid "Confirm capture of"
 msgstr "Confirmar captura de"
 
-#: includes/LknWCGatewayCieloCredit.php:2036
-#: includes/LknWCGatewayCieloDebit.php:3515
+#: includes/LknWCGatewayCieloCredit.php:2042
+#: includes/LknWCGatewayCieloDebit.php:3521
 msgid "A refund will be processed of"
 msgstr "Um reembolso será processado no valor de"
 
-#: includes/LknWCGatewayCieloCredit.php:2037
-#: includes/LknWCGatewayCieloDebit.php:3516
+#: includes/LknWCGatewayCieloCredit.php:2043
+#: includes/LknWCGatewayCieloDebit.php:3522
 #: resources/js/debitCard/lkn-dc-script-prd.js:43
 #: resources/js/debitCard/lkn-dc-script-sdb.js:44
 #: resources/js/frontend/lkn-dc-script-prd.js:36
@@ -3377,20 +3384,20 @@ msgstr "Um reembolso será processado no valor de"
 msgid "Processing..."
 msgstr "Processando..."
 
-#: includes/LknWCGatewayCieloCredit.php:2038
-#: includes/LknWCGatewayCieloDebit.php:3517
+#: includes/LknWCGatewayCieloCredit.php:2044
+#: includes/LknWCGatewayCieloDebit.php:3523
 #: resources/js/analytics/lknCieloAnalyticsCompiled.js:2
 msgid "Error:"
 msgstr "Erro:"
 
-#: includes/LknWCGatewayCieloCredit.php:2039
-#: includes/LknWCGatewayCieloDebit.php:3518
+#: includes/LknWCGatewayCieloCredit.php:2045
+#: includes/LknWCGatewayCieloDebit.php:3524
 msgid "Error processing capture."
 msgstr "Erro ao processar a captura."
 
 #. translators: %s is the maximum amount that can be captured
-#: includes/LknWCGatewayCieloCredit.php:2042
-#: includes/LknWCGatewayCieloDebit.php:3521
+#: includes/LknWCGatewayCieloCredit.php:2048
+#: includes/LknWCGatewayCieloDebit.php:3527
 #, php-format
 msgid ""
 "Warning: The capture amount cannot exceed %s. Lower amounts generate "
@@ -3401,61 +3408,61 @@ msgstr ""
 "reembolso automático da diferença. Uma vez processada, a captura não pode "
 "ser alterada ou repetida para este pedido."
 
-#: includes/LknWCGatewayCieloCredit.php:2048
-#: includes/LknWCGatewayCieloDebit.php:3527
+#: includes/LknWCGatewayCieloCredit.php:2054
+#: includes/LknWCGatewayCieloDebit.php:3533
 msgid "Amount to capture:"
 msgstr "Valor para capturar:"
 
-#: includes/LknWCGatewayCieloCredit.php:2070
-#: includes/LknWCGatewayCieloDebit.php:3551
+#: includes/LknWCGatewayCieloCredit.php:2076
+#: includes/LknWCGatewayCieloDebit.php:3557
 msgid "Pro version is not active"
 msgstr "A versão PRO não está ativa"
 
-#: includes/LknWCGatewayCieloCredit.php:2075
-#: includes/LknWCGatewayCieloDebit.php:3556
+#: includes/LknWCGatewayCieloCredit.php:2081
+#: includes/LknWCGatewayCieloDebit.php:3562
 msgid "Security verification failed"
 msgstr "Falha na verificação de segurança"
 
-#: includes/LknWCGatewayCieloCredit.php:2088
-#: includes/LknWCGatewayCieloDebit.php:3569
+#: includes/LknWCGatewayCieloCredit.php:2094
+#: includes/LknWCGatewayCieloDebit.php:3575
 msgid "Required data not provided"
 msgstr "Dados obrigatórios não fornecidos"
 
-#: includes/LknWCGatewayCieloCredit.php:2098
-#: includes/LknWCGatewayCieloDebit.php:3579
+#: includes/LknWCGatewayCieloCredit.php:2104
+#: includes/LknWCGatewayCieloDebit.php:3585
 msgid "Incorrect payment gateway"
 msgstr "Gateway de pagamento incorreto"
 
-#: includes/LknWCGatewayCieloCredit.php:2104
-#: includes/LknWCGatewayCieloDebit.php:3585
+#: includes/LknWCGatewayCieloCredit.php:2110
+#: includes/LknWCGatewayCieloDebit.php:3591
 msgid "Partial capture is only available for orders with manual capture"
 msgstr ""
 "A captura parcial está disponível apenas para pedidos com captura manual"
 
-#: includes/LknWCGatewayCieloCredit.php:2110
-#: includes/LknWCGatewayCieloCredit.php:2118
-#: includes/LknWCGatewayCieloDebit.php:3591
-#: includes/LknWCGatewayCieloDebit.php:3599
+#: includes/LknWCGatewayCieloCredit.php:2116
+#: includes/LknWCGatewayCieloCredit.php:2124
+#: includes/LknWCGatewayCieloDebit.php:3597
+#: includes/LknWCGatewayCieloDebit.php:3605
 msgid "Partial capture has already been performed for this order"
 msgstr "A captura parcial já foi realizada para este pedido"
 
 #. translators: %1$s is the captured amount, %2$s is the total order amount
-#: includes/LknWCGatewayCieloCredit.php:2145
-#: includes/LknWCGatewayCieloDebit.php:3626
+#: includes/LknWCGatewayCieloCredit.php:2151
+#: includes/LknWCGatewayCieloDebit.php:3632
 #, php-format
 msgid "Automatic refund due to partial capture. Captured: %1$s of %2$s"
 msgstr "Reembolso automático devido à captura parcial. Capturado: %1$s de %2$s"
 
 #. translators: %s is the refund error message
-#: includes/LknWCGatewayCieloCredit.php:2157
-#: includes/LknWCGatewayCieloDebit.php:3638
+#: includes/LknWCGatewayCieloCredit.php:2163
+#: includes/LknWCGatewayCieloDebit.php:3644
 #, php-format
 msgid "Capture completed but failed to create refund: %s"
 msgstr "Captura concluída, mas falha ao criar reembolso: %s"
 
 #. translators: %1$s is the gateway ID, %2$s is the captured amount, %3$s is the refunded amount
-#: includes/LknWCGatewayCieloCredit.php:2173
-#: includes/LknWCGatewayCieloDebit.php:3654
+#: includes/LknWCGatewayCieloCredit.php:2179
+#: includes/LknWCGatewayCieloDebit.php:3660
 #, php-format
 msgid ""
 "[%1$s] Partial capture completed. Captured amount: %2$s. Refunded amount: "
@@ -3465,40 +3472,40 @@ msgstr ""
 "%3$s"
 
 #. translators: %s is the captured amount
-#: includes/LknWCGatewayCieloCredit.php:2184
-#: includes/LknWCGatewayCieloDebit.php:3665
+#: includes/LknWCGatewayCieloCredit.php:2190
+#: includes/LknWCGatewayCieloDebit.php:3671
 #, php-format
 msgid "Partial capture of %s completed successfully!"
 msgstr "Captura parcial de %s concluída com sucesso!"
 
 #. translators: %s is the refunded amount
-#: includes/LknWCGatewayCieloCredit.php:2191
-#: includes/LknWCGatewayCieloDebit.php:3672
+#: includes/LknWCGatewayCieloCredit.php:2197
+#: includes/LknWCGatewayCieloDebit.php:3678
 #, php-format
 msgid "Refund of %s processed."
 msgstr "Reembolso de %s processado."
 
 #. translators: %s is the error message
-#: includes/LknWCGatewayCieloCredit.php:2238
-#: includes/LknWCGatewayCieloDebit.php:3719
+#: includes/LknWCGatewayCieloCredit.php:2244
+#: includes/LknWCGatewayCieloDebit.php:3725
 #, php-format
 msgid "Error in partial capture: %s"
 msgstr "Erro na captura parcial: %s"
 
-#: includes/LknWCGatewayCieloCredit.php:2334
-#: includes/LknWCGatewayCieloDebit.php:3815
+#: includes/LknWCGatewayCieloCredit.php:2340
+#: includes/LknWCGatewayCieloDebit.php:3821
 msgid "Partial capture completed successfully. Captured amount:"
 msgstr "Captura parcial concluída com sucesso. Valor capturado:"
 
-#: includes/LknWCGatewayCieloCredit.php:2353
-#: includes/LknWCGatewayCieloCredit.php:2357
-#: includes/LknWCGatewayCieloDebit.php:3833
-#: includes/LknWCGatewayCieloDebit.php:3837
+#: includes/LknWCGatewayCieloCredit.php:2359
+#: includes/LknWCGatewayCieloCredit.php:2363
+#: includes/LknWCGatewayCieloDebit.php:3839
+#: includes/LknWCGatewayCieloDebit.php:3843
 msgid "Unknown error in partial capture"
 msgstr "Erro desconhecido na captura parcial"
 
-#: includes/LknWCGatewayCieloCredit.php:2363
-#: includes/LknWCGatewayCieloDebit.php:3843
+#: includes/LknWCGatewayCieloCredit.php:2369
+#: includes/LknWCGatewayCieloDebit.php:3849
 msgid "Partial capture failed"
 msgstr "Falha na captura parcial"
 
@@ -3926,17 +3933,17 @@ msgstr ""
 "Tipos de cartão permitidos na finalização, com base na consulta de BIN."
 
 #: includes/LknWCGatewayCieloDebit.php:618
-#: includes/LknWCGatewayCieloDebit.php:2298
+#: includes/LknWCGatewayCieloDebit.php:2304
 msgid "Credit"
 msgstr "Crédito"
 
 #: includes/LknWCGatewayCieloDebit.php:619
-#: includes/LknWCGatewayCieloDebit.php:2299
+#: includes/LknWCGatewayCieloDebit.php:2305
 msgid "Debit"
 msgstr "Débito"
 
 #: includes/LknWCGatewayCieloDebit.php:620
-#: includes/LknWCGatewayCieloDebit.php:2300
+#: includes/LknWCGatewayCieloDebit.php:2306
 msgid "Multiple (credit and debit)"
 msgstr "Múltiplo (crédito e débito)"
 
@@ -3960,12 +3967,12 @@ msgstr ""
 "Cartões nacionais (Brasil) ou estrangeiros, com base na consulta de BIN."
 
 #: includes/LknWCGatewayCieloDebit.php:639
-#: includes/LknWCGatewayCieloDebit.php:2303
+#: includes/LknWCGatewayCieloDebit.php:2309
 msgid "National"
 msgstr "Nacional"
 
 #: includes/LknWCGatewayCieloDebit.php:640
-#: includes/LknWCGatewayCieloDebit.php:2304
+#: includes/LknWCGatewayCieloDebit.php:2310
 msgid "Foreign"
 msgstr "Estrangeiro"
 
@@ -3988,12 +3995,12 @@ msgid "Allow or block corporate cards, based on the BIN lookup."
 msgstr "Permita ou bloqueie cartões corporativos, com base na consulta de BIN."
 
 #: includes/LknWCGatewayCieloDebit.php:659
-#: includes/LknWCGatewayCieloDebit.php:2307
+#: includes/LknWCGatewayCieloDebit.php:2313
 msgid "Non-corporate"
 msgstr "Não corporativo"
 
 #: includes/LknWCGatewayCieloDebit.php:660
-#: includes/LknWCGatewayCieloDebit.php:2308
+#: includes/LknWCGatewayCieloDebit.php:2314
 msgid "Corporate"
 msgstr "Corporativo"
 
@@ -4016,12 +4023,12 @@ msgid "Allow or block prepaid cards, based on the BIN lookup."
 msgstr "Permitir ou bloquear cartões pré-pagos, com base na consulta de BIN."
 
 #: includes/LknWCGatewayCieloDebit.php:679
-#: includes/LknWCGatewayCieloDebit.php:2311
+#: includes/LknWCGatewayCieloDebit.php:2317
 msgid "Non-prepaid"
 msgstr "Não pré-pago"
 
 #: includes/LknWCGatewayCieloDebit.php:680
-#: includes/LknWCGatewayCieloDebit.php:2312
+#: includes/LknWCGatewayCieloDebit.php:2318
 msgid "Prepaid"
 msgstr "Pré-pago"
 
@@ -4031,16 +4038,16 @@ msgstr ""
 "Tratamento de cartão pré-pago na finalização. Deixe vazio para permitir "
 "todos."
 
-#: includes/LknWCGatewayCieloDebit.php:877
+#: includes/LknWCGatewayCieloDebit.php:876
 msgid "Fields"
 msgstr "Campos"
 
-#: includes/LknWCGatewayCieloDebit.php:886
+#: includes/LknWCGatewayCieloDebit.php:885
 #: includes/LknWCGatewayCieloGooglePay.php:276
 msgid "Checkout"
 msgstr "Finalizar"
 
-#: includes/LknWCGatewayCieloDebit.php:890
+#: includes/LknWCGatewayCieloDebit.php:889
 msgid ""
 "Choose which checkout is previewed below so you can edit its labels/"
 "placeholders."
@@ -4048,7 +4055,7 @@ msgstr ""
 "Escolha qual finalização é pré-visualizada abaixo para que você possa editar "
 "seus rótulos/placeholders."
 
-#: includes/LknWCGatewayCieloDebit.php:891
+#: includes/LknWCGatewayCieloDebit.php:890
 msgid ""
 "Detected automatically from the WordPress checkout page. Block (Gutenberg) "
 "uses floating labels; the classic shortcode shows the label above the input, "
@@ -4058,23 +4065,23 @@ msgstr ""
 "Bloco (Gutenberg) usa rótulos flutuantes; o shortcode clássico mostra o "
 "rótulo acima do campo, o que permite definir um placeholder."
 
-#: includes/LknWCGatewayCieloDebit.php:893
+#: includes/LknWCGatewayCieloDebit.php:892
 msgid "Block (Gutenberg)"
 msgstr "Bloco (Gutenberg)"
 
-#: includes/LknWCGatewayCieloDebit.php:894
+#: includes/LknWCGatewayCieloDebit.php:893
 msgid "Shortcode/Classic"
 msgstr "Shortcode/Clássico"
 
-#: includes/LknWCGatewayCieloDebit.php:899
+#: includes/LknWCGatewayCieloDebit.php:898
 msgid "Select which checkout the preview uses."
 msgstr "Selecione qual finalização a pré-visualização usa."
 
-#: includes/LknWCGatewayCieloDebit.php:909
+#: includes/LknWCGatewayCieloDebit.php:908
 msgid "Preview"
 msgstr "Pré-visualização"
 
-#: includes/LknWCGatewayCieloDebit.php:911
+#: includes/LknWCGatewayCieloDebit.php:910
 msgid ""
 "Below is the result: the checkout form rendered with the selected checkout "
 "and template."
@@ -4082,7 +4089,7 @@ msgstr ""
 "Abaixo está o resultado: o formulário de finalização renderizado com a "
 "finalização e o modelo selecionados."
 
-#: includes/LknWCGatewayCieloDebit.php:912
+#: includes/LknWCGatewayCieloDebit.php:911
 msgid ""
 "Click the pencil next to a label or placeholder to edit it, then use \"Save "
 "changes\" to apply."
@@ -4090,7 +4097,7 @@ msgstr ""
 "Clique no lápis ao lado de um rótulo ou placeholder para editá-lo, depois "
 "use \"Salvar alterações\" para aplicar."
 
-#: includes/LknWCGatewayCieloDebit.php:1261
+#: includes/LknWCGatewayCieloDebit.php:1267
 msgid ""
 "Select between Standard, Modern and Compact versions for the checkout "
 "layout. Modern and Compact are PRO features."
@@ -4098,19 +4105,19 @@ msgstr ""
 "Selecione entre as versões Padrão, Moderna e Compacta para o layout de "
 "finalização da compra. Moderna e Compacta são recursos PRO."
 
-#: includes/LknWCGatewayCieloDebit.php:1264
+#: includes/LknWCGatewayCieloDebit.php:1270
 msgid "Modern Version (PRO)"
 msgstr "Versão moderna (PRO)"
 
-#: includes/LknWCGatewayCieloDebit.php:1265
+#: includes/LknWCGatewayCieloDebit.php:1271
 msgid "Compact Version (PRO)"
 msgstr "Versão compacta (PRO)"
 
-#: includes/LknWCGatewayCieloDebit.php:1360
+#: includes/LknWCGatewayCieloDebit.php:1366
 msgid "Save Card Option"
 msgstr "Opção de Salvar Cartão"
 
-#: includes/LknWCGatewayCieloDebit.php:1362
+#: includes/LknWCGatewayCieloDebit.php:1368
 msgid ""
 "Allows you to configure if the customer card will be saved automatically, "
 "optionally, or disabled."
@@ -4118,7 +4125,7 @@ msgstr ""
 "Permite configurar se o cartão do cliente será salvo automaticamente, "
 "opcionalmente ou desabilitado."
 
-#: includes/LknWCGatewayCieloDebit.php:1363
+#: includes/LknWCGatewayCieloDebit.php:1369
 msgid ""
 "Choose if the customer can opt to save the card, if it will be required, or "
 "if the feature will be disabled."
@@ -4126,21 +4133,21 @@ msgstr ""
 "Escolha se o cliente pode optar por salvar o cartão, se ele será "
 "obrigatório, ou se o recurso será desabilitado."
 
-#: includes/LknWCGatewayCieloDebit.php:1365
+#: includes/LknWCGatewayCieloDebit.php:1371
 msgid "Optional (customer can choose to save the card at checkout)"
 msgstr "Opcional (o cliente pode escolher salvar o cartão na finalização)"
 
-#: includes/LknWCGatewayCieloDebit.php:1366
+#: includes/LknWCGatewayCieloDebit.php:1372
 msgid ""
 "Required (always save the card automatically, no option for the customer)"
 msgstr ""
 "Obrigatório (sempre salva o cartão automaticamente, sem opção para o cliente)"
 
-#: includes/LknWCGatewayCieloDebit.php:1367
+#: includes/LknWCGatewayCieloDebit.php:1373
 msgid "Disabled (do not save the card, default)"
 msgstr "Desabilitado (não salvar o cartão, padrão)"
 
-#: includes/LknWCGatewayCieloDebit.php:1371
+#: includes/LknWCGatewayCieloDebit.php:1377
 msgid ""
 "Allows you to define if the card will be saved automatically, optionally, or "
 "disabled."
@@ -4148,20 +4155,20 @@ msgstr ""
 "Permite definir se o cartão será salvo automaticamente, opcionalmente ou "
 "desabilitado."
 
-#: includes/LknWCGatewayCieloDebit.php:1433
+#: includes/LknWCGatewayCieloDebit.php:1439
 #: includes/LknWCGatewayCieloEndpoint.php:320
 msgid "Auth token generation failed."
 msgstr "Geração de token de autenticação falhou."
 
-#: includes/LknWCGatewayCieloDebit.php:2157
+#: includes/LknWCGatewayCieloDebit.php:2163
 msgid "Invalid card type."
 msgstr "Tipo de cartão inválido."
 
-#: includes/LknWCGatewayCieloDebit.php:2161
+#: includes/LknWCGatewayCieloDebit.php:2167
 msgid "The selected card type is not accepted by this gateway."
 msgstr "O tipo de cartão selecionado não é aceito por este gateway."
 
-#: includes/LknWCGatewayCieloDebit.php:2214
+#: includes/LknWCGatewayCieloDebit.php:2220
 #: includes/LknWCGatewayCieloEndpoint.php:371
 #: resources/js/frontend/lkn-dc-script-prd.js:187
 #: resources/js/frontend/lkn-dc-script-sdb.js:185
@@ -4173,7 +4180,7 @@ msgstr ""
 "outro cartão."
 
 #. translators: %1$s: detected card brand; %2$s: comma-separated list of allowed brands
-#: includes/LknWCGatewayCieloDebit.php:2223
+#: includes/LknWCGatewayCieloDebit.php:2229
 #, php-format
 msgid ""
 "The card brand \"%1$s\" is not accepted by this store. Accepted brands: %2$s."
@@ -4182,7 +4189,7 @@ msgstr ""
 "%2$s."
 
 #. translators: %1$s: detected card type; %2$s: comma-separated list of allowed card types
-#: includes/LknWCGatewayCieloDebit.php:2233
+#: includes/LknWCGatewayCieloDebit.php:2239
 #, php-format
 msgid ""
 "The card type \"%1$s\" is not accepted by this store. Accepted types: %2$s."
@@ -4190,7 +4197,7 @@ msgstr ""
 "O tipo de cartão \"%1$s\" não é aceito por esta loja. Tipos aceitos: %2$s."
 
 #. translators: %1$s: detected nationality; %2$s: comma-separated list of allowed nationalities
-#: includes/LknWCGatewayCieloDebit.php:2245
+#: includes/LknWCGatewayCieloDebit.php:2251
 #, php-format
 msgid ""
 "The card nationality \"%1$s\" is not accepted by this store. Accepted: %2$s."
@@ -4199,13 +4206,13 @@ msgstr ""
 
 #. translators: %1$s: detected corporate/non-corporate; %2$s: comma-separated list of allowed values
 #. translators: %1$s: detected prepaid/non-prepaid; %2$s: comma-separated list of allowed values
-#: includes/LknWCGatewayCieloDebit.php:2258
-#: includes/LknWCGatewayCieloDebit.php:2271
+#: includes/LknWCGatewayCieloDebit.php:2264
+#: includes/LknWCGatewayCieloDebit.php:2277
 #, php-format
 msgid "The card is not accepted by this store: it is \"%1$s\". Accepted: %2$s."
 msgstr "O cartão não é aceito por esta loja: ele é \"%1$s\". Aceitos: %2$s."
 
-#: includes/LknWCGatewayCieloDebit.php:2400
+#: includes/LknWCGatewayCieloDebit.php:2406
 msgid ""
 "Debit cards are not accepted for subscription payments. Please use a credit "
 "card."
@@ -4213,41 +4220,41 @@ msgstr ""
 "Cartões de débito não são aceitos para pagamentos de assinatura. Use um "
 "cartão de crédito."
 
-#: includes/LknWCGatewayCieloDebit.php:2443
+#: includes/LknWCGatewayCieloDebit.php:2449
 msgid "Bin query is not enabled for this merchant."
 msgstr "A consulta de BIN não está habilitada para este lojista."
 
-#: includes/LknWCGatewayCieloDebit.php:2492
-#: includes/LknWCGatewayCieloDebit.php:3279
+#: includes/LknWCGatewayCieloDebit.php:2498
+#: includes/LknWCGatewayCieloDebit.php:3285
 msgid "Debit Card number is invalid!"
 msgstr "Número de cartão de débito inválido!"
 
-#: includes/LknWCGatewayCieloDebit.php:2563
-#: includes/LknWCGatewayCieloDebit.php:2729
+#: includes/LknWCGatewayCieloDebit.php:2569
+#: includes/LknWCGatewayCieloDebit.php:2735
 msgid "Invalid Cielo 3DS 2.2 authentication."
 msgstr "Autenticação Cielo 3DS 2.2 inválida."
 
-#: includes/LknWCGatewayCieloDebit.php:2595
+#: includes/LknWCGatewayCieloDebit.php:2601
 msgid "Order payment failed. Installment quantity invalid."
 msgstr "Pagamento de pedido falhou. Quantidade de parcelas inválida."
 
-#: includes/LknWCGatewayCieloDebit.php:2670
+#: includes/LknWCGatewayCieloDebit.php:2676
 msgid "Credit card payment processed without 3DS validation"
 msgstr "Pagamento com cartão de crédito processado sem validação 3DS"
 
-#: includes/LknWCGatewayCieloDebit.php:2673
+#: includes/LknWCGatewayCieloDebit.php:2679
 msgid "Credit card payment processed with 3DS validation"
 msgstr "Pagamento com cartão de crédito processado com validação 3DS"
 
-#: includes/LknWCGatewayCieloDebit.php:2674
+#: includes/LknWCGatewayCieloDebit.php:2680
 msgid "Debit card payment processed with 3DS validation"
 msgstr "Pagamento com cartão de débito processado com validação 3DS"
 
-#: includes/LknWCGatewayCieloDebit.php:2874
+#: includes/LknWCGatewayCieloDebit.php:2880
 msgid "Selected card not found."
 msgstr "Cartão selecionado não encontrado."
 
-#: includes/LknWCGatewayCieloDebit.php:2943
+#: includes/LknWCGatewayCieloDebit.php:2949
 msgid ""
 "Order payment failed. To make a successful payment using debit card, please "
 "review the gateway settings."
@@ -4255,16 +4262,16 @@ msgstr ""
 "Pagamento de pedido falhou. Para realizar um pagamento utilizando cartão de "
 "débito, por favor revise as configurações do método de pagamento."
 
-#: includes/LknWCGatewayCieloDebit.php:3111
+#: includes/LknWCGatewayCieloDebit.php:3117
 msgid "Order payment failed. Make sure your debit card is valid."
 msgstr ""
 "Pagamento de pedido falhou. Certifique-se que seu cartão de débito é válido."
 
-#: includes/LknWCGatewayCieloDebit.php:3257
+#: includes/LknWCGatewayCieloDebit.php:3263
 msgid "Debit Card number is required!"
 msgstr "Número de cartão de débito é obrigatório!"
 
-#: includes/LknWCGatewayCieloDebit.php:3313
+#: includes/LknWCGatewayCieloDebit.php:3319
 msgid "Debit card is expired!"
 msgstr "Cartão de débito está vencido!"
 
