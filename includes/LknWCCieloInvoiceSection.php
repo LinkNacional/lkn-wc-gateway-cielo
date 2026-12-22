@@ -290,19 +290,51 @@ final class LknWCCieloInvoiceSection
             if (function_exists('delete_transient')) {
                 delete_transient(self::SUCCESS_TRANSIENT);
             }
-            echo '<div class="notice notice-success is-dismissible lkn-invoice-install-notice"><p>'
-                . esc_html__('The Link Invoice Payment for WooCommerce plugin is active. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo')
+
+            self::render_notice(
+                'success',
+                __('Success', 'lkn-wc-gateway-cielo'),
+                esc_html__('The Link Invoice Payment for WooCommerce plugin is active. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo')
                 . ' <a href="' . esc_url(admin_url('admin.php?page=wc-settings&tab=wc_payment_fees_discounts_settings')) . '">'
-                . esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo') . '</a></p></div>';
+                . esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo') . '</a>'
+            );
+
             return;
         }
 
         if (function_exists('delete_transient')) {
             delete_transient(self::ERROR_TRANSIENT);
         }
-        echo '<div class="notice notice-error is-dismissible lkn-invoice-install-notice"><p>'
-            . esc_html((string) $error)
-            . '</p></div>';
+
+        self::render_notice(
+            'error',
+            __('Error', 'lkn-wc-gateway-cielo'),
+            esc_html((string) $error)
+        );
+    }
+
+    /**
+     * Notice no padrao woo-better: icone, nome do plugin, pilula e texto.
+     */
+    private static function render_notice(string $kind, string $badge, string $message): void
+    {
+        $plugin_name = __('CIELO API PIX, credit card, debit payment for WooCommerce', 'lkn-wc-gateway-cielo');
+        $icon_url = LKN_WC_GATEWAY_CIELO_DIR_URL . 'includes/assets/icon.svg';
+
+        printf(
+            '<div class="notice notice-%1$s is-dismissible lkn-invoice-install-notice lkn-invoice-notice lkn-invoice-notice--%2$s">'
+            . '<div class="lkn-invoice-notice__icon"><img src="%3$s" alt="%4$s"></div>'
+            . '<div class="lkn-invoice-notice__content">'
+            . '<p class="lkn-invoice-notice__title"><strong>%4$s</strong> <span class="lkn-invoice-notice__badge">%5$s</span></p>'
+            . '<p>%6$s</p>'
+            . '</div></div>',
+            esc_attr($kind),
+            esc_attr($kind),
+            esc_url($icon_url),
+            esc_html($plugin_name),
+            esc_html($badge),
+            $message
+        );
     }
 
     /**
@@ -313,6 +345,11 @@ final class LknWCCieloInvoiceSection
         if (! function_exists('is_admin') || ! is_admin()) {
             return;
         }
+
+        // O notice de resultado pode aparecer em qualquer tela do admin
+        // (ex.: aba de taxas/descontos do Invoice), onde o botao nao existe.
+        $has_notice = function_exists('get_transient')
+            && (false !== get_transient(self::SUCCESS_TRANSIENT) || false !== get_transient(self::ERROR_TRANSIENT));
 
         $page = isset($_GET['page']) ? sanitize_text_field(wp_unslash($_GET['page'])) : '';
         $tab = isset($_GET['tab']) ? sanitize_text_field(wp_unslash($_GET['tab'])) : '';
@@ -327,7 +364,9 @@ final class LknWCCieloInvoiceSection
             'lkn_cielo_google_pay',
         );
 
-        if ('wc-settings' !== $page || 'checkout' !== $tab || ! in_array($section, $sections, true)) {
+        $on_gateway_settings = ('wc-settings' === $page && 'checkout' === $tab && in_array($section, $sections, true));
+
+        if (! $on_gateway_settings && ! $has_notice) {
             return;
         }
 
@@ -337,6 +376,10 @@ final class LknWCCieloInvoiceSection
             array(),
             LKN_WC_CIELO_VERSION
         );
+
+        if (! $on_gateway_settings) {
+            return;
+        }
 
         wp_enqueue_script(
             'lkn-cielo-invoice-install',

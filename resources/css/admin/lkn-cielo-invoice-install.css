@@ -40,3 +40,67 @@
     border-color: #c62828 !important;
     color: #b71c1c !important;
 }
+
+/* Notice de resultado no padrão woo-better: ícone + nome do plugin + pílula. */
+.lkn-invoice-notice {
+    display: flex !important;
+    gap: 14px;
+    align-items: flex-start;
+    padding: 16px;
+    border-left: 4px solid transparent;
+}
+
+.lkn-invoice-notice--success {
+    border-left-color: #2e7d32;
+}
+
+.lkn-invoice-notice--error {
+    border-left-color: #d63638;
+}
+
+.lkn-invoice-notice__icon {
+    flex: 0 0 auto;
+    width: 40px;
+    height: 40px;
+}
+
+.lkn-invoice-notice__icon img {
+    width: 40px;
+    height: 40px;
+    display: block;
+    border-radius: 6px;
+}
+
+.lkn-invoice-notice__content {
+    flex: 1 1 auto;
+}
+
+.lkn-invoice-notice__content p {
+    margin: 0 0 8px;
+}
+
+.lkn-invoice-notice__title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 6px;
+    flex-wrap: wrap;
+}
+
+.lkn-invoice-notice__badge {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.lkn-invoice-notice--success .lkn-invoice-notice__badge {
+    background: #2e7d32;
+    color: #fff;
+}
+
+.lkn-invoice-notice--error .lkn-invoice-notice__badge {
+    background: #d63638;
+    color: #fff;
+}

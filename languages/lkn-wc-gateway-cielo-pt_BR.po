@@ -5,7 +5,7 @@ msgstr ""
 "WooCommerce 1.39.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-12-22T14:51:35+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:56:01+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -16,7 +16,8 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. Plugin Name of the plugin
-#: lkn-wc-gateway-cielo.php includes/LknWCCieloProUpdateEmail.php:71
+#: lkn-wc-gateway-cielo.php includes/LknWCCieloInvoiceSection.php:321
+#: includes/LknWCCieloProUpdateEmail.php:71
 #: includes/LknWCCieloProUpdateEmail.php:148
 #: includes/LknWCCieloProUpdateNotice.php:248
 #: includes/LknWCCieloProUpdateNotice.php:333
@@ -1385,7 +1386,7 @@ msgstr ""
 "Payment for WooCommerce."
 
 #: includes/LknWCCieloInvoiceSection.php:104
-#: includes/LknWCCieloInvoiceSection.php:296
+#: includes/LknWCCieloInvoiceSection.php:299
 msgid "Open fee and discount settings"
 msgstr "Abrir configurações de taxa e desconto"
 
@@ -1443,7 +1444,12 @@ msgstr "A ativação de plugins não está disponível."
 msgid "Could not activate the plugin."
 msgstr "Não foi possível ativar o plugin."
 
-#: includes/LknWCCieloInvoiceSection.php:294
+#: includes/LknWCCieloInvoiceSection.php:296
+#: includes/LknWCCieloProUpdateNotice.php:512
+msgid "Success"
+msgstr "Sucesso"
+
+#: includes/LknWCCieloInvoiceSection.php:297
 msgid ""
 "The Link Invoice Payment for WooCommerce plugin is active. Set up fee or "
 "discount in the plugin settings tab."
@@ -1453,19 +1459,24 @@ msgstr ""
 "WooCommerce está instalado, mas inativo. Ative-o para configurar taxa ou "
 "desconto."
 
-#: includes/LknWCCieloInvoiceSection.php:354
+#: includes/LknWCCieloInvoiceSection.php:311
+#: includes/LknWCCieloProUpdateNotice.php:518
+msgid "Error"
+msgstr "Erro"
+
+#: includes/LknWCCieloInvoiceSection.php:397
 msgid "Success!"
 msgstr "Sucesso!"
 
-#: includes/LknWCCieloInvoiceSection.php:355
+#: includes/LknWCCieloInvoiceSection.php:398
 msgid "Installing…"
 msgstr "Instalando…"
 
-#: includes/LknWCCieloInvoiceSection.php:356
+#: includes/LknWCCieloInvoiceSection.php:399
 msgid "Activating…"
 msgstr "Ativando…"
 
-#: includes/LknWCCieloInvoiceSection.php:357
+#: includes/LknWCCieloInvoiceSection.php:400
 msgid "Could not complete the operation."
 msgstr "Não foi possível concluir a operação."
 
@@ -2264,10 +2275,6 @@ msgstr "Permissão insuficiente."
 msgid "Updated!"
 msgstr "Atualizado!"
 
-#: includes/LknWCCieloProUpdateNotice.php:512
-msgid "Success"
-msgstr "Sucesso"
-
 #: includes/LknWCCieloProUpdateNotice.php:513
 #: includes/LknWCCieloProUpdateNotice.php:519
 #: includes/LknWCGatewayCieloDebit.php:266
@@ -2278,10 +2285,6 @@ msgstr "Fechar"
 #: includes/LknWCCieloProUpdateNotice.php:514
 msgid "The PRO plugin was updated successfully."
 msgstr "O plugin PRO foi atualizado com sucesso."
-
-#: includes/LknWCCieloProUpdateNotice.php:518
-msgid "Error"
-msgstr "Erro"
 
 #: includes/LknWcCieloRequest.php:249
 msgid "PIX payment confirmed automatically."

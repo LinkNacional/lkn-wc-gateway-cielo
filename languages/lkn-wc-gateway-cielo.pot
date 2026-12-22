@@ -9,13 +9,14 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T14:51:35+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:56:01+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lkn-wc-gateway-cielo\n"
 
 #. Plugin Name of the plugin
 #: lkn-wc-gateway-cielo.php
+#: includes/LknWCCieloInvoiceSection.php:321
 #: includes/LknWCCieloProUpdateEmail.php:71
 #: includes/LknWCCieloProUpdateEmail.php:148
 #: includes/LknWCCieloProUpdateNotice.php:248
@@ -1387,7 +1388,7 @@ msgid "Fee and discount settings are managed in the Link Invoice Payment for Woo
 msgstr ""
 
 #: includes/LknWCCieloInvoiceSection.php:104
-#: includes/LknWCCieloInvoiceSection.php:296
+#: includes/LknWCCieloInvoiceSection.php:299
 msgid "Open fee and discount settings"
 msgstr ""
 
@@ -1436,23 +1437,33 @@ msgstr ""
 msgid "Could not activate the plugin."
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:294
+#: includes/LknWCCieloInvoiceSection.php:296
+#: includes/LknWCCieloProUpdateNotice.php:512
+msgid "Success"
+msgstr ""
+
+#: includes/LknWCCieloInvoiceSection.php:297
 msgid "The Link Invoice Payment for WooCommerce plugin is active. Set up fee or discount in the plugin settings tab."
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:354
+#: includes/LknWCCieloInvoiceSection.php:311
+#: includes/LknWCCieloProUpdateNotice.php:518
+msgid "Error"
+msgstr ""
+
+#: includes/LknWCCieloInvoiceSection.php:397
 msgid "Success!"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:355
+#: includes/LknWCCieloInvoiceSection.php:398
 msgid "Installing…"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:356
+#: includes/LknWCCieloInvoiceSection.php:399
 msgid "Activating…"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:357
+#: includes/LknWCCieloInvoiceSection.php:400
 msgid "Could not complete the operation."
 msgstr ""
 
@@ -2221,10 +2232,6 @@ msgstr ""
 msgid "Updated!"
 msgstr ""
 
-#: includes/LknWCCieloProUpdateNotice.php:512
-msgid "Success"
-msgstr ""
-
 #: includes/LknWCCieloProUpdateNotice.php:513
 #: includes/LknWCCieloProUpdateNotice.php:519
 #: includes/LknWCGatewayCieloDebit.php:266
@@ -2234,10 +2241,6 @@ msgstr ""
 
 #: includes/LknWCCieloProUpdateNotice.php:514
 msgid "The PRO plugin was updated successfully."
-msgstr ""
-
-#: includes/LknWCCieloProUpdateNotice.php:518
-msgid "Error"
 msgstr ""
 
 #: includes/LknWcCieloRequest.php:249
