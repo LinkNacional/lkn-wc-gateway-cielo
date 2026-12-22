@@ -194,6 +194,17 @@ final class LknWCCieloPayment
         $this->loader->add_action('admin_enqueue_scripts', LknWCCieloInvoiceSection::class, 'enqueue_assets');
         $this->loader->add_action('admin_notices', LknWCCieloInvoiceSection::class, 'maybe_render_notice');
         $this->loader->add_action('wp_ajax_lkn_cielo_install_invoice_plugin', LknWCCieloInvoiceSection::class, 'ajax_install');
+
+        // O campo também aparece nos gateways PIX e Boleto exclusivos do PRO:
+        // a lógica vive aqui (no gratuito), junto com o plugin Invoice.
+        foreach (array('lkn_cielo_pix', 'lkn_cielo_boleto') as $cielo_pro_gateway_id) {
+            $this->loader->add_filter(
+                'woocommerce_settings_api_form_fields_' . $cielo_pro_gateway_id,
+                $this,
+                'add_invoice_fee_field_to_pro_gateway'
+            );
+        }
+        $this->loader->add_filter('woocommerce_generate_lkn_invoice_fee_html', $this, 'render_invoice_fee_field', 10, 4);
         
         // AJAX hooks for admin functionality
         $this->loader->add_action('wp_ajax_lkn_cielo_clear_order_logs', $this->lknWcGatewayCieloEndpoint, 'ajax_clear_order_logs');
@@ -251,6 +262,54 @@ final class LknWCCieloPayment
         // está habilitada e o PRO continua instalado e desatualizado.
         $pro_update_email = new LknWCCieloProUpdateEmail();
         $this->loader->add_action('admin_init', $pro_update_email, 'maybe_send');
+    }
+
+    /**
+     * Injeta o campo "Taxa ou Desconto" nos gateways PIX e Boleto do PRO.
+     *
+     * @param array $fields Campos do gateway.
+     * @return array
+     */
+    public function add_invoice_fee_field_to_pro_gateway($fields)
+    {
+        if (! is_array($fields) || isset($fields['invoice_fee_discount'])) {
+            return $fields;
+        }
+
+        $result = array();
+
+        foreach ($fields as $key => $value) {
+            if ('developer' === $key && ! isset($result['invoice_fee_discount'])) {
+                $result['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
+            }
+
+            $result[$key] = $value;
+        }
+
+        if (! isset($result['invoice_fee_discount'])) {
+            $result['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
+        }
+
+        return $result;
+    }
+
+    /**
+     * Renderiza o campo "Taxa ou Desconto" quando o gateway não tem o método
+     * gerador próprio (caso dos gateways PIX e Boleto do PRO).
+     *
+     * @param string $html    HTML já calculado.
+     * @param string $key     Chave do campo.
+     * @param array  $data    Dados do campo.
+     * @param object $gateway Instância do gateway.
+     * @return string
+     */
+    public function render_invoice_fee_field($html, $key, $data, $gateway)
+    {
+        if ('' !== $html) {
+            return $html;
+        }
+
+        return LknWCCieloInvoiceSection::render($key, $data);
     }
 
     /**

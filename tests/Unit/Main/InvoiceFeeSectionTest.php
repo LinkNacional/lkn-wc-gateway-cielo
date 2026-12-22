@@ -155,4 +155,16 @@ class InvoiceFeeSectionTest extends TestCase
         $this->assertStringContainsString("set_transient(self::ERROR_TRANSIENT", $source);
         $this->assertStringContainsString("wp_ajax_lkn_cielo_install_invoice_plugin", (string) file_get_contents(__DIR__ . '/../../../includes/LknWCCieloPayment.php'));
     }
+
+    public function test_pro_pix_and_boleto_receive_field_through_free_plugin(): void
+    {
+        $payment = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCCieloPayment.php');
+
+        $this->assertStringContainsString("'lkn_cielo_pix', 'lkn_cielo_boleto'", $payment);
+        $this->assertStringContainsString('woocommerce_settings_api_form_fields_', $payment);
+        $this->assertStringContainsString('$cielo_pro_gateway_id', $payment);
+        $this->assertStringContainsString('add_invoice_fee_field_to_pro_gateway', $payment);
+        $this->assertStringContainsString("woocommerce_generate_lkn_invoice_fee_html", $payment);
+        $this->assertStringContainsString('LknWCCieloInvoiceSection::render($key, $data)', $payment);
+    }
 }
