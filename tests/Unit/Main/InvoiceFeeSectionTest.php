@@ -89,14 +89,19 @@ class InvoiceFeeSectionTest extends TestCase
             $this->assertStringNotContainsString("\$fields['invoice_fee_discount']", $source, $name);
         }
 
-        $this->assertMatchesRegularExpression(
-            "/'credit_card'[\s\S]{0,200}invoice_fee_discount[\s\S]{0,200}'installment_payment'/",
-            $sources['credit']
-        );
-        $this->assertMatchesRegularExpression(
-            "/'card'[\s\S]{0,200}invoice_fee_discount[\s\S]{0,200}'installment_payment'/",
-            $sources['debit']
-        );
+        foreach (array('credit', 'debit') as $name) {
+            $source = $sources[$name];
+            $this->assertMatchesRegularExpression(
+                "/invoice_fee_discount[\s\S]{0,120}Developer\/Debug section/",
+                $source,
+                $name . ': campo deve ficar no fim da aba Card'
+            );
+            $this->assertGreaterThan(
+                strrpos($source, "'abecs_norms'"),
+                strpos($source, 'invoice_fee_discount'),
+                $name . ': campo deve vir depois de ABECS, no fim da aba Card'
+            );
+        }
     }
 
     public function test_active_invoice_links_to_fee_discount_tab(): void

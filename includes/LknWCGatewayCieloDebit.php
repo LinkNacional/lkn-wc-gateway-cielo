@@ -459,7 +459,6 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 'title' => esc_attr__('Card', 'lkn-wc-gateway-cielo'),
                 'type'  => 'title',
             ),
-            'invoice_fee_discount' => LknWCCieloInvoiceSection::field(),
             'installment_payment' => array(
                 'title'       => __('Installment payments', 'lkn-wc-gateway-cielo'),
                 'type'        => 'checkbox',
@@ -690,6 +689,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                     $pro_badge
                 ),
             ),
+            'invoice_fee_discount' => LknWCCieloInvoiceSection::field(),
         );
         // Developer/Debug section
         $this->form_fields += array(
