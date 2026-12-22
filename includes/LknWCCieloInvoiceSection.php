@@ -101,7 +101,13 @@ final class LknWCCieloInvoiceSection
             $class = 'button button-primary';
         }
 
-        return sprintf('%s <a href="%s" class="%s">%s</a>', $text, esc_url($url), $class, $button);
+        return sprintf(
+            '<a href="%s" class="%s">%s</a><span class="lkn-invoice-fee-description" style="display:block;margin-top:6px">%s</span>',
+            esc_url($url),
+            $class,
+            $button,
+            $text
+        );
     }
 
     private static function install_url(): string
