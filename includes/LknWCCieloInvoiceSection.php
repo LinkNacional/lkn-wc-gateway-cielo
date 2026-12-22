@@ -156,7 +156,7 @@ final class LknWCCieloInvoiceSection
             wp_send_json_error(array('message' => $error), 400);
         }
 
-        self::remember_result(true, '');
+        self::remember_result(true, '', $action);
 
         wp_send_json_success(array(
             'message'      => __('Plugin installed and activated.', 'lkn-wc-gateway-cielo'),
@@ -250,14 +250,15 @@ final class LknWCCieloInvoiceSection
     /**
      * Guarda o resultado (booleano) em transient para o notice exibido no reload.
      */
-    private static function remember_result(bool $success, string $message): void
+    private static function remember_result(bool $success, string $message, string $action = ''): void
     {
         if (! function_exists('set_transient')) {
             return;
         }
 
         if ($success) {
-            set_transient(self::SUCCESS_TRANSIENT, 1, 5 * MINUTE_IN_SECONDS);
+            $result = ('activate' === $action && 'active' === self::status()) ? 'activate' : 'install';
+            set_transient(self::SUCCESS_TRANSIENT, $result, 5 * MINUTE_IN_SECONDS);
             if (function_exists('delete_transient')) {
                 delete_transient(self::ERROR_TRANSIENT);
             }
@@ -291,12 +292,14 @@ final class LknWCCieloInvoiceSection
                 delete_transient(self::SUCCESS_TRANSIENT);
             }
 
+            $message = ('activate' === $success)
+                ? __('The Link Invoice Payment for WooCommerce plugin was activated. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo')
+                : __('The Link Invoice Payment for WooCommerce plugin was installed and activated. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo');
+
             self::render_notice(
                 'success',
                 __('Success', 'lkn-wc-gateway-cielo'),
-                esc_html__('The Link Invoice Payment for WooCommerce plugin is active. Set up fee or discount in the plugin settings tab.', 'lkn-wc-gateway-cielo')
-                . ' <a href="' . esc_url(admin_url('admin.php?page=wc-settings&tab=wc_payment_fees_discounts_settings')) . '">'
-                . esc_html__('Open fee and discount settings', 'lkn-wc-gateway-cielo') . '</a>'
+                esc_html($message)
             );
 
             return;

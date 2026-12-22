@@ -5,7 +5,7 @@ msgstr ""
 "WooCommerce 1.39.2\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/lkn-wc-gateway-"
 "cielo\n"
-"POT-Creation-Date: 2026-12-22T14:56:01+00:00\n"
+"POT-Creation-Date: 2026-12-22T15:06:44+00:00\n"
 "PO-Revision-Date: \n"
 "Last-Translator: \n"
 "Language-Team: \n"
@@ -16,7 +16,7 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #. Plugin Name of the plugin
-#: lkn-wc-gateway-cielo.php includes/LknWCCieloInvoiceSection.php:321
+#: lkn-wc-gateway-cielo.php includes/LknWCCieloInvoiceSection.php:324
 #: includes/LknWCCieloProUpdateEmail.php:71
 #: includes/LknWCCieloProUpdateEmail.php:148
 #: includes/LknWCCieloProUpdateNotice.php:248
@@ -1386,7 +1386,6 @@ msgstr ""
 "Payment for WooCommerce."
 
 #: includes/LknWCCieloInvoiceSection.php:104
-#: includes/LknWCCieloInvoiceSection.php:299
 msgid "Open fee and discount settings"
 msgstr "Abrir configurações de taxa e desconto"
 
@@ -1445,38 +1444,36 @@ msgid "Could not activate the plugin."
 msgstr "Não foi possível ativar o plugin."
 
 #: includes/LknWCCieloInvoiceSection.php:296
+msgid "The Link Invoice Payment for WooCommerce plugin was activated. Set up fee or discount in the plugin settings tab."
+msgstr "O plugin Link Invoice Payment for WooCommerce foi ativado. Configure taxa ou desconto na aba de configurações do plugin."
+
+#: includes/LknWCCieloInvoiceSection.php:297
+msgid "The Link Invoice Payment for WooCommerce plugin was installed and activated. Set up fee or discount in the plugin settings tab."
+msgstr "O plugin Link Invoice Payment for WooCommerce foi instalado e ativado. Configure taxa ou desconto na aba de configurações do plugin."
+
+#: includes/LknWCCieloInvoiceSection.php:301
 #: includes/LknWCCieloProUpdateNotice.php:512
 msgid "Success"
 msgstr "Sucesso"
 
-#: includes/LknWCCieloInvoiceSection.php:297
-msgid ""
-"The Link Invoice Payment for WooCommerce plugin is active. Set up fee or "
-"discount in the plugin settings tab."
-msgstr ""
-"O plugin Link Invoice Payment for WooCommerce está ativo. Configure taxa ou "
-"desconto na aba de configurações do plugin.O plugin Link Invoice Payment for "
-"WooCommerce está instalado, mas inativo. Ative-o para configurar taxa ou "
-"desconto."
-
-#: includes/LknWCCieloInvoiceSection.php:311
+#: includes/LknWCCieloInvoiceSection.php:314
 #: includes/LknWCCieloProUpdateNotice.php:518
 msgid "Error"
 msgstr "Erro"
 
-#: includes/LknWCCieloInvoiceSection.php:397
+#: includes/LknWCCieloInvoiceSection.php:400
 msgid "Success!"
 msgstr "Sucesso!"
 
-#: includes/LknWCCieloInvoiceSection.php:398
+#: includes/LknWCCieloInvoiceSection.php:401
 msgid "Installing…"
 msgstr "Instalando…"
 
-#: includes/LknWCCieloInvoiceSection.php:399
+#: includes/LknWCCieloInvoiceSection.php:402
 msgid "Activating…"
 msgstr "Ativando…"
 
-#: includes/LknWCCieloInvoiceSection.php:400
+#: includes/LknWCCieloInvoiceSection.php:403
 msgid "Could not complete the operation."
 msgstr "Não foi possível concluir a operação."
 
