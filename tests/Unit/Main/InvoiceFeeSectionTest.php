@@ -56,6 +56,8 @@ class InvoiceFeeSectionTest extends TestCase
         $this->assertSame('lkn_invoice_fee', $field['type']);
         $this->assertSame('Fee or Discount', $field['title']);
         $this->assertArrayHasKey('description', $field);
+        $this->assertArrayHasKey('desc_tip', $field);
+        $this->assertNotSame('', $field['desc_tip']);
     }
 
     public function test_block_renders_as_a_form_row(): void
@@ -69,20 +71,32 @@ class InvoiceFeeSectionTest extends TestCase
         $this->assertStringContainsString('<tr', $html);
         $this->assertStringContainsString('Fee or Discount', $html);
         $this->assertStringContainsString('titledesc', $html);
+        $this->assertStringContainsString('woocommerce-help-tip', $html);
+        $this->assertStringContainsString('class="description"', $html);
     }
 
-    public function test_block_is_placed_in_general_pro_after_validate_license(): void
+    public function test_block_is_placed_in_general_tab_of_every_gateway(): void
     {
-        $credit = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloCredit.php');
-        $debit = (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloDebit.php');
+        $sources = array(
+            'credit' => (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloCredit.php'),
+            'debit' => (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloDebit.php'),
+            'pix' => (string) file_get_contents(__DIR__ . '/../../../includes/LknWcCieloPix.php'),
+            'google_pay' => (string) file_get_contents(__DIR__ . '/../../../includes/LknWCGatewayCieloGooglePay.php'),
+        );
 
-        foreach (array('credit' => $credit, 'debit' => $debit) as $name => $source) {
-            $this->assertMatchesRegularExpression(
-                '/validate_license(?:_fake)?[^\n]*\n(?:.*\n){0,40}.*invoice_fee_discount/',
-                $source,
-                $name
-            );
+        foreach ($sources as $name => $source) {
+            $this->assertStringContainsString('invoice_fee_discount', $source, $name);
+            $this->assertStringNotContainsString("\$fields['invoice_fee_discount']", $source, $name);
         }
+
+        $this->assertMatchesRegularExpression(
+            "/'invoiceDesc'[\s\S]{0,1200}invoice_fee_discount[\s\S]{0,200}'credit_card'/",
+            $sources['credit']
+        );
+        $this->assertMatchesRegularExpression(
+            "/'invoiceDesc'[\s\S]{0,1200}invoice_fee_discount[\s\S]{0,200}'card'/",
+            $sources['debit']
+        );
     }
 
     public function test_active_invoice_links_to_fee_discount_tab(): void

@@ -308,6 +308,8 @@ final class LknWCGatewayCieloGooglePay extends WC_Payment_Gateway
             )
         );
 
+        $this->form_fields['invoice_fee_discount'] = \Lkn\WCCieloPaymentGateway\Includes\LknWCCieloInvoiceSection::field();
+
         // Developer/Debug section
         $this->form_fields += array(
             'developer' => array(

@@ -9,7 +9,7 @@ msgstr ""
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T13:50:34+00:00\n"
+"POT-Creation-Date: 2026-12-22T14:10:05+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: lkn-wc-gateway-cielo\n"
@@ -1273,8 +1273,8 @@ msgstr ""
 
 #: includes/LknWcCieloCreditBlocks.php:221
 #: includes/LknWcCieloHelper.php:248
-#: includes/LknWCGatewayCieloCredit.php:571
-#: includes/LknWCGatewayCieloDebit.php:1141
+#: includes/LknWCGatewayCieloCredit.php:570
+#: includes/LknWCGatewayCieloDebit.php:1140
 #: includes/templates/lkn-cielo-credit-payment-fields-default-layout.php:146
 #: includes/templates/lkn-cielo-credit-payment-fields-modern-layout.php:215
 msgid "Installments"
@@ -1328,8 +1328,8 @@ msgid "Save card for safe and fast purchase."
 msgstr ""
 
 #: includes/LknWCCieloFraudNotice.php:110
-#: includes/LknWCGatewayCieloCredit.php:2086
-#: includes/LknWCGatewayCieloDebit.php:3567
+#: includes/LknWCGatewayCieloCredit.php:2085
+#: includes/LknWCGatewayCieloDebit.php:3566
 msgid "Insufficient permissions"
 msgstr ""
 
@@ -1374,47 +1374,51 @@ msgid "Diners Club"
 msgstr ""
 
 #: includes/LknWCCieloInvoiceSection.php:32
-#: includes/LknWCCieloInvoiceSection.php:42
+#: includes/LknWCCieloInvoiceSection.php:43
 msgid "Fee or Discount"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:71
+#: includes/LknWCCieloInvoiceSection.php:34
+msgid "Configure fee or discount for this payment method in the Link Invoice Payment for WooCommerce plugin."
+msgstr ""
+
+#: includes/LknWCCieloInvoiceSection.php:89
 msgid "Fee and discount settings are managed in the Link Invoice Payment for WooCommerce plugin."
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:72
+#: includes/LknWCCieloInvoiceSection.php:90
 msgid "Open fee and discount settings"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:76
+#: includes/LknWCCieloInvoiceSection.php:94
 msgid "The Link Invoice Payment for WooCommerce plugin is installed but inactive. Activate it to set up fee or discount."
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:77
+#: includes/LknWCCieloInvoiceSection.php:95
 msgid "Activate plugin"
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:81
+#: includes/LknWCCieloInvoiceSection.php:99
 msgid "Install the Link Invoice Payment for WooCommerce plugin to configure fee or discount for this payment method."
 msgstr ""
 
-#: includes/LknWCCieloInvoiceSection.php:82
+#: includes/LknWCCieloInvoiceSection.php:100
 msgid "Install plugin"
 msgstr ""
 
 #: includes/LknWCCieloPayment.php:586
-#: includes/LknWCGatewayCieloCredit.php:1544
-#: includes/LknWCGatewayCieloCredit.php:1561
-#: includes/LknWCGatewayCieloDebit.php:1592
-#: includes/LknWCGatewayCieloDebit.php:1609
-msgid "Card Discount"
-msgstr ""
-
-#: includes/LknWCCieloPayment.php:626
 #: includes/LknWCGatewayCieloCredit.php:1543
 #: includes/LknWCGatewayCieloCredit.php:1560
 #: includes/LknWCGatewayCieloDebit.php:1591
 #: includes/LknWCGatewayCieloDebit.php:1608
+msgid "Card Discount"
+msgstr ""
+
+#: includes/LknWCCieloPayment.php:626
+#: includes/LknWCGatewayCieloCredit.php:1542
+#: includes/LknWCGatewayCieloCredit.php:1559
+#: includes/LknWCGatewayCieloDebit.php:1590
+#: includes/LknWCGatewayCieloDebit.php:1607
 msgid "Card Interest"
 msgstr ""
 
@@ -1468,8 +1472,8 @@ msgid "Order ID is required"
 msgstr ""
 
 #: includes/LknWCCieloPayment.php:1517
-#: includes/LknWCGatewayCieloCredit.php:2099
-#: includes/LknWCGatewayCieloDebit.php:3580
+#: includes/LknWCGatewayCieloCredit.php:2098
+#: includes/LknWCGatewayCieloDebit.php:3579
 msgid "Order not found"
 msgstr ""
 
@@ -1735,35 +1739,35 @@ msgid "Enter your Merchant Key from Cielo API 3.0."
 msgstr ""
 
 #: includes/LknWcCieloPix.php:303
-#: includes/LknWCGatewayCieloCredit.php:733
-#: includes/LknWCGatewayCieloDebit.php:1305
+#: includes/LknWCGatewayCieloCredit.php:732
+#: includes/LknWCGatewayCieloDebit.php:1304
 msgid "Payment Complete Status"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:306
-#: includes/LknWCGatewayCieloCredit.php:739
-#: includes/LknWCGatewayCieloDebit.php:1311
+#: includes/LknWCGatewayCieloCredit.php:738
+#: includes/LknWCGatewayCieloDebit.php:1310
 msgctxt "Order status"
 msgid "Processing"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:307
-#: includes/LknWCGatewayCieloCredit.php:740
-#: includes/LknWCGatewayCieloDebit.php:1312
+#: includes/LknWCGatewayCieloCredit.php:739
+#: includes/LknWCGatewayCieloDebit.php:1311
 msgctxt "Order status"
 msgid "On hold"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:308
-#: includes/LknWCGatewayCieloCredit.php:741
-#: includes/LknWCGatewayCieloDebit.php:1313
+#: includes/LknWCGatewayCieloCredit.php:740
+#: includes/LknWCGatewayCieloDebit.php:1312
 msgctxt "Order status"
 msgid "Completed"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:311
-#: includes/LknWCGatewayCieloCredit.php:737
-#: includes/LknWCGatewayCieloDebit.php:1309
+#: includes/LknWCGatewayCieloCredit.php:736
+#: includes/LknWCGatewayCieloDebit.php:1308
 msgid "Option to automatically set the order status after payment confirmation through this gateway."
 msgstr ""
 
@@ -1833,196 +1837,196 @@ msgid "Displays an additional button to generate the PIX"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:362
-#: includes/LknWCGatewayCieloCredit.php:331
-#: includes/LknWCGatewayCieloDebit.php:529
+#: includes/LknWCGatewayCieloCredit.php:332
+#: includes/LknWCGatewayCieloDebit.php:530
 #: includes/LknWCGatewayCieloGooglePay.php:296
 msgid "ABECS standard messages"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:364
-#: includes/LknWCGatewayCieloCredit.php:333
-#: includes/LknWCGatewayCieloDebit.php:531
+#: includes/LknWCGatewayCieloCredit.php:334
+#: includes/LknWCGatewayCieloDebit.php:532
 #: includes/LknWCGatewayCieloGooglePay.php:298
 msgid "Enable ABECS-standard return messages"
 msgstr ""
 
 #: includes/LknWcCieloPix.php:366
-#: includes/LknWCGatewayCieloCredit.php:335
-#: includes/LknWCGatewayCieloDebit.php:533
+#: includes/LknWCGatewayCieloCredit.php:336
+#: includes/LknWCGatewayCieloDebit.php:534
 #: includes/LknWCGatewayCieloGooglePay.php:300
 msgid "Default: enabled when the PRO license is active."
 msgstr ""
 
 #: includes/LknWcCieloPix.php:367
-#: includes/LknWCGatewayCieloCredit.php:336
-#: includes/LknWCGatewayCieloDebit.php:534
+#: includes/LknWCGatewayCieloCredit.php:337
+#: includes/LknWCGatewayCieloDebit.php:535
 #: includes/LknWCGatewayCieloGooglePay.php:301
 msgid "Use the official Cielo (ABECS) return messages instead of the default messages."
 msgstr ""
 
 #: includes/LknWcCieloPix.php:370
-#: includes/LknWCGatewayCieloCredit.php:339
-#: includes/LknWCGatewayCieloDebit.php:537
+#: includes/LknWCGatewayCieloCredit.php:340
+#: includes/LknWCGatewayCieloDebit.php:538
 #: includes/LknWCGatewayCieloGooglePay.php:304
 msgid "Use the official Cielo (ABECS) return messages. Disable to keep the previous default messages."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:380
-#: includes/LknWCGatewayCieloCredit.php:348
-#: includes/LknWCGatewayCieloDebit.php:696
-#: includes/LknWCGatewayCieloGooglePay.php:314
+#: includes/LknWcCieloPix.php:382
+#: includes/LknWCGatewayCieloCredit.php:349
+#: includes/LknWCGatewayCieloDebit.php:697
+#: includes/LknWCGatewayCieloGooglePay.php:316
 msgid "Developer"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:384
-#: includes/LknWCGatewayCieloCredit.php:352
-#: includes/LknWCGatewayCieloDebit.php:700
-#: includes/LknWCGatewayCieloGooglePay.php:318
+#: includes/LknWcCieloPix.php:386
+#: includes/LknWCGatewayCieloCredit.php:353
+#: includes/LknWCGatewayCieloDebit.php:701
+#: includes/LknWCGatewayCieloGooglePay.php:320
 msgid "Debug"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:389
-#: includes/LknWCGatewayCieloCredit.php:357
-#: includes/LknWCGatewayCieloDebit.php:705
-#: includes/LknWCGatewayCieloGooglePay.php:323
+#: includes/LknWcCieloPix.php:391
+#: includes/LknWCGatewayCieloCredit.php:358
+#: includes/LknWCGatewayCieloDebit.php:706
+#: includes/LknWCGatewayCieloGooglePay.php:325
 msgid "Enable log capture for payments"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:391
-#: includes/LknWCGatewayCieloCredit.php:359
-#: includes/LknWCGatewayCieloDebit.php:707
-#: includes/LknWCGatewayCieloGooglePay.php:325
+#: includes/LknWcCieloPix.php:393
+#: includes/LknWCGatewayCieloCredit.php:360
+#: includes/LknWCGatewayCieloDebit.php:708
+#: includes/LknWCGatewayCieloGooglePay.php:327
 msgid "View logs"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:394
-#: includes/LknWCGatewayCieloCredit.php:362
-#: includes/LknWCGatewayCieloDebit.php:710
-#: includes/LknWCGatewayCieloGooglePay.php:328
+#: includes/LknWcCieloPix.php:396
+#: includes/LknWCGatewayCieloCredit.php:363
+#: includes/LknWCGatewayCieloDebit.php:711
+#: includes/LknWCGatewayCieloGooglePay.php:330
 msgid "Enable this option to log payment requests and responses for troubleshooting purposes."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:395
-#: includes/LknWCGatewayCieloCredit.php:363
-#: includes/LknWCGatewayCieloDebit.php:711
-#: includes/LknWCGatewayCieloGooglePay.php:329
+#: includes/LknWcCieloPix.php:397
+#: includes/LknWCGatewayCieloCredit.php:364
+#: includes/LknWCGatewayCieloDebit.php:712
+#: includes/LknWCGatewayCieloGooglePay.php:331
 msgid "Useful for identifying errors in payment requests or responses during development or support."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:397
-#: includes/LknWCGatewayCieloCredit.php:365
-#: includes/LknWCGatewayCieloDebit.php:713
-#: includes/LknWCGatewayCieloGooglePay.php:331
+#: includes/LknWcCieloPix.php:399
+#: includes/LknWCGatewayCieloCredit.php:366
+#: includes/LknWCGatewayCieloDebit.php:714
+#: includes/LknWCGatewayCieloGooglePay.php:333
 msgid "Useful for developers to monitor errors and status."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:406
-#: includes/LknWCGatewayCieloCredit.php:374
-#: includes/LknWCGatewayCieloDebit.php:722
-#: includes/LknWCGatewayCieloGooglePay.php:340
+#: includes/LknWcCieloPix.php:408
+#: includes/LknWCGatewayCieloCredit.php:375
+#: includes/LknWCGatewayCieloDebit.php:723
+#: includes/LknWCGatewayCieloGooglePay.php:342
 msgid "WhatsApp Support"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:409
-#: includes/LknWCGatewayCieloCredit.php:377
-#: includes/LknWCGatewayCieloDebit.php:725
-#: includes/LknWCGatewayCieloGooglePay.php:343
+#: includes/LknWcCieloPix.php:411
+#: includes/LknWCGatewayCieloCredit.php:378
+#: includes/LknWCGatewayCieloDebit.php:726
+#: includes/LknWCGatewayCieloGooglePay.php:345
 msgid "Enable Debug Mode and click Save Changes to get quick support via WhatsApp."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:415
-#: includes/LknWCGatewayCieloCredit.php:383
-#: includes/LknWCGatewayCieloDebit.php:731
-#: includes/LknWCGatewayCieloGooglePay.php:349
+#: includes/LknWcCieloPix.php:417
+#: includes/LknWCGatewayCieloCredit.php:384
+#: includes/LknWCGatewayCieloDebit.php:732
+#: includes/LknWCGatewayCieloGooglePay.php:351
 msgid "Send the settings for this payment method to WordPress Support."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:424
-#: includes/LknWCGatewayCieloCredit.php:392
-#: includes/LknWCGatewayCieloDebit.php:740
-#: includes/LknWCGatewayCieloGooglePay.php:358
+#: includes/LknWcCieloPix.php:426
+#: includes/LknWCGatewayCieloCredit.php:393
+#: includes/LknWCGatewayCieloDebit.php:741
+#: includes/LknWCGatewayCieloGooglePay.php:360
 msgid "View Order Log"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:426
-#: includes/LknWCGatewayCieloCredit.php:394
-#: includes/LknWCGatewayCieloDebit.php:742
-#: includes/LknWCGatewayCieloGooglePay.php:360
+#: includes/LknWcCieloPix.php:428
+#: includes/LknWCGatewayCieloCredit.php:395
+#: includes/LknWCGatewayCieloDebit.php:743
+#: includes/LknWCGatewayCieloGooglePay.php:362
 msgid "Enables viewing the transaction log within the order."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:428
-#: includes/LknWCGatewayCieloCredit.php:396
-#: includes/LknWCGatewayCieloDebit.php:744
-#: includes/LknWCGatewayCieloGooglePay.php:362
+#: includes/LknWcCieloPix.php:430
+#: includes/LknWCGatewayCieloCredit.php:397
+#: includes/LknWCGatewayCieloDebit.php:745
+#: includes/LknWCGatewayCieloGooglePay.php:364
 msgid "Displays Cielo transaction logs inside WooCommerce order details."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:429
-#: includes/LknWCGatewayCieloCredit.php:397
-#: includes/LknWCGatewayCieloDebit.php:745
-#: includes/LknWCGatewayCieloGooglePay.php:363
+#: includes/LknWcCieloPix.php:431
+#: includes/LknWCGatewayCieloCredit.php:398
+#: includes/LknWCGatewayCieloDebit.php:746
+#: includes/LknWCGatewayCieloGooglePay.php:365
 msgid "Useful for quickly viewing payment log data without accessing the system log files."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:431
-#: includes/LknWCGatewayCieloCredit.php:399
-#: includes/LknWCGatewayCieloDebit.php:747
-#: includes/LknWCGatewayCieloGooglePay.php:365
+#: includes/LknWcCieloPix.php:433
+#: includes/LknWCGatewayCieloCredit.php:400
+#: includes/LknWCGatewayCieloDebit.php:748
+#: includes/LknWCGatewayCieloGooglePay.php:367
 msgid "Allows transaction logs to be viewed directly on the order page."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:435
-#: includes/LknWCGatewayCieloCredit.php:403
-#: includes/LknWCGatewayCieloDebit.php:751
-#: includes/LknWCGatewayCieloGooglePay.php:369
+#: includes/LknWcCieloPix.php:437
+#: includes/LknWCGatewayCieloCredit.php:404
+#: includes/LknWCGatewayCieloDebit.php:752
+#: includes/LknWCGatewayCieloGooglePay.php:371
 msgid "Clear Order Logs"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:443
-#: includes/LknWCGatewayCieloCredit.php:411
-#: includes/LknWCGatewayCieloDebit.php:759
-#: includes/LknWCGatewayCieloGooglePay.php:377
+#: includes/LknWcCieloPix.php:445
+#: includes/LknWCGatewayCieloCredit.php:412
+#: includes/LknWCGatewayCieloDebit.php:760
+#: includes/LknWCGatewayCieloGooglePay.php:379
 msgid "Button to clear logs stored in orders."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:449
-#: includes/LknWCGatewayCieloCredit.php:417
-#: includes/LknWCGatewayCieloDebit.php:765
-#: includes/LknWCGatewayCieloGooglePay.php:383
+#: includes/LknWcCieloPix.php:451
+#: includes/LknWCGatewayCieloCredit.php:418
+#: includes/LknWCGatewayCieloDebit.php:766
+#: includes/LknWCGatewayCieloGooglePay.php:385
 msgid "Transactions"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:633
+#: includes/LknWcCieloPix.php:634
 msgid "Please enter a valid CPF or CNPJ."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:668
+#: includes/LknWcCieloPix.php:669
 msgid "Error generating PIX: QR Code information is missing. Please try again or contact support."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:707
-#: includes/LknWcCieloPix.php:717
+#: includes/LknWcCieloPix.php:708
+#: includes/LknWcCieloPix.php:718
 msgid "PIX Payment Failed"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:855
+#: includes/LknWcCieloPix.php:856
 msgid "Copied!"
 msgstr ""
 
-#: includes/LknWcCieloPix.php:899
+#: includes/LknWcCieloPix.php:900
 msgid "You are not allowed to modify this field (Description)."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:916
+#: includes/LknWcCieloPix.php:917
 msgid "You are not allowed to modify this field (Payment Complete Status)."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:930
+#: includes/LknWcCieloPix.php:931
 msgid "You are not allowed to modify this field (Pix Layout)."
 msgstr ""
 
-#: includes/LknWcCieloPix.php:945
+#: includes/LknWcCieloPix.php:946
 msgid "You are not allowed to modify this field (Layout Location)."
 msgstr ""
 
@@ -2195,16 +2199,16 @@ msgid "Payment ID:"
 msgstr ""
 
 #: includes/LknWcCieloRequest.php:255
-#: includes/LknWCGatewayCieloCredit.php:1334
-#: includes/LknWCGatewayCieloDebit.php:3055
-#: includes/LknWCGatewayCieloGooglePay.php:604
+#: includes/LknWCGatewayCieloCredit.php:1333
+#: includes/LknWCGatewayCieloDebit.php:3054
+#: includes/LknWCGatewayCieloGooglePay.php:606
 msgid "Proof of sale (NSU)"
 msgstr ""
 
 #: includes/LknWcCieloRequest.php:259
-#: includes/LknWCGatewayCieloCredit.php:1351
-#: includes/LknWCGatewayCieloDebit.php:3067
-#: includes/LknWCGatewayCieloGooglePay.php:612
+#: includes/LknWCGatewayCieloCredit.php:1350
+#: includes/LknWCGatewayCieloDebit.php:3066
+#: includes/LknWCGatewayCieloGooglePay.php:614
 msgid "Return code"
 msgstr ""
 
@@ -2307,790 +2311,790 @@ msgstr ""
 msgid "This description will be used on the transaction invoice. It should be readable and not contain special characters or numbers."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:283
-#: includes/LknWCGatewayCieloDebit.php:459
+#: includes/LknWCGatewayCieloCredit.php:284
+#: includes/LknWCGatewayCieloDebit.php:460
 msgid "Card"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:287
-#: includes/LknWCGatewayCieloDebit.php:463
+#: includes/LknWCGatewayCieloCredit.php:288
+#: includes/LknWCGatewayCieloDebit.php:464
 msgid "Installment payments"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:289
-#: includes/LknWCGatewayCieloDebit.php:465
+#: includes/LknWCGatewayCieloCredit.php:290
+#: includes/LknWCGatewayCieloDebit.php:466
 msgid "Enables installment payments for amounts greater than 10,00 R$"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:291
-#: includes/LknWCGatewayCieloDebit.php:467
+#: includes/LknWCGatewayCieloCredit.php:292
+#: includes/LknWCGatewayCieloDebit.php:468
 msgid "When enabled and using the PRO version of the plugin, an additional tab will appear for advanced installment configuration."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:292
+#: includes/LknWCGatewayCieloCredit.php:293
 msgid "Enable this to allow payment in installments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:294
+#: includes/LknWCGatewayCieloCredit.php:295
 msgid "When enabled, customers can split payments in installments for orders above R$10. Useful for improving conversion."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:298
-#: includes/LknWCGatewayCieloDebit.php:474
+#: includes/LknWCGatewayCieloCredit.php:299
+#: includes/LknWCGatewayCieloDebit.php:475
 msgid "Input placeholders"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:300
-#: includes/LknWCGatewayCieloDebit.php:476
+#: includes/LknWCGatewayCieloCredit.php:301
+#: includes/LknWCGatewayCieloDebit.php:477
 msgid "Enables input placeholders for debit/credit card fields for classic checkout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:302
+#: includes/LknWCGatewayCieloCredit.php:303
 msgid "Displays placeholder text in card input fields to guide users during checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:303
+#: includes/LknWCGatewayCieloCredit.php:304
 msgid "Enable to show example placeholders in credit/debit card fields."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:305
+#: includes/LknWCGatewayCieloCredit.php:306
 msgid "Adds sample text in the card fields to help users understand what information is expected."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:309
-#: includes/LknWCGatewayCieloDebit.php:485
+#: includes/LknWCGatewayCieloCredit.php:310
+#: includes/LknWCGatewayCieloDebit.php:486
 msgid "Nonce verification compatibility mode"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:310
+#: includes/LknWCGatewayCieloCredit.php:311
 msgid "Enable only if your checkout page is facing nonce verification issue"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:311
-#: includes/LknWCGatewayCieloDebit.php:487
+#: includes/LknWCGatewayCieloCredit.php:312
+#: includes/LknWCGatewayCieloDebit.php:488
 msgid "Enable for checkout page validation compatibility"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:314
+#: includes/LknWCGatewayCieloCredit.php:315
 msgid "Only enable if your site has issues validating nonce during checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:316
+#: includes/LknWCGatewayCieloCredit.php:317
 msgid "Use this option if your checkout process fails due to nonce validation errors. Only enable if you know what you are doing."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:320
-#: includes/LknWCGatewayCieloDebit.php:507
+#: includes/LknWCGatewayCieloCredit.php:321
+#: includes/LknWCGatewayCieloDebit.php:508
 msgid "Show animated card"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:322
-#: includes/LknWCGatewayCieloDebit.php:509
+#: includes/LknWCGatewayCieloCredit.php:323
+#: includes/LknWCGatewayCieloDebit.php:510
 msgid "Show animated card during checkout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:323
+#: includes/LknWCGatewayCieloCredit.php:324
 msgid "Displays a card with animations during the order payment checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:325
+#: includes/LknWCGatewayCieloCredit.php:326
 msgid "Displays an animated credit card in the checkout form."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:327
+#: includes/LknWCGatewayCieloCredit.php:328
 msgid "Enhance user experience by showing a dynamic card preview while filling out card details."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:466
-#: includes/LknWCGatewayCieloDebit.php:1048
+#: includes/LknWCGatewayCieloCredit.php:467
+#: includes/LknWCGatewayCieloDebit.php:1049
 msgid "General PRO"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:478
-#: includes/LknWCGatewayCieloDebit.php:1060
+#: includes/LknWCGatewayCieloCredit.php:479
+#: includes/LknWCGatewayCieloDebit.php:1061
 msgid "License"
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:480
-#: includes/LknWCGatewayCieloDebit.php:1062
-msgid "License for Cielo API 3.0 plugin extensions."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:481
 #: includes/LknWCGatewayCieloDebit.php:1063
+msgid "License for Cielo API 3.0 plugin extensions."
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:482
+#: includes/LknWCGatewayCieloDebit.php:1064
 msgid "Enter your Link nacional license key to activate PRO features."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:483
-#: includes/LknWCGatewayCieloCredit.php:498
-#: includes/LknWCGatewayCieloDebit.php:1065
-#: includes/LknWCGatewayCieloDebit.php:1080
+#: includes/LknWCGatewayCieloCredit.php:484
+#: includes/LknWCGatewayCieloCredit.php:499
+#: includes/LknWCGatewayCieloDebit.php:1066
+#: includes/LknWCGatewayCieloDebit.php:1081
 msgid "Save to enable other options."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:489
-#: includes/LknWCGatewayCieloCredit.php:495
-#: includes/LknWCGatewayCieloDebit.php:1071
-#: includes/LknWCGatewayCieloDebit.php:1077
+#: includes/LknWCGatewayCieloCredit.php:490
+#: includes/LknWCGatewayCieloCredit.php:496
+#: includes/LknWCGatewayCieloDebit.php:1072
+#: includes/LknWCGatewayCieloDebit.php:1078
 msgid "Validate License"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:497
-#: includes/LknWCGatewayCieloDebit.php:1079
+#: includes/LknWCGatewayCieloCredit.php:498
+#: includes/LknWCGatewayCieloDebit.php:1080
 msgid "Click the button to validate your license."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:500
-#: includes/LknWCGatewayCieloDebit.php:1082
+#: includes/LknWCGatewayCieloCredit.php:501
+#: includes/LknWCGatewayCieloDebit.php:1083
 msgid "Validates your license key to unlock all PRO features."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:509
-#: includes/LknWCGatewayCieloDebit.php:1091
+#: includes/LknWCGatewayCieloCredit.php:508
+#: includes/LknWCGatewayCieloDebit.php:1090
 msgid "Cardholder Name Field"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:510
+#: includes/LknWCGatewayCieloDebit.php:1092
+msgid "Disable the cardholder name field"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:511
 #: includes/LknWCGatewayCieloDebit.php:1093
-msgid "Disable the cardholder name field"
+msgid "Hide the cardholder name field and query the field from billing details."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:512
 #: includes/LknWCGatewayCieloDebit.php:1094
-msgid "Hide the cardholder name field and query the field from billing details."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:513
-#: includes/LknWCGatewayCieloDebit.php:1095
 msgid "Enable this option if you want to use the billing name instead of collecting the cardholder name separately."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:516
-#: includes/LknWCGatewayCieloDebit.php:1098
+#: includes/LknWCGatewayCieloCredit.php:515
+#: includes/LknWCGatewayCieloDebit.php:1097
 msgid "Disables the name input and uses the billing name instead."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:522
-#: includes/LknWCGatewayCieloDebit.php:1104
+#: includes/LknWCGatewayCieloCredit.php:521
+#: includes/LknWCGatewayCieloDebit.php:1103
 msgid "Validation Compatibility Mode"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:523
+#: includes/LknWCGatewayCieloDebit.php:1105
+msgid "Compatibility mode that prevents duplicate validation messages"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:524
 #: includes/LknWCGatewayCieloDebit.php:1106
-msgid "Compatibility mode that prevents duplicate validation messages"
+msgid "Enable only if you experience duplicate messages on the payment page."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:525
 #: includes/LknWCGatewayCieloDebit.php:1107
-msgid "Enable only if you experience duplicate messages on the payment page."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:526
-#: includes/LknWCGatewayCieloDebit.php:1108
 msgid "Use this setting if your theme or plugins interfere with WooCommerce form validation."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:529
-#: includes/LknWCGatewayCieloDebit.php:1111
+#: includes/LknWCGatewayCieloCredit.php:528
+#: includes/LknWCGatewayCieloDebit.php:1110
 msgid "Avoids duplicated validation warnings during checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:535
-#: includes/LknWCGatewayCieloCredit.php:2046
-#: includes/LknWCGatewayCieloCredit.php:2063
-#: includes/LknWCGatewayCieloDebit.php:1117
-#: includes/LknWCGatewayCieloDebit.php:3525
-#: includes/LknWCGatewayCieloDebit.php:3542
+#: includes/LknWCGatewayCieloCredit.php:534
+#: includes/LknWCGatewayCieloCredit.php:2045
+#: includes/LknWCGatewayCieloCredit.php:2062
+#: includes/LknWCGatewayCieloDebit.php:1116
+#: includes/LknWCGatewayCieloDebit.php:3524
+#: includes/LknWCGatewayCieloDebit.php:3541
 msgid "Capture"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:536
+#: includes/LknWCGatewayCieloDebit.php:1118
+msgid "Enable automatic capture for payments"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:537
 #: includes/LknWCGatewayCieloDebit.php:1119
-msgid "Enable automatic capture for payments"
+msgid "If disabled, payments will only be authorized and must be captured manually."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:538
 #: includes/LknWCGatewayCieloDebit.php:1120
-msgid "If disabled, payments will only be authorized and must be captured manually."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:539
-#: includes/LknWCGatewayCieloDebit.php:1121
 msgid "Enable to automatically capture the amount upon transaction authorization."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:542
-#: includes/LknWCGatewayCieloDebit.php:1124
+#: includes/LknWCGatewayCieloCredit.php:541
+#: includes/LknWCGatewayCieloDebit.php:1123
 msgid "Automatically captures the payment once authorized by Cielo."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:548
-#: includes/LknWCGatewayCieloDebit.php:580
+#: includes/LknWCGatewayCieloCredit.php:547
+#: includes/LknWCGatewayCieloDebit.php:581
 msgid "Online Card Validation"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:550
-#: includes/LknWCGatewayCieloDebit.php:583
+#: includes/LknWCGatewayCieloCredit.php:549
+#: includes/LknWCGatewayCieloDebit.php:584
 msgid "Enables online BIN validation via Cielo API 3.0 (Requires Cielo BIN functionality enabled)."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:551
-#: includes/LknWCGatewayCieloDebit.php:584
+#: includes/LknWCGatewayCieloCredit.php:550
+#: includes/LknWCGatewayCieloDebit.php:585
 msgid "Check this if your Cielo account supports online brand validation (BIN lookup)."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:554
-#: includes/LknWCGatewayCieloDebit.php:588
+#: includes/LknWCGatewayCieloCredit.php:553
+#: includes/LknWCGatewayCieloDebit.php:589
 msgid "Performs card brand validation using Cielo’s BIN database."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:576
-#: includes/LknWCGatewayCieloDebit.php:1146
+#: includes/LknWCGatewayCieloCredit.php:575
+#: includes/LknWCGatewayCieloDebit.php:1145
 msgid "Minimum Installment Value"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:577
+#: includes/LknWCGatewayCieloDebit.php:1147
+msgid "Sets the minimum accepted installment value. Cielo does not accept installments lower than R$ 5.00. Use a comma (,) to separate cents."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:578
 #: includes/LknWCGatewayCieloDebit.php:1148
-msgid "Sets the minimum accepted installment value. Cielo does not accept installments lower than R$ 5.00. Use a comma (,) to separate cents."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:579
-#: includes/LknWCGatewayCieloDebit.php:1149
 msgid "Recommended minimum is R$ 5.00. Enter the value in Brazilian format (e.g., 5,00)."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:582
-#: includes/LknWCGatewayCieloDebit.php:1152
+#: includes/LknWCGatewayCieloCredit.php:581
+#: includes/LknWCGatewayCieloDebit.php:1151
 msgid "Defines the lowest possible value for each installment. Required by Cielo."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:588
-#: includes/LknWCGatewayCieloDebit.php:1175
+#: includes/LknWCGatewayCieloCredit.php:587
+#: includes/LknWCGatewayCieloDebit.php:1174
 msgid "Set Installment Limit"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:589
+#: includes/LknWCGatewayCieloDebit.php:1176
+msgid "Sets a maximum number of installments. Only certain brands accept more than 12x."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:590
 #: includes/LknWCGatewayCieloDebit.php:1177
-msgid "Sets a maximum number of installments. Only certain brands accept more than 12x."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:591
-#: includes/LknWCGatewayCieloDebit.php:1178
 msgid "Choose the highest number of installments allowed for card payments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:595
-#: includes/LknWCGatewayCieloDebit.php:1182
+#: includes/LknWCGatewayCieloCredit.php:594
+#: includes/LknWCGatewayCieloDebit.php:1181
 msgid "Maximum number of times the purchase can be split into installments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:601
-#: includes/LknWCGatewayCieloDebit.php:1158
+#: includes/LknWCGatewayCieloCredit.php:600
+#: includes/LknWCGatewayCieloDebit.php:1157
 msgid "Installment Settings"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:603
+#: includes/LknWCGatewayCieloDebit.php:1160
+msgid "Select the option interest or discount. Save to continue configuration."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:604
 #: includes/LknWCGatewayCieloDebit.php:1161
-msgid "Select the option interest or discount. Save to continue configuration."
+msgid "Allows the user to select discount or interest on credit card installments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:605
-#: includes/LknWCGatewayCieloDebit.php:1162
-msgid "Allows the user to select discount or interest on credit card installments."
+#: includes/LknWCGatewayCieloCredit.php:606
+#: includes/LknWCGatewayCieloDebit.php:1163
+msgid "Interest"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:607
 #: includes/LknWCGatewayCieloDebit.php:1164
-msgid "Interest"
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:608
-#: includes/LknWCGatewayCieloDebit.php:1165
 msgid "Discount"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:612
-#: includes/LknWCGatewayCieloDebit.php:1169
+#: includes/LknWCGatewayCieloCredit.php:611
+#: includes/LknWCGatewayCieloDebit.php:1168
 msgid "Defines whether the installment will apply interest or offer a discount. Save to load more settings."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:618
-#: includes/LknWCGatewayCieloCredit.php:645
-#: includes/LknWCGatewayCieloDebit.php:1188
-#: includes/LknWCGatewayCieloDebit.php:1215
+#: includes/LknWCGatewayCieloCredit.php:617
+#: includes/LknWCGatewayCieloCredit.php:644
+#: includes/LknWCGatewayCieloDebit.php:1187
+#: includes/LknWCGatewayCieloDebit.php:1214
 msgid "Installment Interest"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:619
+#: includes/LknWCGatewayCieloDebit.php:1189
+msgid "Allows payment with interest in installments. Save to continue configuration."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:620
 #: includes/LknWCGatewayCieloDebit.php:1190
-msgid "Allows payment with interest in installments. Save to continue configuration."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:621
-#: includes/LknWCGatewayCieloDebit.php:1191
 msgid "Enable to allow interest to be charged on installment payments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:624
-#: includes/LknWCGatewayCieloDebit.php:1194
+#: includes/LknWCGatewayCieloCredit.php:623
+#: includes/LknWCGatewayCieloDebit.php:1193
 msgid "Applies an interest rate to each installment. Use this if you want to charge extra per installment."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:630
-#: includes/LknWCGatewayCieloDebit.php:1200
+#: includes/LknWCGatewayCieloCredit.php:629
+#: includes/LknWCGatewayCieloDebit.php:1199
 msgid "Discount on Installments"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:631
+#: includes/LknWCGatewayCieloDebit.php:1201
+msgid "Enables payment with discount on installments."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:632
 #: includes/LknWCGatewayCieloDebit.php:1202
-msgid "Enables payment with discount on installments."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:633
-#: includes/LknWCGatewayCieloDebit.php:1203
 msgid "Enable to give a discount when the customer chooses to pay in installments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:636
-#: includes/LknWCGatewayCieloDebit.php:1206
+#: includes/LknWCGatewayCieloCredit.php:635
+#: includes/LknWCGatewayCieloDebit.php:1205
 msgid "Applies a discount per installment when selected. Useful to encourage multi-payment options."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:647
-#: includes/LknWCGatewayCieloDebit.php:1217
+#: includes/LknWCGatewayCieloCredit.php:646
+#: includes/LknWCGatewayCieloDebit.php:1216
 msgid "Defines the interest rate per installment in percentage. Only numbers are accepted. E.g., enter 10 for 10% interest, leave blank or enter zero for no interest."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:649
-#: includes/LknWCGatewayCieloDebit.php:1219
+#: includes/LknWCGatewayCieloCredit.php:648
+#: includes/LknWCGatewayCieloDebit.php:1218
 msgid "Interest applied to each installment."
 msgstr ""
 
 #. translators: %d is the number of installments (e.g., 2x, 3x, etc.)
-#: includes/LknWCGatewayCieloCredit.php:656
-#: includes/LknWCGatewayCieloDebit.php:1226
+#: includes/LknWCGatewayCieloCredit.php:655
+#: includes/LknWCGatewayCieloDebit.php:1225
 #, php-format
 msgid "Interest applied when customer selects to pay in %dx. Leave 0 for no interest."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:665
-#: includes/LknWCGatewayCieloDebit.php:1235
+#: includes/LknWCGatewayCieloCredit.php:664
+#: includes/LknWCGatewayCieloDebit.php:1234
 msgid "Installment Discount"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:667
-#: includes/LknWCGatewayCieloDebit.php:1237
+#: includes/LknWCGatewayCieloCredit.php:666
+#: includes/LknWCGatewayCieloDebit.php:1236
 msgid "Defines the discount rate per installment in percentage. Only numbers are accepted. E.g., enter 10 for 10% discount, leave blank or enter zero for no discount."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:669
-#: includes/LknWCGatewayCieloDebit.php:1239
+#: includes/LknWCGatewayCieloCredit.php:668
+#: includes/LknWCGatewayCieloDebit.php:1238
 msgid "Discount applied to each installment."
 msgstr ""
 
 #. translators: %d is the number of installments (e.g., 2x, 3x, etc.)
-#: includes/LknWCGatewayCieloCredit.php:677
-#: includes/LknWCGatewayCieloDebit.php:1247
+#: includes/LknWCGatewayCieloCredit.php:676
+#: includes/LknWCGatewayCieloDebit.php:1246
 #, php-format
 msgid "Discount applied when customer selects to pay in %dx. Leave 0 for no discount."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:688
-#: includes/LknWCGatewayCieloDebit.php:1258
+#: includes/LknWCGatewayCieloCredit.php:687
+#: includes/LknWCGatewayCieloDebit.php:1257
 msgid "Extras"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:693
-#: includes/LknWCGatewayCieloDebit.php:1263
+#: includes/LknWCGatewayCieloCredit.php:692
+#: includes/LknWCGatewayCieloDebit.php:1262
 msgid "Layout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:695
-#: includes/LknWCGatewayCieloCredit.php:703
-#: includes/LknWCGatewayCieloDebit.php:1266
-#: includes/LknWCGatewayCieloDebit.php:1275
+#: includes/LknWCGatewayCieloCredit.php:694
+#: includes/LknWCGatewayCieloCredit.php:702
+#: includes/LknWCGatewayCieloDebit.php:1265
+#: includes/LknWCGatewayCieloDebit.php:1274
 msgid "Choose the layout style for the checkout page."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:696
+#: includes/LknWCGatewayCieloCredit.php:695
 msgid "Select between Modern Version and Standard Version for the checkout layout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:698
+#: includes/LknWCGatewayCieloCredit.php:697
 msgid "Modern Version"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:699
-#: includes/LknWCGatewayCieloDebit.php:1269
+#: includes/LknWCGatewayCieloCredit.php:698
+#: includes/LknWCGatewayCieloDebit.php:1268
 msgid "Standard Version"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:709
-#: includes/LknWCGatewayCieloDebit.php:1281
+#: includes/LknWCGatewayCieloCredit.php:708
+#: includes/LknWCGatewayCieloDebit.php:1280
 msgid "Show card brand icons"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:710
+#: includes/LknWCGatewayCieloDebit.php:1282
+msgid "Enable display of card brand icons"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:711
 #: includes/LknWCGatewayCieloDebit.php:1283
-msgid "Enable display of card brand icons"
+msgid "Show or hide card brand icons on the checkout page."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:712
 #: includes/LknWCGatewayCieloDebit.php:1284
-msgid "Show or hide card brand icons on the checkout page."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:713
-#: includes/LknWCGatewayCieloDebit.php:1285
 msgid "Enable to display card brand icons on the checkout page."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:716
-#: includes/LknWCGatewayCieloDebit.php:1288
+#: includes/LknWCGatewayCieloCredit.php:715
+#: includes/LknWCGatewayCieloDebit.php:1287
 msgid "Allows you to show or hide card brand icons on the checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:722
-#: includes/LknWCGatewayCieloDebit.php:1294
+#: includes/LknWCGatewayCieloCredit.php:721
+#: includes/LknWCGatewayCieloDebit.php:1293
 msgid "Additional CSS"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:723
+#: includes/LknWCGatewayCieloDebit.php:1295
+msgid "Add custom CSS to style credit and debit card fields on the checkout page."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:724
 #: includes/LknWCGatewayCieloDebit.php:1296
-msgid "Add custom CSS to style credit and debit card fields on the checkout page."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:725
-#: includes/LknWCGatewayCieloDebit.php:1297
 msgid "This setting allows you to inject custom CSS to style the credit and debit card fields in the checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:727
-#: includes/LknWCGatewayCieloDebit.php:1299
+#: includes/LknWCGatewayCieloCredit.php:726
+#: includes/LknWCGatewayCieloDebit.php:1298
 msgid "Customize visual appearance of card input fields using your own CSS rules."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:736
-#: includes/LknWCGatewayCieloDebit.php:1308
+#: includes/LknWCGatewayCieloCredit.php:735
+#: includes/LknWCGatewayCieloDebit.php:1307
 msgid "Select what status should be set for the order once the payment is confirmed."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:745
-#: includes/LknWCGatewayCieloDebit.php:1317
+#: includes/LknWCGatewayCieloCredit.php:744
+#: includes/LknWCGatewayCieloDebit.php:1316
 msgid "Choose the status WooCommerce should apply after a successful payment confirmation."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:751
-#: includes/LknWCGatewayCieloDebit.php:1323
+#: includes/LknWCGatewayCieloCredit.php:750
+#: includes/LknWCGatewayCieloDebit.php:1322
 msgid "Automatic Refund on Cancellation"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:752
+#: includes/LknWCGatewayCieloDebit.php:1324
+msgid "Enable automatic refund when the order is cancelled"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:753
 #: includes/LknWCGatewayCieloDebit.php:1325
-msgid "Enable automatic refund when the order is cancelled"
+msgid "If enabled, WooCommerce automatically refunds the full amount through this gateway when an order is cancelled."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:754
 #: includes/LknWCGatewayCieloDebit.php:1326
-msgid "If enabled, WooCommerce automatically refunds the full amount through this gateway when an order is cancelled."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:755
-#: includes/LknWCGatewayCieloDebit.php:1327
 msgid "Refunds the customer automatically when an order is moved to the cancelled status."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:758
-#: includes/LknWCGatewayCieloDebit.php:1330
+#: includes/LknWCGatewayCieloCredit.php:757
+#: includes/LknWCGatewayCieloDebit.php:1329
 msgid "Issues a full refund through Cielo when the order is cancelled."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:764
-#: includes/LknWCGatewayCieloDebit.php:1336
+#: includes/LknWCGatewayCieloCredit.php:763
+#: includes/LknWCGatewayCieloDebit.php:1335
 msgid "Autocomplete Orders"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:765
+#: includes/LknWCGatewayCieloDebit.php:1337
+msgid "Defines if the order should be completed automatically based on product type."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:766
 #: includes/LknWCGatewayCieloDebit.php:1338
-msgid "Defines if the order should be completed automatically based on product type."
+msgid "Setting to set the order status after payment confirmation according to the product type. None: follow default settings or full payment status."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:767
-#: includes/LknWCGatewayCieloDebit.php:1339
-msgid "Setting to set the order status after payment confirmation according to the product type. None: follow default settings or full payment status."
+#: includes/LknWCGatewayCieloCredit.php:769
+#: includes/LknWCGatewayCieloDebit.php:1341
+msgid "None"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:770
 #: includes/LknWCGatewayCieloDebit.php:1342
-msgid "None"
+msgid "Virtual Orders"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:771
 #: includes/LknWCGatewayCieloDebit.php:1343
-msgid "Virtual Orders"
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:772
-#: includes/LknWCGatewayCieloDebit.php:1344
 msgid "Virtual & Downloadable Orders"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:775
-#: includes/LknWCGatewayCieloDebit.php:1347
+#: includes/LknWCGatewayCieloCredit.php:774
+#: includes/LknWCGatewayCieloDebit.php:1346
 msgid "Allows automatic completion of orders based on the type of products being sold."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:781
-#: includes/LknWCGatewayCieloDebit.php:1353
+#: includes/LknWCGatewayCieloCredit.php:780
+#: includes/LknWCGatewayCieloDebit.php:1352
 msgid "Elementor Checkout Compatibility Mode"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:782
+#: includes/LknWCGatewayCieloDebit.php:1354
+msgid "Compatibility mode for WooCommerce checkout using Elementor"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:783
 #: includes/LknWCGatewayCieloDebit.php:1355
-msgid "Compatibility mode for WooCommerce checkout using Elementor"
+msgid "Enable only if you use Elementor checkout. This setting is crucial for plugin functionality in this context."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:784
 #: includes/LknWCGatewayCieloDebit.php:1356
-msgid "Enable only if you use Elementor checkout. This setting is crucial for plugin functionality in this context."
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:785
-#: includes/LknWCGatewayCieloDebit.php:1357
 msgid "Compatibility with Elementor’s custom checkout layout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:788
-#: includes/LknWCGatewayCieloDebit.php:1360
+#: includes/LknWCGatewayCieloCredit.php:787
+#: includes/LknWCGatewayCieloDebit.php:1359
 msgid "Activate this only when your checkout is built with Elementor to avoid layout or JS issues."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:794
+#: includes/LknWCGatewayCieloCredit.php:793
 msgid "Zero Auth Validation"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:796
+#: includes/LknWCGatewayCieloCredit.php:795
 msgid "Enables Zero Auth validation (Requires enabling the Zero Auth feature on Cielo)."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:797
+#: includes/LknWCGatewayCieloCredit.php:796
 msgid "Zero Auth allows validation of a card without charging the user."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:800
+#: includes/LknWCGatewayCieloCredit.php:799
 msgid "Use this if your business process needs to verify card validity before an actual charge."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:807
+#: includes/LknWCGatewayCieloCredit.php:806
 msgid "Retry payments on subscriptions"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:811
+#: includes/LknWCGatewayCieloCredit.php:810
 msgid "Enables retry for subscription payments in case of"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:813
+#: includes/LknWCGatewayCieloCredit.php:812
 msgid "reversible errors of type."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:815
+#: includes/LknWCGatewayCieloCredit.php:814
 msgid "Automatically attempts to charge again when Cielo returns a reversible error on subscriptions."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:818
+#: includes/LknWCGatewayCieloCredit.php:817
 msgid "Useful to reduce failed subscription payments due to temporary issues like insufficient funds or communication problems."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:824
+#: includes/LknWCGatewayCieloCredit.php:823
 msgid "Retry interval"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:826
+#: includes/LknWCGatewayCieloCredit.php:825
 msgid "Set the time in hours until the second payment attempt. If it fails again, a third attempt will not be made."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:827
+#: includes/LknWCGatewayCieloCredit.php:826
 msgid "Defines the waiting time between the first and second attempt when a reversible error occurs during subscription renewal."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:833
+#: includes/LknWCGatewayCieloCredit.php:832
 msgid "Enter the number of hours to wait before retrying a failed payment due to reversible error."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1026
+#: includes/LknWCGatewayCieloCredit.php:1025
+#: includes/LknWCGatewayCieloCredit.php:1061
 #: includes/LknWCGatewayCieloCredit.php:1062
-#: includes/LknWCGatewayCieloCredit.php:1063
-#: includes/LknWCGatewayCieloDebit.php:2105
+#: includes/LknWCGatewayCieloDebit.php:2104
+#: includes/LknWCGatewayCieloDebit.php:2358
 #: includes/LknWCGatewayCieloDebit.php:2359
-#: includes/LknWCGatewayCieloDebit.php:2360
-#: includes/LknWCGatewayCieloGooglePay.php:440
-#: includes/LknWCGatewayCieloGooglePay.php:441
+#: includes/LknWCGatewayCieloGooglePay.php:442
+#: includes/LknWCGatewayCieloGooglePay.php:443
 msgid "Nonce verification failed, try reloading the page"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1114
-#: includes/LknWCGatewayCieloCredit.php:1780
-#: includes/LknWCGatewayCieloDebit.php:2468
-#: includes/LknWCGatewayCieloDebit.php:3131
+#: includes/LknWCGatewayCieloCredit.php:1113
+#: includes/LknWCGatewayCieloCredit.php:1779
+#: includes/LknWCGatewayCieloDebit.php:2467
+#: includes/LknWCGatewayCieloDebit.php:3130
 msgid "Card Holder Name is required!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1130
-#: includes/LknWCGatewayCieloCredit.php:1753
-#: includes/LknWCGatewayCieloDebit.php:2484
-#: includes/LknWCGatewayCieloDebit.php:3275
+#: includes/LknWCGatewayCieloCredit.php:1129
+#: includes/LknWCGatewayCieloCredit.php:1752
+#: includes/LknWCGatewayCieloDebit.php:2483
+#: includes/LknWCGatewayCieloDebit.php:3274
 msgid "Cards starting with 0 are not accepted"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1144
-#: includes/LknWCGatewayCieloCredit.php:1767
+#: includes/LknWCGatewayCieloCredit.php:1143
+#: includes/LknWCGatewayCieloCredit.php:1766
 msgid "Credit Card number is invalid!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1158
-#: includes/LknWCGatewayCieloCredit.php:1812
-#: includes/LknWCGatewayCieloCredit.php:1824
-#: includes/LknWCGatewayCieloCredit.php:1833
-#: includes/LknWCGatewayCieloCredit.php:1842
-#: includes/LknWCGatewayCieloCredit.php:1863
-#: includes/LknWCGatewayCieloDebit.php:2512
-#: includes/LknWCGatewayCieloDebit.php:3327
+#: includes/LknWCGatewayCieloCredit.php:1157
+#: includes/LknWCGatewayCieloCredit.php:1811
+#: includes/LknWCGatewayCieloCredit.php:1823
+#: includes/LknWCGatewayCieloCredit.php:1832
+#: includes/LknWCGatewayCieloCredit.php:1841
+#: includes/LknWCGatewayCieloCredit.php:1862
+#: includes/LknWCGatewayCieloDebit.php:2511
+#: includes/LknWCGatewayCieloDebit.php:3326
 msgid "Expiration date is invalid!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1172
-#: includes/LknWCGatewayCieloCredit.php:1891
-#: includes/LknWCGatewayCieloDebit.php:2526
-#: includes/LknWCGatewayCieloDebit.php:3351
+#: includes/LknWCGatewayCieloCredit.php:1171
+#: includes/LknWCGatewayCieloCredit.php:1890
+#: includes/LknWCGatewayCieloDebit.php:2525
+#: includes/LknWCGatewayCieloDebit.php:3350
 msgid "CVV is invalid!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1186
-#: includes/LknWCGatewayCieloCredit.php:1200
-#: includes/LknWCGatewayCieloDebit.php:2540
-#: includes/LknWCGatewayCieloDebit.php:2554
+#: includes/LknWCGatewayCieloCredit.php:1185
+#: includes/LknWCGatewayCieloCredit.php:1199
+#: includes/LknWCGatewayCieloDebit.php:2539
+#: includes/LknWCGatewayCieloDebit.php:2553
 msgid "Invalid Cielo API 3.0 credentials."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1289
-#: includes/LknWCGatewayCieloDebit.php:2957
-#: includes/LknWCGatewayCieloGooglePay.php:534
+#: includes/LknWCGatewayCieloCredit.php:1288
+#: includes/LknWCGatewayCieloDebit.php:2956
+#: includes/LknWCGatewayCieloGooglePay.php:536
 msgid "Order payment failed. Please review the gateway settings."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1330
-#: includes/LknWCGatewayCieloDebit.php:3051
-#: includes/LknWCGatewayCieloGooglePay.php:600
+#: includes/LknWCGatewayCieloCredit.php:1329
+#: includes/LknWCGatewayCieloDebit.php:3050
+#: includes/LknWCGatewayCieloGooglePay.php:602
 msgid "Payment completed successfully. Payment id:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1346
-#: includes/LknWCGatewayCieloDebit.php:2616
+#: includes/LknWCGatewayCieloCredit.php:1345
+#: includes/LknWCGatewayCieloDebit.php:2615
 msgid "Installments quantity"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1441
-#: includes/LknWCGatewayCieloDebit.php:3088
-#: includes/LknWCGatewayCieloGooglePay.php:631
+#: includes/LknWCGatewayCieloCredit.php:1440
+#: includes/LknWCGatewayCieloDebit.php:3087
+#: includes/LknWCGatewayCieloGooglePay.php:633
 msgid "Please contact Cielo for further assistance."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1451
-#: includes/LknWCGatewayCieloCredit.php:1471
-#: includes/LknWCGatewayCieloDebit.php:3098
-#: includes/LknWCGatewayCieloDebit.php:3115
+#: includes/LknWCGatewayCieloCredit.php:1450
+#: includes/LknWCGatewayCieloCredit.php:1470
+#: includes/LknWCGatewayCieloDebit.php:3097
+#: includes/LknWCGatewayCieloDebit.php:3114
 msgid "Order payment failed. Make sure your credit card is valid."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1637
-#: includes/LknWCGatewayCieloDebit.php:3157
-#: includes/LknWCGatewayCieloGooglePay.php:681
+#: includes/LknWCGatewayCieloCredit.php:1636
+#: includes/LknWCGatewayCieloDebit.php:3156
+#: includes/LknWCGatewayCieloGooglePay.php:683
 msgid "You do not have permission to process refunds."
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:1660
+#: includes/LknWCGatewayCieloDebit.php:3181
+msgid "Failed to query transaction status"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:1661
 #: includes/LknWCGatewayCieloDebit.php:3182
-msgid "Failed to query transaction status"
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:1662
-#: includes/LknWCGatewayCieloDebit.php:3183
 msgid "Failed to query transaction status. Please try again."
 msgstr ""
 
+#: includes/LknWCGatewayCieloCredit.php:1679
 #: includes/LknWCGatewayCieloCredit.php:1680
-#: includes/LknWCGatewayCieloCredit.php:1681
+#: includes/LknWCGatewayCieloDebit.php:3201
 #: includes/LknWCGatewayCieloDebit.php:3202
-#: includes/LknWCGatewayCieloDebit.php:3203
 msgid "Partial refund not allowed for non-captured transactions"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1694
-#: includes/LknWCGatewayCieloDebit.php:3216
-#: includes/LknWCGatewayCieloGooglePay.php:701
+#: includes/LknWCGatewayCieloCredit.php:1693
+#: includes/LknWCGatewayCieloDebit.php:3215
+#: includes/LknWCGatewayCieloGooglePay.php:703
 msgid "Order refund blocked: insufficient permissions"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1709
-#: includes/LknWCGatewayCieloCredit.php:1724
-#: includes/LknWCGatewayCieloDebit.php:3231
-#: includes/LknWCGatewayCieloDebit.php:3246
-#: includes/LknWCGatewayCieloGooglePay.php:716
-#: includes/LknWCGatewayCieloGooglePay.php:731
+#: includes/LknWCGatewayCieloCredit.php:1708
+#: includes/LknWCGatewayCieloCredit.php:1723
+#: includes/LknWCGatewayCieloDebit.php:3230
+#: includes/LknWCGatewayCieloDebit.php:3245
+#: includes/LknWCGatewayCieloGooglePay.php:718
+#: includes/LknWCGatewayCieloGooglePay.php:733
 msgid "Order refund failed, payment id:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1711
-#: includes/LknWCGatewayCieloDebit.php:3233
+#: includes/LknWCGatewayCieloCredit.php:1710
+#: includes/LknWCGatewayCieloDebit.php:3232
 msgid "Refund failed. Please try again later."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1716
-#: includes/LknWCGatewayCieloDebit.php:3238
-#: includes/LknWCGatewayCieloGooglePay.php:723
+#: includes/LknWCGatewayCieloCredit.php:1715
+#: includes/LknWCGatewayCieloDebit.php:3237
+#: includes/LknWCGatewayCieloGooglePay.php:725
 msgid "Order refunded, payment id:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1726
-#: includes/LknWCGatewayCieloDebit.php:3248
+#: includes/LknWCGatewayCieloCredit.php:1725
+#: includes/LknWCGatewayCieloDebit.php:3247
 msgid "Refund processing failed. Please check the transaction status."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1741
+#: includes/LknWCGatewayCieloCredit.php:1740
 msgid "Credit Card number is required!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1801
-#: includes/LknWCGatewayCieloDebit.php:3306
+#: includes/LknWCGatewayCieloCredit.php:1800
+#: includes/LknWCGatewayCieloDebit.php:3305
 msgid "Expiration date is required!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1854
+#: includes/LknWCGatewayCieloCredit.php:1853
 msgid "Credit card is expired!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:1882
-#: includes/LknWCGatewayCieloDebit.php:3344
+#: includes/LknWCGatewayCieloCredit.php:1881
+#: includes/LknWCGatewayCieloDebit.php:3343
 msgid "CVV is required!"
+msgstr ""
+
+#: includes/LknWCGatewayCieloCredit.php:2039
+#: includes/LknWCGatewayCieloDebit.php:3518
+msgid "Please enter a valid amount to capture. The value cannot be below 0 or above the total order amount."
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:2040
 #: includes/LknWCGatewayCieloDebit.php:3519
-msgid "Please enter a valid amount to capture. The value cannot be below 0 or above the total order amount."
+msgid "Confirm capture of"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:2041
 #: includes/LknWCGatewayCieloDebit.php:3520
-msgid "Confirm capture of"
+msgid "A refund will be processed of"
 msgstr ""
 
 #: includes/LknWCGatewayCieloCredit.php:2042
 #: includes/LknWCGatewayCieloDebit.php:3521
-msgid "A refund will be processed of"
-msgstr ""
-
-#: includes/LknWCGatewayCieloCredit.php:2043
-#: includes/LknWCGatewayCieloDebit.php:3522
 #: resources/js/debitCard/lkn-dc-script-prd.js:43
 #: resources/js/debitCard/lkn-dc-script-sdb.js:44
 #: resources/js/frontend/lkn-dc-script-prd.js:36
@@ -3100,117 +3104,117 @@ msgstr ""
 msgid "Processing..."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2044
-#: includes/LknWCGatewayCieloDebit.php:3523
+#: includes/LknWCGatewayCieloCredit.php:2043
+#: includes/LknWCGatewayCieloDebit.php:3522
 #: resources/js/analytics/lknCieloAnalyticsCompiled.js:2
 msgid "Error:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2045
-#: includes/LknWCGatewayCieloDebit.php:3524
+#: includes/LknWCGatewayCieloCredit.php:2044
+#: includes/LknWCGatewayCieloDebit.php:3523
 msgid "Error processing capture."
 msgstr ""
 
 #. translators: %s is the maximum amount that can be captured
-#: includes/LknWCGatewayCieloCredit.php:2048
-#: includes/LknWCGatewayCieloDebit.php:3527
+#: includes/LknWCGatewayCieloCredit.php:2047
+#: includes/LknWCGatewayCieloDebit.php:3526
 #, php-format
 msgid "Warning: The capture amount cannot exceed %s. Lower amounts generate automatic refund for the difference. Once processed, the capture cannot be changed or repeated for this order."
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2054
-#: includes/LknWCGatewayCieloDebit.php:3533
+#: includes/LknWCGatewayCieloCredit.php:2053
+#: includes/LknWCGatewayCieloDebit.php:3532
 msgid "Amount to capture:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2076
-#: includes/LknWCGatewayCieloDebit.php:3557
+#: includes/LknWCGatewayCieloCredit.php:2075
+#: includes/LknWCGatewayCieloDebit.php:3556
 msgid "Pro version is not active"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2081
-#: includes/LknWCGatewayCieloDebit.php:3562
+#: includes/LknWCGatewayCieloCredit.php:2080
+#: includes/LknWCGatewayCieloDebit.php:3561
 msgid "Security verification failed"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2094
-#: includes/LknWCGatewayCieloDebit.php:3575
+#: includes/LknWCGatewayCieloCredit.php:2093
+#: includes/LknWCGatewayCieloDebit.php:3574
 msgid "Required data not provided"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2104
-#: includes/LknWCGatewayCieloDebit.php:3585
+#: includes/LknWCGatewayCieloCredit.php:2103
+#: includes/LknWCGatewayCieloDebit.php:3584
 msgid "Incorrect payment gateway"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2110
-#: includes/LknWCGatewayCieloDebit.php:3591
+#: includes/LknWCGatewayCieloCredit.php:2109
+#: includes/LknWCGatewayCieloDebit.php:3590
 msgid "Partial capture is only available for orders with manual capture"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2116
-#: includes/LknWCGatewayCieloCredit.php:2124
-#: includes/LknWCGatewayCieloDebit.php:3597
-#: includes/LknWCGatewayCieloDebit.php:3605
+#: includes/LknWCGatewayCieloCredit.php:2115
+#: includes/LknWCGatewayCieloCredit.php:2123
+#: includes/LknWCGatewayCieloDebit.php:3596
+#: includes/LknWCGatewayCieloDebit.php:3604
 msgid "Partial capture has already been performed for this order"
 msgstr ""
 
 #. translators: %1$s is the captured amount, %2$s is the total order amount
-#: includes/LknWCGatewayCieloCredit.php:2151
-#: includes/LknWCGatewayCieloDebit.php:3632
+#: includes/LknWCGatewayCieloCredit.php:2150
+#: includes/LknWCGatewayCieloDebit.php:3631
 #, php-format
 msgid "Automatic refund due to partial capture. Captured: %1$s of %2$s"
 msgstr ""
 
 #. translators: %s is the refund error message
-#: includes/LknWCGatewayCieloCredit.php:2163
-#: includes/LknWCGatewayCieloDebit.php:3644
+#: includes/LknWCGatewayCieloCredit.php:2162
+#: includes/LknWCGatewayCieloDebit.php:3643
 #, php-format
 msgid "Capture completed but failed to create refund: %s"
 msgstr ""
 
 #. translators: %1$s is the gateway ID, %2$s is the captured amount, %3$s is the refunded amount
-#: includes/LknWCGatewayCieloCredit.php:2179
-#: includes/LknWCGatewayCieloDebit.php:3660
+#: includes/LknWCGatewayCieloCredit.php:2178
+#: includes/LknWCGatewayCieloDebit.php:3659
 #, php-format
 msgid "[%1$s] Partial capture completed. Captured amount: %2$s. Refunded amount: %3$s"
 msgstr ""
 
 #. translators: %s is the captured amount
-#: includes/LknWCGatewayCieloCredit.php:2190
-#: includes/LknWCGatewayCieloDebit.php:3671
+#: includes/LknWCGatewayCieloCredit.php:2189
+#: includes/LknWCGatewayCieloDebit.php:3670
 #, php-format
 msgid "Partial capture of %s completed successfully!"
 msgstr ""
 
 #. translators: %s is the refunded amount
-#: includes/LknWCGatewayCieloCredit.php:2197
-#: includes/LknWCGatewayCieloDebit.php:3678
+#: includes/LknWCGatewayCieloCredit.php:2196
+#: includes/LknWCGatewayCieloDebit.php:3677
 #, php-format
 msgid "Refund of %s processed."
 msgstr ""
 
 #. translators: %s is the error message
-#: includes/LknWCGatewayCieloCredit.php:2244
-#: includes/LknWCGatewayCieloDebit.php:3725
+#: includes/LknWCGatewayCieloCredit.php:2243
+#: includes/LknWCGatewayCieloDebit.php:3724
 #, php-format
 msgid "Error in partial capture: %s"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2340
-#: includes/LknWCGatewayCieloDebit.php:3821
+#: includes/LknWCGatewayCieloCredit.php:2339
+#: includes/LknWCGatewayCieloDebit.php:3820
 msgid "Partial capture completed successfully. Captured amount:"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2359
-#: includes/LknWCGatewayCieloCredit.php:2363
-#: includes/LknWCGatewayCieloDebit.php:3839
-#: includes/LknWCGatewayCieloDebit.php:3843
+#: includes/LknWCGatewayCieloCredit.php:2358
+#: includes/LknWCGatewayCieloCredit.php:2362
+#: includes/LknWCGatewayCieloDebit.php:3838
+#: includes/LknWCGatewayCieloDebit.php:3842
 msgid "Unknown error in partial capture"
 msgstr ""
 
-#: includes/LknWCGatewayCieloCredit.php:2369
-#: includes/LknWCGatewayCieloDebit.php:3849
+#: includes/LknWCGatewayCieloCredit.php:2368
+#: includes/LknWCGatewayCieloDebit.php:3848
 msgid "Partial capture failed"
 msgstr ""
 
@@ -3410,350 +3414,350 @@ msgstr ""
 msgid "Text shown on invoice, must not contain special characters or numbers."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:468
+#: includes/LknWCGatewayCieloDebit.php:469
 msgid "Enable this to allow installment payments."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:470
+#: includes/LknWCGatewayCieloDebit.php:471
 msgid "Allows customers to pay in installments for amounts over R$10.00."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:478
-#: includes/LknWCGatewayCieloDebit.php:481
+#: includes/LknWCGatewayCieloDebit.php:479
+#: includes/LknWCGatewayCieloDebit.php:482
 msgid "Show placeholder texts inside the card input fields at checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:479
+#: includes/LknWCGatewayCieloDebit.php:480
 msgid "Enable to improve user experience with input hints."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:486
+#: includes/LknWCGatewayCieloDebit.php:487
 msgid "Enable this only if your checkout page is facing nonce verification issues."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:490
-#: includes/LknWCGatewayCieloDebit.php:492
+#: includes/LknWCGatewayCieloDebit.php:491
+#: includes/LknWCGatewayCieloDebit.php:493
 msgid "Activate this to fix nonce validation problems on the checkout page."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:496
+#: includes/LknWCGatewayCieloDebit.php:497
 msgid "Card ineligible for authentication"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:498
+#: includes/LknWCGatewayCieloDebit.php:499
 msgid "Allow payments without 3DS verification"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:499
-#: includes/LknWCGatewayCieloDebit.php:503
+#: includes/LknWCGatewayCieloDebit.php:500
+#: includes/LknWCGatewayCieloDebit.php:504
 msgid "For ineligible cards, allows the transaction to proceed without authentication — less secure but higher conversion."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:500
+#: includes/LknWCGatewayCieloDebit.php:501
 msgid "Enable to allow transactions with cards that do not support 3DS."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:510
-#: includes/LknWCGatewayCieloDebit.php:514
+#: includes/LknWCGatewayCieloDebit.php:511
+#: includes/LknWCGatewayCieloDebit.php:515
 msgid "Displays a card with visual animations during the order payment checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:511
+#: includes/LknWCGatewayCieloDebit.php:512
 msgid "Enable to improve the visual experience at checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:518
+#: includes/LknWCGatewayCieloDebit.php:519
 msgid "Finish Order Button"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:520
+#: includes/LknWCGatewayCieloDebit.php:521
 msgid "Show \"Finish order\" button at checkout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:521
+#: includes/LknWCGatewayCieloDebit.php:522
 msgid "Displays a custom finish-order button at checkout (Blocks and modern layout). Uncheck to use only the native WooCommerce button."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:522
+#: includes/LknWCGatewayCieloDebit.php:523
 msgid "Disable if your theme already provides a suitable checkout button."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:525
+#: includes/LknWCGatewayCieloDebit.php:526
 msgid "Controls the display of the custom finish-order button at checkout."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:545
+#: includes/LknWCGatewayCieloDebit.php:546
 msgid "Card Type Mode"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:548
+#: includes/LknWCGatewayCieloDebit.php:549
 msgid "Defines which card types are accepted by this gateway."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:549
+#: includes/LknWCGatewayCieloDebit.php:550
 msgid "Choose whether to accept both credit and debit cards, or restrict to only one type."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:551
+#: includes/LknWCGatewayCieloDebit.php:552
 msgid "Credit/Debit (both)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:552
+#: includes/LknWCGatewayCieloDebit.php:553
 msgid "Only Credit"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:553
+#: includes/LknWCGatewayCieloDebit.php:554
 msgid "Only Debit"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:558
+#: includes/LknWCGatewayCieloDebit.php:559
 msgid "Restricts the gateway to accept only credit, only debit, or both card types."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:564
+#: includes/LknWCGatewayCieloDebit.php:565
 msgid "Hide Card Type Selector"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:566
+#: includes/LknWCGatewayCieloDebit.php:567
 msgid "Do not show the card type selector on the checkout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:567
+#: includes/LknWCGatewayCieloDebit.php:568
 msgid "When enabled, the card type selector is hidden on the checkout. Available only when a single card type is accepted (\"Only Credit\" or \"Only Debit\")."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:568
+#: includes/LknWCGatewayCieloDebit.php:569
 msgid "Hide the card type selector from customers on the checkout page. It is only available when only debit or only credit cards are accepted."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:572
+#: includes/LknWCGatewayCieloDebit.php:573
 msgid "Hide the card type selector on the checkout. Available only when only debit or only credit cards are accepted."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:582
+#: includes/LknWCGatewayCieloDebit.php:583
 msgid "Enable online BIN validation via Cielo API 3.0"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:595
+#: includes/LknWCGatewayCieloDebit.php:596
 msgid "Allowed Card Brands"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:598
+#: includes/LknWCGatewayCieloDebit.php:599
 msgid "Restrict the accepted card brands. Leave empty to allow all. You can type a custom brand."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:599
+#: includes/LknWCGatewayCieloDebit.php:600
 msgid "Brands allowed at checkout, based on the BIN lookup."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:606
+#: includes/LknWCGatewayCieloDebit.php:607
 msgid "Brands allowed at checkout. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:612
+#: includes/LknWCGatewayCieloDebit.php:613
 msgid "Allowed Card Types"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:615
+#: includes/LknWCGatewayCieloDebit.php:616
 msgid "Restrict the accepted card types. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:616
+#: includes/LknWCGatewayCieloDebit.php:617
 msgid "Card types allowed at checkout, based on the BIN lookup."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:618
-#: includes/LknWCGatewayCieloDebit.php:2304
+#: includes/LknWCGatewayCieloDebit.php:619
+#: includes/LknWCGatewayCieloDebit.php:2303
 msgid "Credit"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:619
-#: includes/LknWCGatewayCieloDebit.php:2305
+#: includes/LknWCGatewayCieloDebit.php:620
+#: includes/LknWCGatewayCieloDebit.php:2304
 msgid "Debit"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:620
-#: includes/LknWCGatewayCieloDebit.php:2306
+#: includes/LknWCGatewayCieloDebit.php:621
+#: includes/LknWCGatewayCieloDebit.php:2305
 msgid "Multiple (credit and debit)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:627
+#: includes/LknWCGatewayCieloDebit.php:628
 msgid "Card types allowed at checkout. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:633
+#: includes/LknWCGatewayCieloDebit.php:634
 msgid "Allowed Card Nationality"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:636
+#: includes/LknWCGatewayCieloDebit.php:637
 msgid "Restrict by card nationality. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:637
+#: includes/LknWCGatewayCieloDebit.php:638
 msgid "National (Brazil) or foreign cards, based on the BIN lookup."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:639
-#: includes/LknWCGatewayCieloDebit.php:2309
+#: includes/LknWCGatewayCieloDebit.php:640
+#: includes/LknWCGatewayCieloDebit.php:2308
 msgid "National"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:640
-#: includes/LknWCGatewayCieloDebit.php:2310
+#: includes/LknWCGatewayCieloDebit.php:641
+#: includes/LknWCGatewayCieloDebit.php:2309
 msgid "Foreign"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:647
+#: includes/LknWCGatewayCieloDebit.php:648
 msgid "Card nationality allowed at checkout. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:653
+#: includes/LknWCGatewayCieloDebit.php:654
 msgid "Corporate Cards"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:656
+#: includes/LknWCGatewayCieloDebit.php:657
 msgid "Restrict by corporate card. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:657
+#: includes/LknWCGatewayCieloDebit.php:658
 msgid "Allow or block corporate cards, based on the BIN lookup."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:659
-#: includes/LknWCGatewayCieloDebit.php:2313
+#: includes/LknWCGatewayCieloDebit.php:660
+#: includes/LknWCGatewayCieloDebit.php:2312
 msgid "Non-corporate"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:660
-#: includes/LknWCGatewayCieloDebit.php:2314
+#: includes/LknWCGatewayCieloDebit.php:661
+#: includes/LknWCGatewayCieloDebit.php:2313
 msgid "Corporate"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:667
+#: includes/LknWCGatewayCieloDebit.php:668
 msgid "Corporate card handling at checkout. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:673
+#: includes/LknWCGatewayCieloDebit.php:674
 msgid "Prepaid Cards"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:676
+#: includes/LknWCGatewayCieloDebit.php:677
 msgid "Restrict by prepaid card. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:677
+#: includes/LknWCGatewayCieloDebit.php:678
 msgid "Allow or block prepaid cards, based on the BIN lookup."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:679
-#: includes/LknWCGatewayCieloDebit.php:2317
+#: includes/LknWCGatewayCieloDebit.php:680
+#: includes/LknWCGatewayCieloDebit.php:2316
 msgid "Non-prepaid"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:680
-#: includes/LknWCGatewayCieloDebit.php:2318
+#: includes/LknWCGatewayCieloDebit.php:681
+#: includes/LknWCGatewayCieloDebit.php:2317
 msgid "Prepaid"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:687
+#: includes/LknWCGatewayCieloDebit.php:688
 msgid "Prepaid card handling at checkout. Leave empty to allow all."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:876
+#: includes/LknWCGatewayCieloDebit.php:877
 msgid "Fields"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:885
+#: includes/LknWCGatewayCieloDebit.php:886
 #: includes/LknWCGatewayCieloGooglePay.php:276
 msgid "Checkout"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:889
+#: includes/LknWCGatewayCieloDebit.php:890
 msgid "Choose which checkout is previewed below so you can edit its labels/placeholders."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:890
+#: includes/LknWCGatewayCieloDebit.php:891
 msgid "Detected automatically from the WordPress checkout page. Block (Gutenberg) uses floating labels; the classic shortcode shows the label above the input, which allows setting a placeholder."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:892
+#: includes/LknWCGatewayCieloDebit.php:893
 msgid "Block (Gutenberg)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:893
+#: includes/LknWCGatewayCieloDebit.php:894
 msgid "Shortcode/Classic"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:898
+#: includes/LknWCGatewayCieloDebit.php:899
 msgid "Select which checkout the preview uses."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:908
+#: includes/LknWCGatewayCieloDebit.php:909
 msgid "Preview"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:910
+#: includes/LknWCGatewayCieloDebit.php:911
 msgid "Below is the result: the checkout form rendered with the selected checkout and template."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:911
+#: includes/LknWCGatewayCieloDebit.php:912
 msgid "Click the pencil next to a label or placeholder to edit it, then use \"Save changes\" to apply."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1267
+#: includes/LknWCGatewayCieloDebit.php:1266
 msgid "Select between Standard, Modern and Compact versions for the checkout layout. Modern and Compact are PRO features."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1270
+#: includes/LknWCGatewayCieloDebit.php:1269
 msgid "Modern Version (PRO)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1271
+#: includes/LknWCGatewayCieloDebit.php:1270
 msgid "Compact Version (PRO)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1366
+#: includes/LknWCGatewayCieloDebit.php:1365
 msgid "Save Card Option"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1368
+#: includes/LknWCGatewayCieloDebit.php:1367
 msgid "Allows you to configure if the customer card will be saved automatically, optionally, or disabled."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1369
+#: includes/LknWCGatewayCieloDebit.php:1368
 msgid "Choose if the customer can opt to save the card, if it will be required, or if the feature will be disabled."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1371
+#: includes/LknWCGatewayCieloDebit.php:1370
 msgid "Optional (customer can choose to save the card at checkout)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1372
+#: includes/LknWCGatewayCieloDebit.php:1371
 msgid "Required (always save the card automatically, no option for the customer)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1373
+#: includes/LknWCGatewayCieloDebit.php:1372
 msgid "Disabled (do not save the card, default)"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1377
+#: includes/LknWCGatewayCieloDebit.php:1376
 msgid "Allows you to define if the card will be saved automatically, optionally, or disabled."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:1439
+#: includes/LknWCGatewayCieloDebit.php:1438
 #: includes/LknWCGatewayCieloEndpoint.php:320
 msgid "Auth token generation failed."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2163
+#: includes/LknWCGatewayCieloDebit.php:2162
 msgid "Invalid card type."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2167
+#: includes/LknWCGatewayCieloDebit.php:2166
 msgid "The selected card type is not accepted by this gateway."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2220
+#: includes/LknWCGatewayCieloDebit.php:2219
 #: includes/LknWCGatewayCieloEndpoint.php:371
 #: resources/js/frontend/lkn-dc-script-prd.js:187
 #: resources/js/frontend/lkn-dc-script-sdb.js:185
@@ -3761,82 +3765,82 @@ msgid "Could not validate the card with the card issuer. Please try again or use
 msgstr ""
 
 #. translators: %1$s: detected card brand; %2$s: comma-separated list of allowed brands
-#: includes/LknWCGatewayCieloDebit.php:2229
+#: includes/LknWCGatewayCieloDebit.php:2228
 #, php-format
 msgid "The card brand \"%1$s\" is not accepted by this store. Accepted brands: %2$s."
 msgstr ""
 
 #. translators: %1$s: detected card type; %2$s: comma-separated list of allowed card types
-#: includes/LknWCGatewayCieloDebit.php:2239
+#: includes/LknWCGatewayCieloDebit.php:2238
 #, php-format
 msgid "The card type \"%1$s\" is not accepted by this store. Accepted types: %2$s."
 msgstr ""
 
 #. translators: %1$s: detected nationality; %2$s: comma-separated list of allowed nationalities
-#: includes/LknWCGatewayCieloDebit.php:2251
+#: includes/LknWCGatewayCieloDebit.php:2250
 #, php-format
 msgid "The card nationality \"%1$s\" is not accepted by this store. Accepted: %2$s."
 msgstr ""
 
 #. translators: %1$s: detected corporate/non-corporate; %2$s: comma-separated list of allowed values
 #. translators: %1$s: detected prepaid/non-prepaid; %2$s: comma-separated list of allowed values
-#: includes/LknWCGatewayCieloDebit.php:2264
-#: includes/LknWCGatewayCieloDebit.php:2277
+#: includes/LknWCGatewayCieloDebit.php:2263
+#: includes/LknWCGatewayCieloDebit.php:2276
 #, php-format
 msgid "The card is not accepted by this store: it is \"%1$s\". Accepted: %2$s."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2406
+#: includes/LknWCGatewayCieloDebit.php:2405
 msgid "Debit cards are not accepted for subscription payments. Please use a credit card."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2449
+#: includes/LknWCGatewayCieloDebit.php:2448
 msgid "Bin query is not enabled for this merchant."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2498
-#: includes/LknWCGatewayCieloDebit.php:3285
+#: includes/LknWCGatewayCieloDebit.php:2497
+#: includes/LknWCGatewayCieloDebit.php:3284
 msgid "Debit Card number is invalid!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2569
-#: includes/LknWCGatewayCieloDebit.php:2735
+#: includes/LknWCGatewayCieloDebit.php:2568
+#: includes/LknWCGatewayCieloDebit.php:2734
 msgid "Invalid Cielo 3DS 2.2 authentication."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2601
+#: includes/LknWCGatewayCieloDebit.php:2600
 msgid "Order payment failed. Installment quantity invalid."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2676
+#: includes/LknWCGatewayCieloDebit.php:2675
 msgid "Credit card payment processed without 3DS validation"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2679
+#: includes/LknWCGatewayCieloDebit.php:2678
 msgid "Credit card payment processed with 3DS validation"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2680
+#: includes/LknWCGatewayCieloDebit.php:2679
 msgid "Debit card payment processed with 3DS validation"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2880
+#: includes/LknWCGatewayCieloDebit.php:2879
 msgid "Selected card not found."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:2949
+#: includes/LknWCGatewayCieloDebit.php:2948
 msgid "Order payment failed. To make a successful payment using debit card, please review the gateway settings."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:3117
+#: includes/LknWCGatewayCieloDebit.php:3116
 msgid "Order payment failed. Make sure your debit card is valid."
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:3263
+#: includes/LknWCGatewayCieloDebit.php:3262
 msgid "Debit Card number is required!"
 msgstr ""
 
-#: includes/LknWCGatewayCieloDebit.php:3319
+#: includes/LknWCGatewayCieloDebit.php:3318
 msgid "Debit card is expired!"
 msgstr ""
 
@@ -4005,20 +4009,20 @@ msgstr ""
 msgid "Enable to require 3DS authentication on all Google Pay transactions for greater security."
 msgstr ""
 
-#: includes/LknWCGatewayCieloGooglePay.php:446
+#: includes/LknWCGatewayCieloGooglePay.php:448
 msgid "Payment data is missing, please try again."
 msgstr ""
 
-#: includes/LknWCGatewayCieloGooglePay.php:468
+#: includes/LknWCGatewayCieloGooglePay.php:470
 msgid "Invalid payment data structure."
 msgstr ""
 
-#: includes/LknWCGatewayCieloGooglePay.php:542
+#: includes/LknWCGatewayCieloGooglePay.php:544
 msgid "Google Pay is not configured in Cielo."
 msgstr ""
 
-#: includes/LknWCGatewayCieloGooglePay.php:643
-#: includes/LknWCGatewayCieloGooglePay.php:658
+#: includes/LknWCGatewayCieloGooglePay.php:645
+#: includes/LknWCGatewayCieloGooglePay.php:660
 msgid "Order payment failed, please try again."
 msgstr ""
 

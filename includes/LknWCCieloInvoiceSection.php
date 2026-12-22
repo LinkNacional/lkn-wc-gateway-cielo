@@ -31,6 +31,7 @@ final class LknWCCieloInvoiceSection
         return array(
             'title'       => __('Fee or Discount', 'lkn-wc-gateway-cielo'),
             'type'        => 'lkn_invoice_fee',
+            'desc_tip'    => __('Configure fee or discount for this payment method in the Link Invoice Payment for WooCommerce plugin.', 'lkn-wc-gateway-cielo'),
             'description' => self::description(),
         );
     }
@@ -40,12 +41,29 @@ final class LknWCCieloInvoiceSection
         $title = isset($data['title']) && '' !== $data['title']
             ? $data['title']
             : __('Fee or Discount', 'lkn-wc-gateway-cielo');
+        $titleDescription = isset($data['desc_tip']) && is_string($data['desc_tip'])
+            ? $data['desc_tip']
+            : '';
+        $description = isset($data['description']) && '' !== $data['description']
+            ? $data['description']
+            : self::description();
+
+        $tip = '';
+        if ('' !== $titleDescription) {
+            if (function_exists('wc_help_tip')) {
+                $tip = wc_help_tip($titleDescription, true);
+            } else {
+                $tip = '<span class="woocommerce-help-tip" aria-label="' . esc_attr($titleDescription) . '" data-tip="' . esc_attr($titleDescription) . '"></span>';
+            }
+        }
 
         return sprintf(
-            '<tr valign="top"><th scope="row" class="titledesc"><label>%s</label></th><td class="forminp"><fieldset><legend class="screen-reader-text"><span>%s</span></legend>%s</fieldset></td></tr>',
+            '<tr valign="top" class="lkn-invoice-fee-field" data-title-description="%s"><th scope="row" class="titledesc"><label>%s %s</label></th><td class="forminp"><fieldset><legend class="screen-reader-text"><span>%s</span></legend><p class="description">%s</p></fieldset></td></tr>',
+            esc_attr($titleDescription),
             esc_html($title),
+            $tip,
             esc_html($title),
-            self::description()
+            $description
         );
     }
 

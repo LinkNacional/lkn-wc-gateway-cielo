@@ -1,5 +1,5 @@
 # 1.39.3 - 22/12/2026
-* Novo: bloco "Taxa ou Desconto" nas configurações dos gateways Cielo (crédito, débito e PIX) apontando para o plugin Link Invoice Payment for WooCommerce: com o plugin ativo leva à aba de taxas/descontos, instalado e inativo pede para ativar, e ausente mostra o botão para instalar.
+* Novo: campo "Taxa ou Desconto" na aba Geral das configurações dos gateways Cielo (crédito, débito, PIX e Google Pay), com descrição e dica no título, apontando para o plugin Link Invoice Payment for WooCommerce: com o plugin ativo leva à aba de taxas/descontos, instalado e inativo pede para ativar, e ausente mostra o botão para instalar.
 * Ajuste: removidos os campos de taxa ou desconto dos gateways Cielo (crédito, débito e PIX). O recurso segue no plugin Link Invoice Payment for WooCommerce e a tela de configuração dos gateways passa a indicar a instalação dele.
 
 # 1.39.2 - 17/12/2026

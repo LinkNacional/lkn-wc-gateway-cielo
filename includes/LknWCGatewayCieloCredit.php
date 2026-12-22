@@ -279,6 +279,7 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
                     'data-title-description' => __('This description will be used on the transaction invoice. It should be readable and not contain special characters or numbers.', 'lkn-wc-gateway-cielo')
                 )
             ),
+            'invoice_fee_discount' => LknWCCieloInvoiceSection::field(),
             'credit_card' => array(
                 'title' => esc_attr__('Card', 'lkn-wc-gateway-cielo'),
                 'type'  => 'title',
@@ -502,8 +503,6 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
                 ),
             );
         }
-
-        $fields['invoice_fee_discount'] = LknWCCieloInvoiceSection::field();
 
         $fields['show_cardholder_name_fake'] = array(
             'title'       => __('Cardholder Name Field', 'lkn-wc-gateway-cielo'),
