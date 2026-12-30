@@ -242,6 +242,15 @@ final class LknWcCieloRequest
                 if (is_array($responseDecoded) && isset($responseDecoded['Payment'])) {
                     $payment_status = (int) $responseDecoded['Payment']['Status'];
                     
+                    if (in_array($payment_status, array(3, 10), true)) {
+                        LknWcCieloFailureNote::fromResponse(
+                            $order,
+                            'lkn_wc_cielo_pix',
+                            $responseDecoded,
+                            (string) $payment_status
+                        );
+                    }
+
                     if ($payment_status === 1 || $payment_status === 2) {
                         // Adicionar nota com informações do pagamento PIX confirmado
                         $order->add_order_note(

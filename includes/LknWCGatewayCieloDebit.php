@@ -2348,6 +2348,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
     {
         $saveCardIndex = isset($_POST['lkn_selected_saved_card_index']) ? sanitize_text_field(wp_unslash($_POST['lkn_selected_saved_card_index'])) : '';
         $order = wc_get_order($order_id);
+        $successNote3ds = '';
 
         if($saveCardIndex == ''){
             $nonceInactive = $this->get_option('nonce_compatibility', 'no');
@@ -2459,6 +2460,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2474,6 +2476,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2490,6 +2493,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2504,6 +2508,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2518,6 +2523,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2532,6 +2538,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2546,6 +2553,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2560,6 +2568,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2575,6 +2584,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 );
                 LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                 $order->save();
+                LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                 $this->add_error($message);
             }
@@ -2607,6 +2617,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                         );
                         LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                         $order->save();
+                        LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                         $this->add_error($message);
                     }
@@ -2672,12 +2683,13 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 // Salvar o pedido para garantir que os metadados sejam persistidos
                 $order->save();
 
-                $order->add_order_note('[' . $this->id . '] ' . __('Credit card payment processed without 3DS validation', 'lkn-wc-gateway-cielo'));
+                // A nota "processado com 3DS" só é escrita após o retorno de sucesso.
+                $successNote3ds = __('Credit card payment processed without 3DS validation', 'lkn-wc-gateway-cielo');
             } else {
-                $note3ds = ('Credit' === $cardType)
+                // A nota "processado com 3DS" só é escrita após o retorno de sucesso.
+                $successNote3ds = ('Credit' === $cardType)
                     ? __('Credit card payment processed with 3DS validation', 'lkn-wc-gateway-cielo')
                     : __('Debit card payment processed with 3DS validation', 'lkn-wc-gateway-cielo');
-                $order->add_order_note('[' . $this->id . '] ' . $note3ds);
                     
                 // Verify if authentication is data-only
                 // @see {https://developercielo.github.io/manual/3ds}
@@ -2741,6 +2753,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                         );
                         LknWcCieloHelper::saveTransactionMetadata($order, $customErrorResponse, $cardNum, $cardExpShort, $cardName, $installments, $amount, $currency, $provider, $merchantId, $merchantSecret, $merchantOrderId, $order_id, $capture, null, $cardType, 'lkn_dc_cvc', $this, $xid, $cavv, $eci, $version, $refId);
                         $order->save();
+                        LknWcCieloFailureNote::fromResponse($order, $this->id, $customErrorResponse);
 
                         $this->add_error($message);
                     }
@@ -2952,6 +2965,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
         $responseDecoded = json_decode($response['body']);
 
         if (isset($responseDecoded->Code) && isset($responseDecoded->Message)) {
+            LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
             // Legado (v1.37.1): mensagem crua da Cielo quando o ABECS está desligado.
             $this->add_error(LknWcCieloHelper::getCieloErrorMessage($responseDecoded, __('Order payment failed. Please review the gateway settings.', 'lkn-wc-gateway-cielo'), $this->id, $responseDecoded->Message));
         }
@@ -3045,6 +3059,9 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
             // Remove cart
             WC()->cart->empty_cart();
             do_action("lkn_wc_cielo_update_order", $order_id, $this);
+            if ('' !== $successNote3ds) {
+                $order->add_order_note('[' . $this->id . '] ' . $successNote3ds);
+            }
             $order->add_order_note(
                 '[' . $this->id . '] ' .
                 __('Payment completed successfully. Payment id:', 'lkn-wc-gateway-cielo') .
@@ -3098,6 +3115,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
                 $this->id
             );
 
+            LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
             $this->add_error($message);
         }
         if ('yes' === $debug) {
@@ -3120,6 +3138,7 @@ final class LknWCGatewayCieloDebit extends WC_Payment_Gateway
         // retorno, mantendo a mensagem genérica apenas como fallback.
         $message = LknWcCieloHelper::getCieloErrorMessage($responseDecoded, $fallbackMessage, $this->id);
 
+        LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
         $this->add_error($message);
     }
 

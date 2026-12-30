@@ -541,6 +541,7 @@ final class LknWCGatewayCieloGooglePay extends WC_Payment_Gateway
 
         // Verificar erro 212 (Google Pay não configurado na Cielo)
         if (is_array($responseDecoded) && isset($responseDecoded[0]->Code) && $responseDecoded[0]->Code == 212) {
+            LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
             $this->add_error(__('Google Pay is not configured in Cielo.', 'lkn-wc-gateway-cielo'));
         }
 
@@ -647,6 +648,7 @@ final class LknWCGatewayCieloGooglePay extends WC_Payment_Gateway
                 $error_message
             );
 
+            LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
             $this->add_error($message);
         }
         if ('yes' === $this->get_option('debug')) {
@@ -661,6 +663,7 @@ final class LknWCGatewayCieloGooglePay extends WC_Payment_Gateway
             $this->id
         );
 
+        LknWcCieloFailureNote::fromResponse($order, $this->id, $responseDecoded);
         $this->add_error($message);
     }
 

@@ -27,6 +27,10 @@ require_once "$_tests_dir/bootstrap.php";
 // ── 3. Carregar WooCommerce ──────────────────────────────────────────
 //    Instalado por wpackagist-plugin/woocommerce em wp-content/plugins/
 $wc_dir = dirname(__DIR__) . '/wp-content/plugins/woocommerce/woocommerce.php';
+if (! file_exists($wc_dir)) {
+    // Local WP installs keep WooCommerce as a sibling plugin.
+    $wc_dir = dirname(__DIR__, 2) . '/woocommerce/woocommerce.php';
+}
 
 if (file_exists($wc_dir)) {
     // Define constantes que o WC espera antes de carregar
