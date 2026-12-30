@@ -8,19 +8,19 @@
  * registers the activation and deactivation functions, and defines a function
  * that starts the plugin.
  *
- * @link              https://linknacional.com.br
+ * @link              https://www.linknacional.com
  * @since             1.0.0
  * @package           LknWCCieloPaymentGateway
  *
  * @wordpress-plugin
  * Plugin Name:       CIELO API PIX, credit card, debit payment for WooCommerce
- * Plugin URI:        https://www.linknacional.com.br/wordpress/woocommerce/cielo/
+ * Plugin URI:        https://www.linknacional.com/wordpress/woocommerce/cielo/
  * Description:       Adds the Cielo API 3.0 Payments gateway to your WooCommerce website.
  * Version:           1.39.3
  * Requires PHP:      8.2
  * Requires at least: 6.0
  * Author:            Link Nacional
- * Author URI:        https://linknacional.com.br
+ * Author URI:        https://www.linknacional.com
  * Text Domain:       lkn-wc-gateway-cielo
  * Domain Path:       /languages/
  * Requires Plugins:  woocommerce

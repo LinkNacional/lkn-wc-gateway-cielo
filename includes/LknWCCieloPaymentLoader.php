@@ -7,7 +7,7 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 /**
  * Register all actions and filters for the plugin
  *
- * @link       https://linknacional.com.br
+ * @link       https://www.linknacional.com
  * @since      1.0.0
  *
  * @package    LknWCCieloPaymentGateway

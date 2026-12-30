@@ -68,7 +68,7 @@ Use exatamente este gabarito. Só variam `{VERSION}`, `{TESTED_UP}` e os bullets
 ```markdown
 # Cielo Payment Gateway for WooCommerce
 Contribuidores: linknacional
-Link: https://www.linknacional.com.br/wordpress/
+Link: https://www.linknacional.com/wordpress/
 Tags: woocommerce, payment, paymethod, card, credit
 Testado até: {TESTED_UP}
 Versão estável: {VERSION}

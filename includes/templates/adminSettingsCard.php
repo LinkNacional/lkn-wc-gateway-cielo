@@ -16,10 +16,10 @@ if (!defined('ABSPATH')) {
     <div id="lknCieloWoocommerDivContent">
         <div id="lknCieloWoocommerDivLinks">
             <div>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/woocommerce/cielo/?utm=plugin'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/woocommerce/cielo/?utm=plugin'); ?>>
                     <b>•</b><?php esc_html_e('Documentation', 'lkn-wc-gateway-cielo'); ?>
                 </a>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/planos/?utm=plugin'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/planos/?utm=plugin'); ?>>
                     <b>•</b><?php esc_html_e('Hosting', 'lkn-wc-gateway-cielo'); ?>
                 </a>
             </div>
@@ -27,7 +27,7 @@ if (!defined('ABSPATH')) {
                 <a target="_blank" href=<?php echo esc_url('https://cliente.linknacional.com.br/solicitar/wordpress-woo-gratis/?utm=plugin'); ?>>
                     <b>•</b><?php esc_html_e('WP Plugin', 'lkn-wc-gateway-cielo'); ?>
                 </a>
-                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com.br/wordpress/suporte/'); ?>>
+                <a target="_blank" href=<?php echo esc_url('https://www.linknacional.com/wordpress/suporte/'); ?>>
                     <b>•</b><?php esc_html_e('WP Support', 'lkn-wc-gateway-cielo'); ?>
                 </a>
             </div>
@@ -46,7 +46,7 @@ if (!defined('ABSPATH')) {
                 </a>
             </div>
             <div class="LknWcCieloContactLinks">
-                <a href=<?php echo esc_url('https://www.linknacional.com.br/assets/whatsapp-grupo-wordpress'); ?> target="_blank">
+                <a href=<?php echo esc_url('https://www.linknacional.com/assets/whatsapp-grupo-wordpress'); ?> target="_blank">
                     <?php //phpcs:disable PluginCheck.CodeAnalysis.ImageFunctions.NonEnqueuedImage ?>
                     <img src="<?php echo esc_url($whatsapp); ?>" alt="Whatsapp Icon" class="LknWcCieloContactIcon">
                     <?php //phpcs:enable ?>

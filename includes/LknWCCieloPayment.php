@@ -23,7 +23,7 @@ use Lkn\LknCieloApiPro\Includes\LknCieloApiProLicenseHelper;
  * A class definition that includes attributes and functions used across both the
  * public-facing side of the site and the admin area.
  *
- * @link       https://linknacional.com.br
+ * @link       https://www.linknacional.com
  * @since      1.0.0
  *
  * @package    LknWCCieloPaymentGateway
@@ -1057,7 +1057,7 @@ final class LknWCCieloPayment
     public function lkn_wc_cielo_plugin_row_meta_pro($plugin_meta, $plugin_file)
     {
         // Defina o URL e o texto do link
-        $url = 'https://www.linknacional.com.br/wordpress/woocommerce/cielo/';
+        $url = 'https://www.linknacional.com/wordpress/woocommerce/cielo/';
         $link_text = sprintf(
             '<span style="color: red; font-weight: bold;">%s</span>',
             __('Be pro', 'lkn-wc-gateway-cielo')
@@ -1194,7 +1194,7 @@ final class LknWCCieloPayment
         wp_localize_script('lkn-cielo-analytics', 'lknCieloAnalytics', array(
             'plugin_license' => $plugin_pro_is_valid ? 'active' : 'inactive',
             'screenshot_url' => plugin_dir_url(__FILE__) . '../resources/img/cielo-transactions.webp',
-            'pro_version' => 'https://www.linknacional.com.br/wordpress/woocommerce/cielo/?utm=plugin-cielo-free-transaction',
+            'pro_version' => 'https://www.linknacional.com/wordpress/woocommerce/cielo/?utm=plugin-cielo-free-transaction',
             'site_domain' => home_url(),
             'version_free' => LKN_WC_CIELO_VERSION,
             'version_pro' => (is_plugin_active('lkn-cielo-api-pro/lkn-cielo-api-pro.php') && defined('LKN_CIELO_API_PRO_VERSION')) ? LKN_CIELO_API_PRO_VERSION : 'N/A'

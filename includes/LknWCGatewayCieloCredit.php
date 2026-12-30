@@ -808,7 +808,7 @@ final class LknWCGatewayCieloCredit extends WC_Payment_Gateway
                 'description' => sprintf(
                     '%1$s <a target="_blank" href="%2$s">%3$s</a>',
                     __('Enables retry for subscription payments in case of', 'lkn-wc-gateway-cielo'),
-                    'https://www.linknacional.com.br/blog/codigos-erro-retorno-cielo-api/#reversivel',
+                    'https://www.linknacional.com/blog/codigos-erro-retorno-cielo-api/#reversivel',
                     __('reversible errors of type.', 'lkn-wc-gateway-cielo')
                 ),
                 'desc_tip'    => __('Automatically attempts to charge again when Cielo returns a reversible error on subscriptions.', 'lkn-wc-gateway-cielo'),

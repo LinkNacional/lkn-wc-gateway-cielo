@@ -27,8 +27,8 @@ msgstr "Gateway de Pagamento com API Cielo para WooCommerce"
 
 #. Plugin URI of the plugin
 #: lkn-wc-gateway-cielo.php
-msgid "https://www.linknacional.com.br/wordpress/woocommerce/cielo/"
-msgstr "https://www.linknacional.com.br/wordpress/woocommerce/cielo/"
+msgid "https://www.linknacional.com/wordpress/woocommerce/cielo/"
+msgstr "https://www.linknacional.com/wordpress/woocommerce/cielo/"
 
 #. Description of the plugin
 #: lkn-wc-gateway-cielo.php
@@ -43,8 +43,8 @@ msgstr "Link Nacional"
 
 #. Author URI of the plugin
 #: lkn-wc-gateway-cielo.php
-msgid "https://linknacional.com.br"
-msgstr "https://linknacional.com.br"
+msgid "https://www.linknacional.com"
+msgstr "https://www.linknacional.com"
 
 #: includes/LknCieloErrorCodes.php:180
 msgid "Unknown error"

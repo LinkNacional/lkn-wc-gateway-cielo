@@ -5,7 +5,7 @@ namespace Lkn\WCCieloPaymentGateway\Includes;
 /**
  * Fired during plugin activation
  *
- * @link       https://linknacional.com.br
+ * @link       https://www.linknacional.com
  * @since      1.0.0
  *
  * @package    LknWCCieloPaymentGateway

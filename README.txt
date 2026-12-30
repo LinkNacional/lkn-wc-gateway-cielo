@@ -1,6 +1,6 @@
 === CIELO API PIX, credit card, debit payment for WooCommerce ===
 Contributors: linknacional
-Donate link: https://www.linknacional.com.br/wordpress/woocommerce/cielo/
+Donate link: https://www.linknacional.com/wordpress/woocommerce/cielo/
 Tags: pagamento, cielo, pix, woocommerce, creditcard
 Requires at least: 6.0
 Tested up to: 7.1
@@ -13,7 +13,7 @@ Payment Gateway for Cielo API for WooCommerce - PIX, Google Pay, Credit Card and
 
 == Description ==
 
-The **Cielo for WooCommerce** plugin for [WordPress](https://www.linknacional.com.br/wordpress/) is a robust payment gateway designed to seamlessly integrate your [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/) store with [Cielo](https://www.linknacional.com.br/wordpress/woocommerce/cielo/), one of Brazil's leading payment processors. With this plugin, you can empower your customers to pay using popular methods like PIX, Google Pay, and securely process both **credit** and **debit cards**, all while leveraging **3DS support** for fast and protected transactions.
+The **Cielo for WooCommerce** plugin for [WordPress](https://www.linknacional.com/wordpress/) is a robust payment gateway designed to seamlessly integrate your [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/) store with [Cielo](https://www.linknacional.com/wordpress/woocommerce/cielo/), one of Brazil's leading payment processors. With this plugin, you can empower your customers to pay using popular methods like PIX, Google Pay, and securely process both **credit** and **debit cards**, all while leveraging **3DS support** for fast and protected transactions.
 
 Setting up the plugin is straightforward, allowing you to quickly enable the main card brands accepted by Cielo API. It integrates natively with WooCommerce, ensuring a smooth and efficient checkout experience for your customers.
 
@@ -27,7 +27,7 @@ Setting up the plugin is straightforward, allowing you to quickly enable the mai
 
 **UNLOCK MORE WITH THE PRO VERSION**
 
-Beyond the capabilities of the free version, the [Cielo API PRO for WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/cielo/) offers an extensive array of advanced features to broaden your store’s payment options and refine your transaction management:
+Beyond the capabilities of the free version, the [Cielo API PRO for WooCommerce](https://www.linknacional.com/wordpress/woocommerce/cielo/) offers an extensive array of advanced features to broaden your store’s payment options and refine your transaction management:
 
 * **Full and partial refunds** managed effortlessly directly from your WooCommerce dashboard.
 * **Card tokenization** support via Cielo, allowing logged-in customers to securely save their card details for one-click future purchases and automatic recurring payments.
@@ -41,7 +41,7 @@ Beyond the capabilities of the free version, the [Cielo API PRO for WooCommerce]
 * **Boleto Bancário integration**, supporting one of the most popular offline payment methods in Brazil.
 * Plus many more features and frequent updates to keep your store at the cutting edge.
 
-With the [CIELO PRO version](https://www.linknacional.com.br/wordpress/woocommerce/cielo/), you gain access to a comprehensive and powerful solution designed to manage all transaction types efficiently, delivering a more convenient and personalized shopping experience for your customers.
+With the [CIELO PRO version](https://www.linknacional.com/wordpress/woocommerce/cielo/), you gain access to a comprehensive and powerful solution designed to manage all transaction types efficiently, delivering a more convenient and personalized shopping experience for your customers.
 
 [youtube https://www.youtube.com/watch?v=5mYIEC9V254]
 

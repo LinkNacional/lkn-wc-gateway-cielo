@@ -1,6 +1,6 @@
 # Forma de pagamento Cielo API 3.0 para WooCommerce
 
-Forma de pagamento [Cielo API 3.0 para WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/cielo/), PIX, cartão de crédito e débito e boleto bancário.
+Forma de pagamento [Cielo API 3.0 para WooCommerce](https://www.linknacional.com/wordpress/woocommerce/cielo/), PIX, cartão de crédito e débito e boleto bancário.
 
 ## Perguntas frequentes
 
@@ -8,8 +8,8 @@ Forma de pagamento [Cielo API 3.0 para WooCommerce](https://www.linknacional.com
 Sim, o [Plugin Cielo WooCommerce](https://wordpress.org/plugins/lkn-wc-gateway-cielo/) é gratuito pode instalar direto pelo administrativo do WP ou fazer o download do plugin.
 
 - Do que preciso para usar este plugin?
-* Precisa ter instalado o plugin [WooCommerce](https://www.linknacional.com.br/wordpress/woocommerce/);
-* É necessário ter credenciais Cielo API 3.0 para utilizar o [plugin](https://www.linknacional.com.br/wordpress/plugins/).
+* Precisa ter instalado o plugin [WooCommerce](https://www.linknacional.com/wordpress/woocommerce/);
+* É necessário ter credenciais Cielo API 3.0 para utilizar o [plugin](https://www.linknacional.com/wordpress/plugins/).
 
 ## Método de instalação
 

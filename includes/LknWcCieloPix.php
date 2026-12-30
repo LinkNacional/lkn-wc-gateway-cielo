@@ -56,7 +56,7 @@ final class LknWcCieloPix extends WC_Payment_Gateway
                 '<a href="https://www.youtube.com/watch?v=5mYIEC9V254&t=993s" target="_blank">' .
                 __('Watch the tutorial', 'lkn-wc-gateway-cielo') . '</a>' . ' ' .
                 __('or', 'lkn-wc-gateway-cielo') . ' ' .
-                '<a href="https://linknacional.com.br/wordpress/woocommerce/cielo/doc/#woocommerce-pix-cielo" target="_blank">' .
+                '<a href="https://www.linknacional.com/wordpress/woocommerce/cielo/doc/#woocommerce-pix-cielo" target="_blank">' .
                 __('check the documentation', 'lkn-wc-gateway-cielo') . '</a>' .
                 __(' for more information.', 'lkn-wc-gateway-cielo');
 

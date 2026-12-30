@@ -27,7 +27,7 @@ msgstr ""
 
 #. Plugin URI of the plugin
 #: lkn-wc-gateway-cielo.php
-msgid "https://www.linknacional.com.br/wordpress/woocommerce/cielo/"
+msgid "https://www.linknacional.com/wordpress/woocommerce/cielo/"
 msgstr ""
 
 #. Description of the plugin
@@ -42,7 +42,7 @@ msgstr ""
 
 #. Author URI of the plugin
 #: lkn-wc-gateway-cielo.php
-msgid "https://linknacional.com.br"
+msgid "https://www.linknacional.com"
 msgstr ""
 
 #: includes/LknCieloErrorCodes.php:180
