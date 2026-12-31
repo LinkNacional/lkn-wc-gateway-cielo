@@ -75,7 +75,8 @@ final class LknWcCieloFailureNote
 
         $gatewayId = (string) $gatewayId;
         $code = trim((string) $code);
-        $message = trim((string) $message);
+        // The Cielo message is free text from the API; store it as plain text.
+        $message = trim(wp_strip_all_tags((string) $message));
         $tid = trim((string) $tid);
         $paymentId = trim((string) $paymentId);
         $status = trim((string) $status);
